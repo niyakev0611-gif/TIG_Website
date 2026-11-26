@@ -209,7 +209,7 @@ def render(spec, path):
                 d.ellipse(R(x+dx-rr, y+dy-rr, x+dx+rr, y+dy+rr), fill=col)
 
     draw_mixed(d, R(64, 1018), '德國知識小種子', 30*S, SUB_C)
-    draw_mixed(d, R(316, 1018), '居留 · 2026/11', 30*S, FOOT_C)
+    draw_mixed(d, R(316, 1018), spec.get('label', '居留') + ' · 2026/11', 30*S, FOOT_C)
     draw_mixed(d, R(1016, 1018), 'Das deutsche Wissen', 30*S, SUB_C, anchor='right')
 
     img = img.resize((W, H), Image.LANCZOS)
@@ -223,6 +223,7 @@ def N(date, head, note, phase, kind='dot', **kw):
 
 # ── 圖卡 4：藍卡篇（2019）────────────────────────────
 BLUECARD = dict(
+    label='藍卡',
     bar=[BLUE, TEAL],
     badges=[('台灣送簽證', BLUE), ('德國換居留卡', TEAL)],
     title='藍卡申請：從簽約到拿卡約 4 個月',
@@ -241,9 +242,9 @@ BLUECARD = dict(
         N('2019/05/17', '外事局申請居留卡', '現場付現 €100',     TEAL),
         N('2019/06/13', '拿到藍卡居留卡', '電子居留卡 eAT',       TEAL, 'major'),
         dict(kind='teaser', phase=GREEN, pill='下一步：申請永居 →',
-             head='B1 德文最快 21 個月', note='下一張：永居時間線'),
+             head='B1 德文最快 21 個月', note='下一篇：永居申請'),
     ],
-    file='BlueCardPR_圖卡4_藍卡時間線.png')
+    file='BlueCard_圖卡3_藍卡時間線.png')
 
 # ── 圖卡 5：永居篇（2020–2021）────────────────────────
 PR = dict(
@@ -265,9 +266,9 @@ PR = dict(
         N('2021/03/18', '按指紋、付規費', '€113 現金',           TEAL),
         N('2021/04 底', '領到永居卡',     '4/26 接到通知可領',    TEAL, 'major'),
         dict(kind='teaser', phase=RED, pill='下一步：入籍 →',
-             head='測驗證書可以再用一次', note='下一張：6 年全程時間軸'),
+             head='測驗證書可以再用一次', note='下一篇：入籍申請'),
     ],
-    file='BlueCardPR_圖卡5_永居時間線.png')
+    file='BlueCardPR_圖卡4_永居時間線.png')
 
 # ── 圖卡 6：6 年全程（手動版面，已定稿）──────────────
 FULL = dict(
@@ -292,11 +293,38 @@ FULL = dict(
         N('2025/07/03', '忠誠面談',       'Loyalitätsgespräch', RED,   row=2, x=650, side='down'),
         N('2025/08/19', '宣誓、領入籍證書', '保留台灣國籍',     RED,   'final', row=2, x=880, side='up'),
     ],
-    file='BlueCardPR_圖卡6_完整時間軸.png')
+    file='Residence_6年全程時間軸.png')
+
+
+# ── 入籍篇（2023–2026）────────────────────────────
+CHAR = '#374151'
+DGOLD = '#B07D12'   # 金色文字要夠深才看得清楚
+NAT = dict(
+    label='入籍',
+    bar=[CHAR, RED, DGOLD],
+    badges=[('送件', CHAR), ('面談', RED), ('入籍', DGOLD)],
+    title='入籍申請：送件到拿證書 23 個月',
+    subtitle='巴登-符騰堡邦親身經驗（等待時間依各地而異，僅供參考）',
+    per_row=[4, 4, 4],
+    nodes=[
+        N('2023/08/30', '寫信索取申請表', '機關先問國籍與居留', CHAR),
+        N('2023/09/21', '送出入籍申請',   '電子檔 email＋紙本郵寄', CHAR),
+        N('2024/06/27', '詢問進度',       '回覆：還在排隊',       CHAR),
+        N('2025/02',    '補件繳費通知',   '期限約 2 週，我錯過了', RED, 'warn'),
+        N('2025/03/14', '補件、繳 €255',  '逾期附加費後來取消',   RED),
+        N('2025/06/04', '收到面談邀請',   '先簽一份聲明',         RED),
+        N('2025/07/03', '忠誠面談',       'Loyalitätsgespräch',   RED),
+        N('2025/08/19', '宣誓、領入籍證書', '保留台灣國籍',       RED, 'major'),
+        N('2025/09/01', '拿到德國身分證', '8/21 申請，11 天拿到',  DGOLD),
+        N('2025/09/11', '拿到德國護照',   '同天申請，3 週拿到',   DGOLD),
+        N('2026/03/08', '人生第一次投票', '巴登-符騰堡邦議會選舉', DGOLD),
+        N('2026/11/18', '入籍典禮',       '地方政府舉辦的晚宴',   DGOLD, 'final'),
+    ],
+    file='Einbuergerung_圖卡3_入籍時間線.png')
 
 
 if __name__ == '__main__':
     out = sys.argv[1] if len(sys.argv) > 1 else '.'
     os.makedirs(out, exist_ok=True)
-    for spec in (BLUECARD, PR, FULL):
+    for spec in (BLUECARD, PR, FULL, NAT):
         render(spec, os.path.join(out, spec['file']))
