@@ -20,6 +20,7 @@
 | `payback/` | PAYBACK American Express 卡（推薦加碼、集點與條件） | `assets/images/2026/payback/` |
 | `eu261/` | EU261 歐盟航空乘客權利（延誤補償、適用範圍、申請管道、2027 新制） | `assets/images/2026/eu261/` |
 | `ees/` | 入境歐洲新制（EES 指紋登記、EasyPASS 自動通關、ETIAS 延期） | `assets/images/2026/ees/` |
+| `residence/` | 居留與永居（藍卡換永居親身經驗、2026 新規定） | `assets/images/2026/residence/` |
 
 新主題 → 開新資料夾（小寫英文短名），並在上表加一列。
 

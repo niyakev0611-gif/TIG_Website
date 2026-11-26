@@ -3,6 +3,205 @@
 
 const POSTS = [
   {
+    slug: 'blue-card-permanent-residence-experience',
+    title: '藍卡換永居親身經驗：只有 B1 不夠、2026 新規定、準備文件與完整時間線',
+    date: '2026-11-26',
+    categories: ['來德生活必辦事項', '德國生活'],
+    tags: ['申請永居', '藍卡', 'Blaue Karte EU', 'Niederlassungserlaubnis', '入籍測驗', 'Leben in Deutschland', '外事局', '巴登-符騰堡邦', '德國生活'],
+    excerpt: '藍卡持有人有 B1 德文，最快 21 個月就能申請德國永居。版主 2019 年在巴登-符騰堡邦（Baden-Württemberg）一座中型城市拿到藍卡，2020 年送出永居申請，卻在 10 月被外事局告知「只有 B1 不夠」——還得證明了解德國法律與社會制度。考完入籍測驗後兩週半就核准，2021 年 4 月永居卡做好。這篇先講考試怎麼準備，再整理 2026 年最新規定（A1 路線縮短為 27 個月、移民德語測驗 11/1 起變嚴、藍卡薪資門檻再調高）、實際被要的文件，最後附上完整時間線。',
+    emoji: '🪪',
+    content: `
+<p class="post-meta-line"><em>德國知識小種子｜2026.11.26 發表 · 居留與簽證</em></p>
+
+<p>在〈<a href="/posts/permanent-residence-2026.html">2026 德國永居 vs 歐盟永居 懶人包</a>〉的最後，我說下一篇會分享自己申請德國永居（Niederlassungserlaubnis）的過程。這篇就是那一篇：我在<strong>巴登-符騰堡邦（Baden-Württemberg）的一座中型城市</strong>持<strong>歐盟藍卡</strong>（Blaue Karte EU）工作，2020 年送出永居申請，2021 年 4 月拿到永居卡。</p>
+
+<p>過程中最大的意外是：我已經附了 B1 德文證書，外事局（Ausländerbehörde）卻來電說<strong>還缺一張證明</strong>——要證明我了解德國的法律、社會制度與生活（Grundkenntnisse der Rechts- und Gesellschaftsordnung）。為了這張證明，我多等了好幾個月。下面先講這場考試，再整理 <strong>2026 年最新規定</strong>和要準備的文件，最後附上我的完整時間線。</p>
+
+<p class="post-callout"><strong>📌 先講結論：</strong>藍卡換永居，<strong>B1 德文最快 21 個月、A1 德文 27 個月</strong>就能申請；但<strong>除了語言證書，還要附「Leben in Deutschland」測驗或入籍測驗（Einbürgerungstest）的證書</strong>，B1 只能證明語言能力。我的經驗是：測驗證書補上後 <strong>4 天就核准</strong>，從按指紋到卡片做好約 <strong>39 天</strong>，永居規費 <strong>€113</strong>。</p>
+
+<nav class="post-toc" aria-label="本篇目錄">
+  <p class="post-toc__title">快速跳轉</p>
+  <ul>
+    <li><a href="#test">被要求考試：只有 B1 不夠</a></li>
+    <li><a href="#neu2026">2026 年最新規定</a></li>
+    <li><a href="#unterlagen">要準備哪些文件</a></li>
+    <li><a href="#zeitlinie">我的完整時間線：2019 藍卡到 2021 永居</a></li>
+    <li><a href="#einbuergerung">後來：永居之後，我又走到入籍</a></li>
+    <li><a href="#tipps">給正在準備的你：五個提醒</a></li>
+    <li><a href="#sources">資料來源</a></li>
+  </ul>
+</nav>
+
+<img src="assets/images/2026/residence/BlueCardPR_圖卡1_社會常識測驗.png" alt="只有 B1 不夠，還要考德國社會常識：Leben in Deutschland 測驗或入籍測驗擇一，題庫相同，入籍測驗 33 題答對 17 題及格、報名費 25 歐元；版主申請免考未獲准，1 月 19 日報名、2 月 13 日考試、2 月 26 日把證書寄給外事局">
+<h2 id="test">被要求考試：只有 B1 不夠</h2>
+
+<p>很多人（包括當時的我）以為藍卡換永居只要<strong>語言證書</strong>。其實居留法對藍卡永居（<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c Abs. 2 AufenthG</a>）引用了一般永居的多項條件，其中一項就是要具備<strong>德國法律、社會制度與生活的基本知識</strong>。外事局給我的說明是：這項要求從 <strong>2020 年 3 月 1 日</strong>起也適用於藍卡持有人，而 B1 證書「只能證明足夠的語言能力」。</p>
+
+<p><strong>可以用哪種證書證明？</strong>兩種擇一：</p>
+<ul>
+  <li><strong>「Leben in Deutschland」測驗</strong>：整合課程（Integrationskurs）裡「定向課程」的結業測驗，<strong>33 題答對 15 題</strong>就算通過。</li>
+  <li><strong>入籍測驗</strong>（Einbürgerungstest）：題目一樣，但要<strong>答對 17 題</strong>，60 分鐘作答，報名費 <strong>€25</strong>。這張證書之後申請入籍也能用。</li>
+</ul>
+<p>兩者共用同一個公開題庫：300 題全國通用題，加上各邦 10 題，每次考 30 題通用題＋3 題居住邦的題目。聯邦移民與難民署（BAMF）有官方線上練習系統，可以照邦別練習。</p>
+
+<p><strong>現在還是這樣嗎？</strong>我在 2026 年 11 月重新核對過：33 題、60 分鐘、答對 15 題（Leben in Deutschland）／17 題（入籍測驗）的門檻，以及 €25 的報名費都沒有變；2024、2025 年兩次國籍法修正也沒有改動測驗內容。題庫最近一次調整是 <strong>2024 年 7 月 1 日</strong>，替換、修改了部分題目，所以如果你手上的練習書或 App 是更早的版本，記得換成新題庫。</p>
+
+<p><strong>為什麼我一開始沒附？</strong>我送件前在 2020 年 7 月 2 日存下的 BAMF 說明頁，寫的還是「有大學學歷的藍卡持有人推定融入需求低，<strong>不必附</strong>定向課程證明」；但 10 月外事局引用的 BAMF 說明，已經改成「2020 年 3 月 1 日起藍卡持有人也必須證明」。官方網頁的說法前後不一，我照著舊版準備，就漏了這張。<strong>教訓：查資料時看清楚網頁的更新日期，以外事局當下的回覆為準。</strong></p>
+
+<p><strong>為什麼我的免考申請沒過？</strong>我引用居留法第 44 條，主張自己在德國唸過書、德文程度高、融入程度足夠。外事局的回覆很明確：第 44 條講的是能不能參加整合課程，不是免除證明；能免證明的，是在德國<strong>完成</strong>學業或學校教育、能用成績單證明上過歷史與政治課程的人，而我沒有在德國完成學業，所以不算。所以如果你也想申請免考，先確認自己手上有沒有德國的畢業證書或成績單，否則直接去考比較快。</p>
+
+<p><strong>我怎麼報名：</strong>入籍測驗多半由各地的市民大學（Volkshochschule，VHS）辦理，可以在當地 VHS 官網查場次。我先寫信問 2/13 那一場還能不能報名，隔天收到報名表，簽名後用 email 寄回就完成。考完約兩週拿到證書，當天就轉寄給外事局。</p>
+
+<p><strong>各地做法可能不同：</strong>多數城市（例如柏林、明斯特）在藍卡永居清單上都列了「Leben in Deutschland」證書；但漢堡 2026 年 1 月版的清單寫明，<strong>持藍卡滿 27 個月申請者不需要</strong>這張證明。法條本身兩條路線都有引用這項條件，實務上各地外事局的解讀不完全一致——最保險的做法，是送件前直接寫信問你的外事局。</p>
+
+<p class="post-sources">📚 來源：<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG</a> · <a href="https://www.gesetze-im-internet.de/inttestv/__10.html" target="_blank" rel="noopener noreferrer">§ 10 IntTestV（15／17 題門檻）</a> · <a href="https://www.gesetze-im-internet.de/einbtestv/BJNR164900008.html" target="_blank" rel="noopener noreferrer">Einbürgerungstestverordnung</a> · <a href="https://service.berlin.de/dienstleistung/351180/pdf/" target="_blank" rel="noopener noreferrer">Service Berlin：Einbürgerungstest（規費 €25）</a> · <a href="https://einbuergerungsservice.de/en/einbuergerung/test" target="_blank" rel="noopener noreferrer">civitas：入籍測驗 2026（€25、2024／2025 修法未改測驗）</a> · <a href="https://www.klett-sprachen.de/neuer-fragenkatalog-fuer-die-pruefung-leben-in-deutschland/n-1/1109" target="_blank" rel="noopener noreferrer">Klett：新題庫 2024/7/1 生效</a> · <a href="https://service.berlin.de/dienstleistung/326556/" target="_blank" rel="noopener noreferrer">Service Berlin：藍卡永居</a> · <a href="https://www.stadt-muenster.de/aufenthaltsrecht/niederlassungserlaubnis/blaue-karte-eu" target="_blank" rel="noopener noreferrer">Stadt Münster：藍卡永居</a> · <a href="https://welcome.hamburg.de/resource/blob/417210/985227f87393136af3a48b8e947ae5e9/checkliste-niederlassungserlaubnis-daueraufenthalt-eu-data.pdf" target="_blank" rel="noopener noreferrer">Hamburg Welcome Center：永居文件清單（2026/1）</a></p>
+
+<hr>
+
+<img src="assets/images/2026/residence/BlueCardPR_圖卡2_2026新規定.png" alt="2026 年申請永居規定更新：2024 年 3 月 1 日起 A1 德文從 33 個月縮短為 27 個月、B1 維持 21 個月；2026 年 11 月 1 日起移民德語測驗 DTZ 變嚴；2026 年藍卡年薪門檻 50,700 歐元、缺工職業 45,934.20 歐元，2027 年預計 53,100 歐元">
+<h2 id="neu2026">2026 年最新規定</h2>
+
+<p>我申請的時候是 2020–2021 年，這幾年規定有幾項變動，整理如下：</p>
+
+<p><strong>1. A1 路線縮短為 27 個月，B1 維持 21 個月。</strong>2023 年通過的專業人才移民法修正，這部分從 <strong>2024 年 3 月 1 日</strong>起生效：持藍卡且有 A1 德文者，從原本的 <strong>33 個月縮短為 27 個月</strong>；有 B1 德文者維持 <strong>21 個月</strong>。我當時收到外事局的說明，寫的正是修法前的「33 個月／B1 縮短為 21 個月」。另外，修法後只要這段期間的工作符合藍卡條件，持其他居留許可的工作期間也能一起算。</p>
+
+<p><strong>2. 移民德語測驗 11/1 起變嚴。</strong>聯邦內政部 2026 年 10 月修改整合課程測驗規定，<strong>2026 年 11 月 1 日起</strong>，移民德語測驗（Deutsch-Test für Zuwanderer，DTZ）要拿到 B1，各部分都有最低門檻，不能再靠單科高分把總成績拉過關；官方說法是為了防範考試舞弊。<strong>11 月 1 日前拿到的證書照樣有效，不必重考。</strong>Goethe、telc 等一般 B1 考試不受這次修改影響，但送件前仍建議先問外事局接不接受。</p>
+
+<p><strong>3. 藍卡薪資門檻再調高。</strong>2026 年藍卡的年薪門檻是一般職業 <strong>€50,700</strong>、缺工職業 <strong>€45,934.20</strong>。門檻跟著退休保險的投保薪資上限連動，內閣 10 月已通過 2027 年的新上限，依此推算 <strong>2027 年一般職業預計升到 €53,100</strong>；正式數字通常在 12 月由聯邦內政部公告。已經持有藍卡的人，續發時通常也會以當年度門檻檢視。</p>
+
+<p><strong>4. 續發居留卡，指紋照片可以沿用。</strong>聯邦議院 7 月通過、聯邦參議院 7 月 10 日放行的移民管理數位化法（MDWG），讓申辦電子居留卡時採集的照片、指紋與簽名可以儲存，<strong>成人最長 7 年</strong>內申請或續發有期限的居留卡時重複使用，少跑一趟外事局。對還在持藍卡、需要續發的人最有感。</p>
+
+<p><strong>5. 入籍年限調整不影響永居。</strong>「3 年快速入籍」已在 2025 年 10 月撤回，入籍回到 5 年；這改的是國籍法，<strong>永居的申請條件不受影響</strong>。如果你之後還打算入籍：入籍規費目前仍是 €255，各邦內政部長 2025 年 12 月要求調高到至少 €500，聯邦內政部表示正在評估，但還沒有提出法案。另外，政府規劃的數位化「Work-and-Stay-Agentur」還在建置初期，目前永居仍是向你居住地的外事局申請。</p>
+
+<p class="post-sources">📚 來源：<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG</a> · <a href="https://www.dgfp.de/uploads/documents/12-2023-01-2024-DGFP-Wissenswert-Deutsche-Einwanderungsreform-2023-2024.pdf" target="_blank" rel="noopener noreferrer">DGFP：2023／2024 移民法改革（永居部分 2024/3/1 生效）</a> · <a href="https://www.asyl.net/view/neue-anforderungen-beim-deutsch-test-fuer-zuwanderer" target="_blank" rel="noopener noreferrer">asyl.net：DTZ 新規定（2026/10/20）</a> · <a href="https://migrando.de/news/integration/deutsch-test-fuer-zuwanderer-wird-strenger-neue-regeln-fuer-b1-ab-november-2026/" target="_blank" rel="noopener noreferrer">Migrando：DTZ 11/1 起變嚴</a> · <a href="https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf" target="_blank" rel="noopener noreferrer">聯邦公報：2026 藍卡最低薪資公告</a> · <a href="https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung" target="_blank" rel="noopener noreferrer">Make it in Germany：2026 薪資門檻</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻推算</a> · <a href="https://www.bundesregierung.de/breg-de/suche/digitalisierung-migrationsverwaltung-2399874" target="_blank" rel="noopener noreferrer">聯邦政府：移民管理數位化</a> · <a href="https://dserver.bundestag.de/brd/2026/0406-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 406/26：MDWG</a> · <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1146284" target="_blank" rel="noopener noreferrer">聯邦議院 hib：Work-and-Stay-Agentur 尚在起步</a> · <a href="https://www.meindeutscherpass.de/en/ratgeber/einbuergerung-kosten/" target="_blank" rel="noopener noreferrer">入籍規費 2026</a></p>
+
+<hr>
+
+<img src="assets/images/2026/residence/BlueCardPR_圖卡3_文件清單.png" alt="藍卡換永居要準備的文件：申請表、護照、目前的藍卡、雇主在職證明、最近 3 個月薪資單、退休保險繳費紀錄、B1 證書、Leben in Deutschland 或入籍測驗證書、住房證明；有 B1 德文最快 21 個月可申請">
+<h2 id="unterlagen">要準備哪些文件</h2>
+
+<p>下面是我實際被要求的文件，加上各地清單常見的項目。<strong>每個外事局的清單都不太一樣</strong>，送件前請以你所在城市外事局的官網或回信為準。</p>
+
+<table>
+  <thead>
+    <tr><th>類別</th><th>文件</th><th>我的經驗</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>身分與居留</td><td>申請表、護照、目前的藍卡</td><td>領卡時要帶舊居留卡與舊護照</td></tr>
+    <tr><td>照片</td><td>近期生物辨識證件照</td><td>我在外事局現場拍照、按指紋</td></tr>
+    <tr><td>工作與收入</td><td>勞動契約、雇主在職證明（Arbeitgeberbescheinigung）、最近 3 個月薪資單</td><td>我附了 4–8 月共 5 張；審得久，到核准時已經「過期」，被要求補 11 月到 2 月的</td></tr>
+    <tr><td>社會保險</td><td>社會保險登記證明（Meldebescheinigung zur Sozialversicherung）</td><td>向雇主人資索取</td></tr>
+    <tr><td>退休保險</td><td>德國退休保險的繳費紀錄（Versicherungsverlauf），要涵蓋 21 或 27 個月</td><td>可以上德國退休保險官網申請紙本，<a href="/posts/pension-certificate.html">申請方式見這篇</a></td></tr>
+    <tr><td>語言</td><td>B1（21 個月）或 A1（27 個月）證書</td><td>我附了 B1 證書，另外附上正在上的德文課上課證明</td></tr>
+    <tr><td>德國社會常識</td><td>「Leben in Deutschland」或入籍測驗證書</td><td>我就是缺這張，補件花了好幾個月</td></tr>
+    <tr><td>住房</td><td>租約，或房屋所有權相關證明</td><td>我附了租屋契約</td></tr>
+    <tr><td>健康保險</td><td>健保證明</td><td>多數城市清單會列</td></tr>
+  </tbody>
+</table>
+
+<p><strong>規費：</strong>我付的是 <strong>€113</strong>，我的外事局當時要求現金。依居留規費規定（§ 44 AufenthV），一般永居（含藍卡永居）是 €113，2026 年 11 月查核仍是這個金額；€147 的「Niederlassungserlaubnis für Hochqualifizierte」是另一種給特殊高技術人才的永居，不是藍卡這條路。</p>
+
+<p><strong>拿到永居後，藍卡就被收回</strong>，換成一張新的電子居留卡。要注意的是：藍卡轉來的德國永居，<strong>離開德國超過 12 個月</strong>才會失效（一般德國永居是 6 個月）。</p>
+
+<p class="post-sources">📚 來源：版主本人申請經驗 · <a href="https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6022471" target="_blank" rel="noopener noreferrer">Stadt Karlsruhe：eAT 規費一覽</a> · <a href="https://www.buzer.de/gesetz/949/b2693.htm" target="_blank" rel="noopener noreferrer">AufenthV 第 3 章規費（現行條文）</a> · <a href="https://welcome.hamburg.de/resource/blob/417210/985227f87393136af3a48b8e947ae5e9/checkliste-niederlassungserlaubnis-daueraufenthalt-eu-data.pdf" target="_blank" rel="noopener noreferrer">Hamburg Welcome Center：永居文件清單</a> · <a href="https://service.berlin.de/dienstleistung/326556/pdf/" target="_blank" rel="noopener noreferrer">Service Berlin：藍卡永居（退休保險月數）</a></p>
+
+<hr>
+
+<img src="assets/images/2026/residence/BlueCardPR_圖卡4_藍卡時間線.png" alt="藍卡申請時間線，從簽約到拿卡約 4 個月：2019/2/22 簽約並申請 ZAB 學歷認證、2/25 德國在台協會送件、2/26 收到補件通知、3/5 ZAB 認證出爐、3/7 補交 ZAB 結果、3/12 補入境日期與健保、3/19 藍卡簽證核發、3/25 入境德國、4/15 戶籍登記、5/17 外事局申請居留卡、2019/6 中旬拿到藍卡居留卡；下一步：申請永居">
+<img src="assets/images/2026/residence/BlueCardPR_圖卡5_永居時間線.png" alt="永居申請時間線，拿到申請表到領卡 11 個月：2020/5/19 要到申請表、2020/8 文件寄出、10/27 被告知 B1 不夠、2021/1/13 寫信追問、1/18 免考申請被拒、1/19 報名入籍測驗、2/13 考試 33 題答對 30 題、2/26 寄出證書、3/2 外事局核准、3/18 按指紋付 113 歐元、4 月底領到永居卡；下一步：入籍">
+<h2 id="zeitlinie">我的完整時間線：2019 藍卡到 2021 永居</h2>
+
+<table>
+  <thead>
+    <tr><th>日期</th><th>發生什麼事</th><th>備註</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>2019/3</td><td>德國在台協會核發藍卡簽證</td><td>在台灣申請、拿 D 簽入境</td></tr>
+    <tr><td>2019/5/17</td><td>外事局換發藍卡<strong>電子居留卡</strong>（eAT）</td><td>現場付現 <strong>€100</strong></td></tr>
+    <tr><td>2020/5/19</td><td>打電話給外事局後，收到永居申請表</td><td>外事局說填好連同文件用郵寄或 email 寄回即可</td></tr>
+    <tr><td>2020/6–8</td><td>備齊文件、寄出申請</td><td>雇主證明（德、英文各一份）、退休保險紀錄、4–8 月薪資單、社會保險登記證明、B1 證書、德文課上課證明、租屋契約等</td></tr>
+    <tr><td>2020/10/27</td><td>外事局來電，接著寄 email：自 <strong>2020/3/1</strong> 起，藍卡換永居也必須證明了解德國法律與社會制度</td><td>問我要盡快補證書，還是<strong>撤回申請</strong></td></tr>
+    <tr><td>2020/10/27</td><td>當天回信申請免考</td><td>理由：在德國唸過書、德文程度已超過 B1</td></tr>
+    <tr><td>2021/1/13</td><td>將近三個月沒有回音，寫信追問</td><td>—</td></tr>
+    <tr><td>2021/1/18</td><td>外事局和主管討論後回覆：<strong>不能免考</strong></td><td>B1 證書只證明語言；要「Leben in Deutschland」或入籍測驗證書</td></tr>
+    <tr><td>2021/1/19</td><td>向當地市民大學（VHS）報名入籍測驗</td><td>email 寄報名表即可</td></tr>
+    <tr><td>2021/2/13</td><td>考入籍測驗</td><td>—</td></tr>
+    <tr><td>2021/2/26</td><td>把測驗證書 email 給外事局</td><td>考完約兩週拿到證書</td></tr>
+    <tr><td>2021/3/2</td><td>外事局：<strong>可以核發</strong>，但要補最近 3 個月薪資單</td><td>先前附的已經不是最新的；當天 email 補寄。後來拿到的卡片，背面的核發日期就是這一天</td></tr>
+    <tr><td>2021/3/4</td><td>約好 3/18 的時段</td><td>要帶目前的居留卡、護照、照片和 €113 現金</td></tr>
+    <tr><td>2021/3/18</td><td>到外事局按指紋、拍照，訂製永居卡</td><td>規費 <strong>€113</strong>，現場付現</td></tr>
+    <tr><td>2021/4/26</td><td>通知卡片做好，要先打電話約領卡時間</td><td>領卡帶舊居留卡、舊護照；有臨時證明（Fiktionsbescheinigung）也要帶</td></tr>
+    <tr><td>2021/4 底</td><td><strong>領到永居卡</strong>（約 4/29）</td><td>從拿到申請表算起約 11 個月</td></tr>
+  </tbody>
+</table>
+
+<p>回頭看，從 5 月拿到申請表到隔年 3 月核准，大約 <strong>10 個月</strong>。但<strong>真正審件的時間其實很短</strong>：測驗證書寄出後 4 天就核准、按指紋後 39 天卡片做好。拖最久的是兩段空窗——8 月寄出後，到 10 月外事局才發現缺件，以及我申請免考後<strong>將近三個月沒有回音</strong>，最後還是得去考。如果一開始就附上測驗證書，整個流程可以少掉好幾個月。</p>
+
+<p class="post-callout"><strong>⚠️ 時間僅供參考：</strong>我送件到拿卡的 2020 年夏天到 2021 年春天，正好是德國疫情最嚴重、第二波封城的時期，外事局的臨櫃與人力都受到影響，那將近三個月的空窗很可能也跟疫情有關。現在的作業時間依城市差很多，請以你所在外事局公告的處理時間為準，不要直接套用我的時間。</p>
+
+<p>當時外事局要求領卡要事先電話預約、準時到市政廳門口向保全報到，而且只能一個人去。現在多數外事局都已開放線上預約，送件和領卡前，先看你所在城市外事局的官網。</p>
+
+<p class="post-sources">📚 來源：版主本人與外事局的往來信件（2020/10–2021/4）、規費收據</p>
+
+<img src="assets/images/2026/residence/BlueCardPR_圖卡6_完整時間軸.png" alt="從藍卡到入籍的 6 年時間軸：2019/3/19 拿到藍卡簽證、2019/5/17 換發藍卡居留卡、2020/5/19 要到永居申請表、2020/8 文件寄出、2020/10/27 被告知只有 B1 不夠、2021/2/13 考入籍測驗、2021/3/2 外事局核准、2021/3/18 按指紋付規費、2021/4 底領到永居卡；2023/9/21 送出入籍申請、2025/2 補件繳 255 歐元、2025/7/3 忠誠面談、2025/8/19 宣誓領入籍證書並保留台灣國籍">
+<h2 id="einbuergerung">後來：永居之後，我又走到入籍</h2>
+
+<p>拿到永居兩年多後，我在 2023 年送出入籍申請，2025 年 8 月成為德國公民。入籍是另一個機關、另一套流程，這裡只列跟永居相關、或值得提醒的幾件事：</p>
+
+<table>
+  <thead>
+    <tr><th>日期</th><th>發生什麼事</th><th>備註</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>2023/9/21</td><td>送出入籍申請</td><td>電子檔 email、紙本郵寄；永居時考的入籍測驗證書直接沿用</td></tr>
+    <tr><td>2025/2</td><td>等了 <strong>17 個月</strong>，才收到補件與繳費通知</td><td>入籍規費 €255，期限只有約兩週</td></tr>
+    <tr><td>2025/7/3</td><td>忠誠面談（Loyalitätsgespräch）</td><td>面談當天不發證書</td></tr>
+    <tr><td>2025/8/19</td><td><strong>宣誓、領入籍證書</strong></td><td>保留台灣國籍</td></tr>
+  </tbody>
+</table>
+
+<ul>
+  <li><strong>入籍測驗證書可以重複用。</strong>永居時被要求補考的那張證書（答對 17 題以上），入籍時直接附上就好，不必再考一次。這也是我建議直接考 17 題門檻的原因。</li>
+  <li><strong>排隊很久，但補件期限很短。</strong>送件後我等了 17 個月，中間問進度只會得到「還在排隊」；等到補件通知來了，期限只有兩週左右。我當時人在國外錯過期限，寫信說明後補件、繳費，逾期附加費也被取消了。長時間出國前，記得安排人代收信件。</li>
+  <li><strong>可以保留原國籍。</strong>德國從 2024 年 6 月 27 日起全面允許多重國籍，我入籍時保留了台灣國籍；原國籍會不會因此喪失，還是要看母國的規定。不過「3 年快速入籍」已在 2025 年 10 月撤回，現在一般要在德國合法居住滿 5 年。</li>
+</ul>
+
+<p class="post-sources">📚 來源：版主本人與入籍機關的往來信件與規費紀錄（2023–2025） · <a href="https://bpb.de/kurz-knapp/hintergrund-aktuell/550624/reform-des-staatsangehoerigkeitsrechts/" target="_blank" rel="noopener noreferrer">bpb：國籍法改革（2024/6/27 起允許多重國籍）</a> · <a href="https://stmi.bayern.de/assets/stmi/mui/mehrstaatigkeit.pdf" target="_blank" rel="noopener noreferrer">巴伐利亞內政部：多重國籍說明</a></p>
+
+<hr>
+
+<h2 id="tipps">給正在準備的你：五個提醒</h2>
+<ol>
+  <li><strong>語言證書和測驗證書一起準備。</strong>B1 只證明語言；「Leben in Deutschland」或入籍測驗證書要另外考。入籍測驗證書之後申請入籍也能用，建議直接考 17 題門檻的那一種。</li>
+  <li><strong>月數從藍卡工作與退休保險一起算。</strong>21 或 27 個月的工作，這段期間都要有退休保險繳費紀錄，先上德國退休保險官網申請繳費紀錄，確認沒有漏繳的月份。</li>
+  <li><strong>薪資單會「過期」。</strong>審件拖久了，外事局會要你補最新 3 個月的；手邊隨時準備好 PDF，用 email 寄最快。</li>
+  <li><strong>沒消息就主動追。</strong>我等了將近三個月才寫信追問（當時正逢疫情），一追就有下文。寫信時附上案件編號或姓名、生日，方便承辦人查。</li>
+  <li><strong>藍卡到期前就送件。</strong>永居還沒核准、藍卡快到期時，外事局通常會發臨時證明（Fiktionsbescheinigung），出國前記得確認能不能用它入出境。</li>
+</ol>
+
+<p><em>📖 延伸閱讀：這篇你可能會喜歡 —— <a href="/posts/permanent-residence-2026.html">2026 德國永居 vs 歐盟永居 懶人包</a>，德國永居和歐盟永居的差別、失效期限一次看懂。</em></p>
+
+<p class="post-callout"><strong>⚠️ 說明：</strong>本文是版主個人在巴登-符騰堡邦的申請經驗，加上截至 2026 年 11 月的公開資料整理，不是法律意見。各地外事局的要求與審件時間不同，請以你所在城市外事局的公告為準。</p>
+
+<h2 id="sources">資料來源</h2>
+<ul class="post-sources-list">
+  <li>版主本人與外事局、市民大學（VHS）的往來信件與規費收據（2019–2021）</li>
+  <li><a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG（專業人才與藍卡持有人的永居）</a></li>
+  <li><a href="https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6022471" target="_blank" rel="noopener noreferrer">Stadt Karlsruhe：eAT 規費一覽（§ 44 AufenthV）</a></li>
+  <li><a href="https://www.buzer.de/gesetz/949/b2693.htm" target="_blank" rel="noopener noreferrer">AufenthV 第 3 章（§ 44 永居規費）</a></li>
+  <li><a href="https://www.dgfp.de/uploads/documents/12-2023-01-2024-DGFP-Wissenswert-Deutsche-Einwanderungsreform-2023-2024.pdf" target="_blank" rel="noopener noreferrer">DGFP：Deutsche Einwanderungsreform 2023/2024</a></li>
+  <li><a href="https://www.gesetze-im-internet.de/inttestv/__10.html" target="_blank" rel="noopener noreferrer">§ 10 IntTestV（Leben in Deutschland 測驗門檻）</a></li>
+  <li><a href="https://www.gesetze-im-internet.de/einbtestv/BJNR164900008.html" target="_blank" rel="noopener noreferrer">Einbürgerungstestverordnung（入籍測驗）</a></li>
+  <li><a href="https://service.berlin.de/dienstleistung/326556/" target="_blank" rel="noopener noreferrer">Service Berlin：Niederlassungserlaubnis für Inhaber einer Blauen Karte EU</a></li>
+  <li><a href="https://www.stadt-muenster.de/aufenthaltsrecht/niederlassungserlaubnis/blaue-karte-eu" target="_blank" rel="noopener noreferrer">Stadt Münster：Niederlassungserlaubnis – Blaue Karte EU</a></li>
+  <li><a href="https://welcome.hamburg.de/resource/blob/417210/985227f87393136af3a48b8e947ae5e9/checkliste-niederlassungserlaubnis-daueraufenthalt-eu-data.pdf" target="_blank" rel="noopener noreferrer">Hamburg Welcome Center：Checkliste Niederlassungserlaubnis（2026/1）</a></li>
+  <li><a href="https://www.asyl.net/view/neue-anforderungen-beim-deutsch-test-fuer-zuwanderer" target="_blank" rel="noopener noreferrer">asyl.net：Neue Anforderungen beim Deutsch-Test für Zuwanderer</a></li>
+  <li><a href="https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf" target="_blank" rel="noopener noreferrer">Bundesanzeiger：Mindestgehälter Blaue Karte EU 2026</a></li>
+  <li><a href="https://dserver.bundestag.de/brd/2026/0406-26.pdf" target="_blank" rel="noopener noreferrer">Bundesrat Drucksache 406/26：MDWG</a></li>
+</ul>
+`
+  },
+  {
     slug: 'schengen-ees-etias-easypass',
     title: '入境歐洲新制一次看懂：指紋登記、自動通關、旅行許可延期（在德台灣人版）',
     date: '2026-11-13',
@@ -5562,7 +5761,7 @@ const POSTS = [
     slug: 'permanent-residence-2026',
     title: '2026 德國永居 vs 歐盟永居 懶人包',
     date: '2026-03-29',
-    updated: '2026-10-29',
+    updated: '2026-11-26',
     categories: ["來德生活必辦事項", "德國生活"],
     tags: ["德國", "申請永居"],
     excerpt: '如果你在德國持有居留證至少五年且沒有中斷，你就有申請永久居留權的資格。在特定條件下，即使未滿五年，也可以符合申請永久居留證的資格，最快21個月就可以申請永居，其實相對於美國的綠卡，德國或歐盟算是相對移民門檻較低的地方。至於要申請德國的永久居…',
@@ -5570,7 +5769,9 @@ const POSTS = [
     content: `<!-- wp:paragraph {"textColor":"vivid-red","fontSize":"medium"} -->
 <p class="has-vivid-red-color has-text-color has-medium-font-size"><strong>⚠️ 2026年最新更新（2026年3月）：</strong>2024年推行的「快速入籍」（3年可申請德國公民）政策，已於 <strong>2025年10月30日</strong>由新上任的 CDU 領導政府撤回。標準入籍（Einbürgerung）再次回到 <strong>5年</strong>居留要求。注意：此變動影響的是<strong>入籍</strong>（Staatsbürgerschaft），<strong>不影響</strong>本文討論的永久居留權（Niederlassungserlaubnis）申請條件。EU Blue Card + B1 德語：最快 <strong>21個月</strong> 可申請永居，此規則維持不變。</p>
 
-<p class="has-vivid-red-color has-text-color"><strong>📌 2026/10/29 查核更正：</strong>依 2023 年 11 月 18 日生效的專業人才移民法修正（<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG</a>），藍卡持有人申請永居的年限是 <strong>B1 德語 21 個月、A1 德語 27 個月</strong>（修法前為 27／33 個月，本文先前寫的「A1 33 個月」是舊規定，已更正）。另外，持一般專業人士居留（§ 18a／18b）者，現在<strong>滿 3 年、繳滿 36 個月退休保險</strong>即可申請永居；在德國完成大學或職業訓練者縮短為 <strong>2 年、24 個月</strong>。</p>
+<p class="has-vivid-red-color has-text-color"><strong>📌 2026/10/29 查核更正：</strong>依 2023 年通過、永居部分於 2024 年 3 月 1 日生效的專業人才移民法修正（<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG</a>），藍卡持有人申請永居的年限是 <strong>B1 德語 21 個月、A1 德語 27 個月</strong>（修法前為 B1 21 個月／A1 33 個月，本文先前寫的「A1 33 個月」是舊規定，已更正）。另外，持一般專業人士居留（§ 18a／18b）者，現在<strong>滿 3 年、繳滿 36 個月退休保險</strong>即可申請永居；在德國完成大學或職業訓練者縮短為 <strong>2 年、24 個月</strong>。</p>
+
+<p class="has-vivid-red-color has-text-color"><strong>📌 2026/11/26 更新：</strong>（1）上一則更正寫的「修法前 27／33 個月」有誤，修法前其實是 <strong>B1 21 個月、A1 33 個月</strong>，這次修法縮短的是 A1 路線，而且永居部分的生效日是 <strong>2024 年 3 月 1 日</strong>（不是先前寫的 2023 年 11 月 18 日），已一併更正。（2）藍卡換永居除了語言證書，<strong>還要附「Leben in Deutschland」或入籍測驗證書</strong>，版主本人就因為只附 B1 被要求補考。（3）<strong>2026/11/1 起</strong>移民德語測驗（DTZ）要拿 B1 變嚴，11/1 前取得的證書仍有效。版主的完整時間線與文件清單，請看〈<a href="/posts/blue-card-permanent-residence-experience.html">藍卡換永居親身經驗</a>〉。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -5617,7 +5818,7 @@ const POSTS = [
 
 <!-- wp:list {"style":{"typography":{"fontSize":"15px"}},"textColor":"foreground"} -->
 <ul style="font-size:15px" class="wp-block-list has-foreground-color has-text-color"><!-- wp:list-item {"fontSize":"small"} -->
-<li class="has-small-font-size">優點：持歐盟藍卡者有語言證明可以縮短時間至<strong>最短21個月</strong>就可以申請（<strong>B1語言證明21個月，A1語言證明27個月</strong>；2023/11 修法前為 27／33 個月）。一般專業人士居留（§ 18a／18b）滿 3 年（36 個月退休保險）即可申請；持德國學位或德國職訓證書者，可於 24 個月後申請</li>
+<li class="has-small-font-size">優點：持歐盟藍卡者有語言證明可以縮短時間至<strong>最短21個月</strong>就可以申請（<strong>B1語言證明21個月，A1語言證明27個月</strong>；2024/3 修法前為 21／33 個月）。一般專業人士居留（§ 18a／18b）滿 3 年（36 個月退休保險）即可申請；持德國學位或德國職訓證書者，可於 24 個月後申請</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -5723,7 +5924,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">證明已繳納退休保險費-->上Rentenversichung網站申請紙本證明（如何申請？<a href="/posts/pension-certificate.html">詳見此文章</a>）</li>
+<li class="">證明已繳納退休保險費-->上Rentenversicherung 網站申請紙本證明（如何申請？<a href="/posts/pension-certificate.html">詳見此文章</a>）</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -5731,7 +5932,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">證明具有足夠的德國法律和社會秩序的基本知識--><strong>Lebens In Deutschland的考試</strong></li>
+<li class="">證明具有足夠的德國法律和社會秩序的基本知識--><strong>Leben in Deutschland 測驗或入籍測驗（Einbürgerungstest）</strong>（只有 B1 證書不夠，<a href="/posts/blue-card-permanent-residence-experience.html#test">版主的親身經驗</a>）</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
@@ -5753,7 +5954,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">專業人士 （Niederlassungserlaubnis für Hochqualifizierte）: 147歐</li>
+<li class="">特殊高技術人才 （Niederlassungserlaubnis für Hochqualifizierte，§ 18c Abs. 3）: 147歐（藍卡換永居屬一般身份，113 歐）</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
@@ -5804,7 +6005,7 @@ const POSTS = [
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p class="">下一篇會詳細介紹親身申請德國永居的過程與 lessons learned！</p>
+<p class="">📖 版主親身申請德國永居的過程與 lessons learned，請看〈<a href="/posts/blue-card-permanent-residence-experience.html">藍卡換永居親身經驗：只有 B1 不夠、2026 新規定、準備文件與完整時間線</a>〉。</p>
 <!-- /wp:paragraph -->`
   },
   {
