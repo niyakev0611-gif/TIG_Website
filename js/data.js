@@ -3435,7 +3435,7 @@ const POSTS = [
     slug: 'referral-codes-2026',
     title: '2026 歐洲德國 分享碼 回饋金 推薦碼 優惠碼 大匯集 Referral Link Promo Code',
     date: '2026-03-29',
-    updated: '2026-10-29',
+    updated: '2026-11-29',
     categories: ["來德生活必辦事項", "德國生活"],
     tags: ["promo code", "referral link", "免費", "分享碼", "回饋金", "德國", "德國交通", "折扣碼", "推薦", "推薦碼", "旅遊", "自助", "銀行", "電動車", "THG-Quote", "碳權", "Octopus Energy", "電費", "綠電"],
     excerpt: '版主在德國實際在用的服務與推薦碼一次整理：交通（Dott、Lime、FreeNow、Tesla、電動車碳權 THG-Quote）、銀行與支付（Commerzbank、N26、Revolut、Wise、PayPal、Amex）、保險理財（Peaks、GetSafe、DA Direkt）、生活（McFIT、Airbnb、fraenk、eazy）、居家能源（Octopus Energy 電力與天然氣）。所有連結於 2026/08/21 逐一實測，Octopus Energy 一節於 2026/09/17 查核；2026/10/29 標註 Amex、PayPal、Commerzbank、Airbnb 已過期的活動日期，條件以當期活動頁為準。',
@@ -3624,7 +3624,7 @@ const POSTS = [
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p class="">詳情優缺點比較請見<a href="/posts/german-bank-recommendation.html">此篇介紹</a>。<strong>⚠️ 2026/08 提醒：Commerzbank 已經沒有免費帳戶了</strong>——自 2025 年 5 月起一般帳戶一律收<strong>每月 4.90 €</strong> 管理費（除非在行資產達 50,000 €）。新戶<strong>開戶獎金</strong>仍在發放（需連續 3 個月每月至少 5 筆、每筆 ≥ 25 € 的交易）；先前標示的活動期限 2026/9/30 已過，金額會隨檔期調整（有比價網站報導已調高為 100 €，版主尚未實測），<strong>以開戶頁當期公告為準</strong>。獎金是一次性、月費是每個月的，開戶前請自己算一下划不划算。</p>
+<p class="">詳情優缺點比較請見<a href="/posts/german-bank-recommendation.html">此篇介紹</a>。<strong>⚠️ 2026/08 提醒：Commerzbank 已經沒有免費帳戶了</strong>——自 2025 年 5 月起一般帳戶一律收<strong>每月 4.90 €</strong> 管理費（除非在行資產達 50,000 €）。<strong>2026/11 更新：新戶開戶獎金官方確認為 100 €</strong>，開戶後<strong>前 3 個月免月費</strong>；交易條件為連續 3 個月每月至少 5 筆、每筆 ≥ 25 €，從推薦連結開戶也可改算 3 個月合計 15 筆。條件<strong>以開戶頁當期公告為準</strong>。獎金是一次性、月費是每個月的，開戶前請自己算一下划不划算。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -4541,7 +4541,7 @@ const POSTS = [
     slug: 'german-bank-recommendation',
     title: '2026 推薦的免付費德國銀行',
     date: '2026-07-10',
-    updated: '2026-11-13',
+    updated: '2026-11-29',
     categories: ["來德生活必辦事項", "德國生活"],
     tags: ["免費", "德國", "折扣碼", "推薦", "銀行"],
     excerpt: '在德國生活的這些年來，用過不少間銀行，Deutsche Bank德意志銀行、Sparkasse、Comdirekt、Revolut、N26還有Commerzbank德國商業銀行。這篇會來介紹四間我推薦的銀行（含最新加入的 BBVA 高 Cashback 首選），以及分析其優缺點。至於為什麼不介…',
@@ -4571,7 +4571,7 @@ const POSTS = [
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size" style="color:#888;">最後更新：2026 年 11 月 13 日（BBVA 優惠期後的長期利率 10/1 起調高為 2.50%／符合條件 3.00%；推薦開戶獎勵補註「註冊後 90 天內首刷」；圖卡改為 11 月新版）。2026 年 10 月 29 日：BBVA 9/15 起新開戶條件調高為利率與回饋皆 3.75%；BBVA 信用卡首發優惠 9/30 已結束；N26 免費版每月免費提款改為 2 次；Commerzbank 開戶獎金活動日期更新）</p>
+<p class="has-small-font-size" style="color:#888;">最後更新：2026 年 11 月 29 日（Commerzbank 新戶開戶獎金官方確認 100 €、前 3 個月免月費、交易條件新增「3 個月合計 15 筆」、條件翻譯更正為活期帳戶 Girokonto、補上臨櫃每筆 3.90 €）。2026 年 11 月 13 日（BBVA 優惠期後的長期利率 10/1 起調高為 2.50%／符合條件 3.00%；推薦開戶獎勵補註「註冊後 90 天內首刷」；圖卡改為 11 月新版）。2026 年 10 月 29 日：BBVA 9/15 起新開戶條件調高為利率與回饋皆 3.75%；BBVA 信用卡首發優惠 9/30 已結束；N26 免費版每月免費提款改為 2 次；Commerzbank 開戶獎金活動日期更新）</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -5028,7 +5028,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class=""><strong>手續費</strong>：做為傳統大間的商業銀行，Commerzbank算是手續費相對高的。如果需要進行國際轉帳或其他交易服務，Commerzbank的費用和匯率可能較高。<em>我之前存了一張美金支票進去，那個手續費嚇到我了，美金換成歐元的匯率也很差，不過也沒有其他選擇，懶得為了一張支票又再去其他銀行開戶。</em></li>
+<li class=""><strong>手續費</strong>：做為傳統大間的商業銀行，Commerzbank算是手續費相對高的——<strong>紙本轉帳、支票、臨櫃存提款每筆 3.90 €</strong>（網銀與 Cash Group 提款機免費）。如果需要進行國際轉帳或其他交易服務，Commerzbank的費用和匯率可能較高。<em>我之前存了一張美金支票進去，那個手續費嚇到我了，美金換成歐元的匯率也很差，不過也沒有其他選擇，懶得為了一張支票又再去其他銀行開戶。</em></li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
@@ -5064,15 +5064,15 @@ const POSTS = [
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li class="">在過去的24個月內，你沒有在德國商業銀行開立過儲蓄帳戶。</li>
+<li class="">在過去的 24 個月內，你沒有 Commerzbank 活期帳戶（Girokonto）。</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">新客戶必須<strong>在線上開立</strong>儲蓄帳戶。<strong>（注意：不能去實體門市開戶哦！！！）</strong></li>
+<li class="">新客戶必須<strong>在線上開立</strong>活期帳戶（Girokonto）。<strong>（注意：不能去實體門市開戶哦！！！）</strong></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">新客戶在三個月內積極使用該帳戶。<strong>每月至少有五筆交易，每筆交易金額不低於25歐元</strong>（例如來自或往職主、退休金、物業公司、能源供應商、電信商的交易，<strong>但不包括自行轉帳或由他人轉入金</strong>）。</li>
+<li class="">新客戶在三個月內積極使用該帳戶。<strong>每月至少有五筆交易，每筆交易金額不低於25歐元</strong>（例如來自或往雇主、退休金、物業公司、能源供應商、電信商的交易，<strong>但不包括自己帳戶之間的轉帳與內部轉存</strong>）。<strong>2026/11/12 起的推薦辦法：從推薦連結開戶的新戶，也可以改算「3 個月合計 15 筆、每筆 ≥ 25 €」</strong>。</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -5081,7 +5081,8 @@ const POSTS = [
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
-<p class="">這些條件符合的新客戶才能獲得開戶獎金。（2026/10/29 更新：先前標示的活動期限 2026/9/30 已過。新戶開戶獎金目前仍在發放，但金額會隨檔期調整——有比價網站報導 8 月起調高為 100 €，Commerzbank 官方則未標示活動期間，版主尚未實測確認；<strong>實際金額與條件一律以你點進開戶頁看到的為準</strong>。<strong>提醒：獎金是一次性的，月費 4.90 € 是每個月都要繳的</strong>——一年月費就是 58.80 €。）</p>
+<p class="">這些條件符合的新客戶才能獲得開戶獎金。（<strong>2026/11 更新：新戶開戶獎金官方確認為 100 €</strong>，Commerzbank 推薦好友說明頁與 2026/11/12 版推薦辦法都寫明；<strong>開戶後前 3 個月免月費</strong>，第 4 個月起每月 4.90 €。條件以你點進開戶頁看到的當期公告為準。<strong>提醒：獎金是一次性的，月費 4.90 € 是每個月都要繳的</strong>——一年月費就是 58.80 €，100 € 約可抵 20 個月。）</p>
+<p class="post-sources">📚 來源：<a href="https://www.commerzbank.de/hilfe/digital-banking/kunden-werben-kunden/" target="_blank" rel="noopener noreferrer">Commerzbank｜推薦好友說明</a> · <a href="https://www.commerzbank.de/ms/documents/de-DE/teilnahmebedingungen-kwk-kunden-werben-kunden.pdf" target="_blank" rel="noopener noreferrer">Commerzbank｜推薦辦法（2026/11/12 起）</a> · <a href="https://www.commerzbank.de/kp/lp/sm/girokonto/" target="_blank" rel="noopener noreferrer">Commerzbank｜GiroKonto 開戶頁</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":878,"sizeSlug":"large","linkDestination":"none"} -->
