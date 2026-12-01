@@ -37,7 +37,7 @@
 📖 完整文件表、逐日時間線、五個提醒都在網站：https://taiwanese-in-germany.com/posts/germany-naturalization-experience.html
 
 📚 資料來源：
-▪️ service-bw：入籍條件與規費 https://www.heidelberg.de/-/Verfahrensbeschreibung/einbuergerung-beantragen-fuer-auslaender-mit-einbuergerungsanspruch/vbid258
+▪️ BAMF：入籍條件與規費 https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung.html
 ▪️ ZDFheute：快速入籍廢除 https://www.zdfheute.de/politik/deutschland/einbuergerung-beschleunigung-verfahren-bundestag-100.html
 ▪️ 內政部戶政司：申請喪失國籍 https://www.ris.gov.tw/documents/html/8/7/2/144_Q05.html
 ▪️ 德國在台協會：文件驗證 https://taipei.diplo.de/tw-en/service/1695492-1695492
@@ -86,5 +86,5 @@
 
 （自我回覆）
 📚 官方資料來源
-service-bw 入籍條件：https://www.heidelberg.de/-/Verfahrensbeschreibung/einbuergerung-beantragen-fuer-auslaender-mit-einbuergerungsanspruch/vbid258
+BAMF 入籍條件與規費：https://www.bamf.de/EN/Themen/Integration/ZugewanderteTeilnehmende/Einbuergerung/einbuergerung.html
 內政部戶政司 喪失國籍：https://www.ris.gov.tw/documents/html/8/7/2/144_Q05.html
