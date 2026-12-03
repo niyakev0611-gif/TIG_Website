@@ -2681,6 +2681,141 @@ def illu_draftletter(d, R, S, cx, cy, theme):
     d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
     d.line(R(gx-9, gy, gx-2, gy+8, gx+10, gy-7), fill=OUTLINE, width=5*S)
 
+def illu_fuelcap(d, R, S, cx, cy, theme):
+    """加油站價格看板＋金色封頂橫桿＋油滴（油價上限）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, 30, 3, GOLD), (70, -52, 3, tint(theme, 0.5)),
+                         (-70, -14, 3, theme)))
+    d.ellipse(R(cx-46, cy+48, cx+46, cy+58), fill=tint(theme, 0.18))
+    # 立柱
+    d.rectangle(R(cx-14, cy+14, cx-2, cy+52), fill=tint(theme, 0.45), outline=OUTLINE, width=3*S)
+    # 價格看板（主題色框＋白面板＋兩列價格）
+    d.rounded_rectangle(R(cx-56, cy-30, cx+40, cy+20), radius=8*S, fill=theme, outline=OUTLINE, width=ow)
+    d.rounded_rectangle(R(cx-48, cy-22, cx+32, cy+12), radius=4*S, fill='white')
+    for i, (w, col) in enumerate(((34, GOLD), (26, tint(theme, 0.55)))):
+        yy = cy-16 + i*15
+        d.rounded_rectangle(R(cx-42, yy, cx-30, yy+9), radius=2*S, fill=tint(theme, 0.40))
+        d.rounded_rectangle(R(cx-24, yy, cx-24+w, yy+9), radius=2*S, fill=col)
+    # 焦點細節：金色封頂橫桿（上限）＋兩支吊扣
+    for xx in (cx-40, cx+24):
+        d.line(R(xx, cy-42, xx, cy-30), fill=OUTLINE, width=3*S)
+    d.rounded_rectangle(R(cx-64, cy-54, cx+48, cy-40), radius=6*S, fill=GOLD, outline=OUTLINE, width=ow)
+    # 油滴（白底、主題色內滴）
+    d.polygon(R(cx+60, cy-8, cx+48, cy+16, cx+72, cy+16), fill='white')
+    d.ellipse(R(cx+47, cy+6, cx+73, cy+32), fill='white', outline=OUTLINE, width=ow)
+    d.polygon(R(cx+60, cy-10, cx+47, cy+16, cx+73, cy+16), fill='white')
+    d.line(R(cx+60, cy-10, cx+47, cy+16), fill=OUTLINE, width=ow)
+    d.line(R(cx+60, cy-10, cx+73, cy+16), fill=OUTLINE, width=ow)
+    d.ellipse(R(cx+54, cy+12, cx+66, cy+24), fill=theme)
+
+def illu_seedpot(d, R, S, cx, cy, theme):
+    """花盆＋金幣土壤＋發芽新苗＋金色加號徽章（個人養老帳戶／長期投資）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -40, 3, GOLD), (-62, 20, 3, tint(theme, 0.5)),
+                         (72, 36, 3, theme)))
+    d.ellipse(R(cx-48, cy+48, cx+44, cy+58), fill=tint(theme, 0.18))
+    # 新苗：莖＋兩片葉（主題色＋淡色分層）
+    d.line(R(cx-2, cy+8, cx-2, cy-34), fill=OUTLINE, width=ow)
+    d.chord(R(cx-46, cy-40, cx-2, cy-10), 0, 360, fill=tint(theme, 0.45), outline=OUTLINE, width=ow)
+    d.chord(R(cx-2, cy-56, cx+40, cy-26), 0, 360, fill=theme, outline=OUTLINE, width=ow)
+    d.line(R(cx-38, cy-25, cx-6, cy-25), fill=OUTLINE, width=3*S)
+    d.line(R(cx+2, cy-41, cx+32, cy-41), fill=OUTLINE, width=3*S)
+    # 盆內金幣（三枚側面）
+    for i, dx in enumerate((-22, -2, 18)):
+        d.ellipse(R(cx+dx-12, cy-2+(i % 2)*3, cx+dx+12, cy+12+(i % 2)*3),
+                  fill=GOLD, outline=OUTLINE, width=3*S)
+    # 花盆（主題色盆身＋淡色盆緣）
+    d.polygon(R(cx-38, cy+16, cx+34, cy+16, cx+26, cy+52, cx-30, cy+52),
+              fill=theme, outline=OUTLINE, width=ow)
+    d.rounded_rectangle(R(cx-46, cy+6, cx+42, cy+20), radius=4*S,
+                        fill=tint(theme, 0.45), outline=OUTLINE, width=ow)
+    # 焦點細節：金色加號徽章（國家補助）
+    gx, gy, gr = cx+52, cy-6, 19
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-9, gy, gx+9, gy), fill=OUTLINE, width=5*S)
+    d.line(R(gx, gy-9, gx, gy+9), fill=OUTLINE, width=5*S)
+
+def illu_tariffdeal(d, R, S, cx, cy, theme):
+    """齒輪＋已簽署協約＋金色封印（勞資協約達成／金屬業）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((70, -50, 3, GOLD), (-72, 40, 3, tint(theme, 0.5)),
+                         (72, 22, 3, theme)))
+    d.ellipse(R(cx-52, cy+48, cx+56, cy+58), fill=tint(theme, 0.18))
+    # 後層：齒輪（主題色淡）
+    gx, gy, r_out, r_in = cx-38, cy-22, 30, 23
+    pts = []
+    for k in range(8):
+        a0 = math.radians(k*45 - 11)
+        a1 = math.radians(k*45 + 11)
+        for a, rr in ((a0-math.radians(6), r_in), (a0, r_out), (a1, r_out), (a1+math.radians(6), r_in)):
+            pts += [gx + rr*math.cos(a), gy + rr*math.sin(a)]
+    d.polygon(R(*pts), fill=tint(theme, 0.45), outline=OUTLINE, width=ow)
+    d.ellipse(R(gx-9, gy-9, gx+9, gy+9), fill='white', outline=OUTLINE, width=3*S)
+    # 前景：協約文件（白紙＋條文線＋簽名）
+    d.rounded_rectangle(R(cx-24, cy-44, cx+42, cy+50), radius=5*S, fill='white', outline=OUTLINE, width=ow)
+    d.rectangle(R(cx-21, cy-41, cx+39, cy-30), fill=theme)
+    for i, w in enumerate((44, 36, 40)):
+        yy = cy-20 + i*11
+        d.line(R(cx-14, yy, cx-14+w, yy), fill=tint(theme, 0.45), width=3*S)
+    d.line(R(cx-14, cy+26, cx-6, cy+18, cx+2, cy+28, cx+12, cy+18), fill=OUTLINE, width=3*S)
+    # 焦點細節：金色封印＋緞帶
+    sx, sy = cx+40, cy+30
+    d.polygon(R(sx-12, sy+8, sx-18, sy+28, sx-8, sy+22, sx-2, sy+30, sx+2, sy+10), fill=theme, outline=OUTLINE)
+    d.polygon(R(sx+12, sy+8, sx+18, sy+28, sx+8, sy+22, sx+2, sy+30, sx-2, sy+10), fill=shade(theme, 0.75), outline=OUTLINE)
+    d.ellipse(R(sx-18, sy-18, sx+18, sy+18), fill=GOLD, outline=OUTLINE, width=ow)
+    d.ellipse(R(sx-9, sy-9, sx+9, sy+9), outline=GOLD_D, width=3*S)
+
+def illu_cartdown(d, R, S, cx, cy, theme):
+    """購物車＋商品＋金色下降箭頭徽章（通膨回落／物價）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -46, 3, GOLD), (-74, 10, 3, tint(theme, 0.5)),
+                         (72, 40, 3, theme)))
+    d.ellipse(R(cx-56, cy+48, cx+44, cy+58), fill=tint(theme, 0.18))
+    # 商品（車內，分層）
+    d.rounded_rectangle(R(cx-40, cy-28, cx-14, cy+2), radius=3*S, fill=tint(theme, 0.40), outline=OUTLINE, width=3*S)
+    d.rounded_rectangle(R(cx-12, cy-40, cx+10, cy+2), radius=3*S, fill='white', outline=OUTLINE, width=3*S)
+    d.line(R(cx-6, cy-28, cx+4, cy-28), fill=tint(theme, 0.55), width=3*S)
+    d.ellipse(R(cx+10, cy-20, cx+32, cy+2), fill=GOLD, outline=OUTLINE, width=3*S)
+    # 車把＋車籃
+    d.line(R(cx-70, cy-36, cx-56, cy-36, cx-48, cy-8), fill=OUTLINE, width=ow)
+    d.polygon(R(cx-52, cy-8, cx+44, cy-8, cx+34, cy+28, cx-40, cy+28), fill=theme, outline=OUTLINE, width=ow)
+    for xx in (cx-22, cx+2, cx+24):
+        d.line(R(xx, cy-4, xx-2, cy+24), fill=tint(theme, 0.55), width=3*S)
+    d.line(R(cx-40, cy+28, cx-34, cy+38, cx+30, cy+38), fill=OUTLINE, width=ow)
+    # 輪子
+    for wx in (cx-28, cx+22):
+        d.ellipse(R(wx-8, cy+38, wx+8, cy+54), fill='white', outline=OUTLINE, width=ow)
+    # 焦點細節：金色下降箭頭徽章
+    gx, gy, gr = cx+54, cy-34, 20
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx, gy-10, gx, gy+6), fill=OUTLINE, width=5*S)
+    d.polygon(R(gx-9, gy+2, gx+9, gy+2, gx, gy+12), fill=OUTLINE)
+
+def illu_simplehouse(d, R, S, cx, cy, theme):
+    """簡約新建住宅＋捲尺＋金色 E 徽章（建築類型 E／簡化建築標準）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -30, 3, GOLD), (70, 40, 3, tint(theme, 0.5)),
+                         (-70, 40, 3, theme)))
+    d.ellipse(R(cx-56, cy+48, cx+52, cy+58), fill=tint(theme, 0.18))
+    # 房屋：白牆＋主題色屋頂
+    d.rectangle(R(cx-46, cy-12, cx+28, cy+52), fill='white', outline=OUTLINE, width=ow)
+    d.polygon(R(cx-58, cy-10, cx-9, cy-52, cx+40, cy-10), fill=theme, outline=OUTLINE, width=ow)
+    # 門與窗
+    d.rectangle(R(cx-18, cy+18, cx, cy+52), fill=tint(theme, 0.45), outline=OUTLINE, width=3*S)
+    for wx in (cx-38, cx+8):
+        d.rectangle(R(wx, cy+2, wx+14, cy+14), fill=tint(theme, 0.30), outline=OUTLINE, width=3*S)
+    # 捲尺（主題色殼＋金色尺帶）
+    tx, ty = cx+50, cy+34
+    d.rounded_rectangle(R(cx+22, ty+6, cx+66, ty+14), radius=2*S, fill=GOLD, outline=OUTLINE, width=2*S)
+    d.ellipse(R(tx-6, ty-10, tx+22, ty+18), fill=theme, outline=OUTLINE, width=ow)
+    d.ellipse(R(tx+3, ty-1, tx+13, ty+9), fill='white')
+    # 焦點細節：金色 E 徽章
+    gx, gy, gr = cx+48, cy-32, 20
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-6, gy-10, gx-6, gy+10), fill=OUTLINE, width=5*S)
+    for yy, w in ((gy-10, 14), (gy, 11), (gy+10, 14)):
+        d.line(R(gx-6, yy, gx-6+w, yy), fill=OUTLINE, width=5*S)
+
 ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              idcard=illu_idcard, camera=illu_camera, trophy=illu_trophy,
              bankcard=illu_bankcard, checklist=illu_checklist,
@@ -2727,7 +2862,10 @@ ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              strikeday=illu_strikeday, pensionrise=illu_pensionrise,
              platformclock=illu_platformclock,
              bnplcheck=illu_bnplcheck, bargaining=illu_bargaining,
-             helpline=illu_helpline, draftletter=illu_draftletter)
+             helpline=illu_helpline, draftletter=illu_draftletter,
+             fuelcap=illu_fuelcap, seedpot=illu_seedpot,
+             tariffdeal=illu_tariffdeal, cartdown=illu_cartdown,
+             simplehouse=illu_simplehouse)
 
 # ── 版型 ────────────────────────────────────────────────────
 
@@ -3048,93 +3186,79 @@ def make_chart_card(spec, path, week_label='W?', date_label=''):
 # ════════════════════════════════════════════════════════════
 # 每週卡片內容（範本：W29）——之後每週改這一段即可
 # ════════════════════════════════════════════════════════════
-WEEK = 'W48'
-DATE_RANGE = '2026/11/23-11/29'
+WEEK = 'W49'
+DATE_RANGE = '2026/11/30-12/06'
 
 CARDS = [
  dict(
-  theme='#D4740E', badges=[('能源與荷包', True), ('比價網統計', False)], illu='heatingbill',
-  title='冬季瓦斯費調漲：361 家業者平均漲 14%',
-  subtitle='Verivox 11/21 統計：12 月至 2 月陸續生效，電費也有 329 家調漲',
-  stats=[('361 家', '宣布調漲瓦斯費的基本供應業者'),
-         ('約 14%', '瓦斯平均漲幅（12 月至 2 月生效）')],
+  theme='#D4740E', badges=[('能源與荷包', True), ('內閣通過', False)], illu='fuelcap',
+  title='油價 1 月起設上限：加油站毛利封頂',
+  subtitle='內閣 12/2 通過法案與行政命令；燃油減稅 12/31 到期',
+  stats=[('12.2 ct', 'E10 每公升毛利上限'),
+         ('3 個月', '先試行到 2027 年 3 月底')],
   bullets=[
-   ('影響範圍', '估約 190 萬個瓦斯取暖家庭受影響；電費也有 329 家平均漲 8%。'),
-   ('原因', 'Verivox 專家 Storck：3 月伊朗戰爭後飆漲的批發價現在才轉嫁；儲氣偏低，恐再漲。'),
-   ('電費抵銷', '2027 年電力稅降到歐盟最低，每度約省 2.3 ct，可抵銷部分電價漲幅。'),
+   ('怎麼算', '聯邦卡特爾署每個工作日以批發價＋固定毛利＋加值稅算出最高價，首批預計 1/4 公布。'),
+   ('比草案嚴', '毛利從草案的 15–20 ct 砍到 12.2–16.1 ct；批發價改採較低區域均價、計算期拉長到 7 天。'),
+   ('高速公路', '高速公路加油站不再豁免，但依 ZDF 報導，上限比一般加油站高 35 ct。'),
   ],
-  takeaway=('因應建議', '收到漲價通知可在調價生效前行使特別解約權；基本供應本來就能提前兩週解約。'),
-  file='W48_圖卡1_冬季瓦斯費平均漲一成四.png'),
+  takeaway=('各方觀點', '經濟研究所 RWI 估一般加油站每年只省 €10–15；自由加油站協會警告小站恐撐不下去。仍待國會完成立法。'),
+  file='W49_圖卡1_油價一月起設上限.png'),
  dict(
-  theme='#2563EB', badges=[('消費者保護', True), ('歐盟新規', False)], illu='bnplcheck',
-  title='先買後付也算借貸：分期付款須先審信用',
-  subtitle='歐盟消費信貸新規 11/20 起適用，Klarna、PayPal 分期都納入',
-  stats=[('200 € 以下', '小額貸款首度納入消費信貸保護'),
-         ('3 個月內', '短期與零利率分期同樣適用')],
+  theme='#2E8B57', badges=[('退休理財', True), ('1/1 新制', False)], illu='seedpot',
+  title='養老帳戶 1 月上路：每年最高補 €540',
+  subtitle='取代 Riester：新約只收到 12/31，既有契約可續繳或轉入',
+  stats=[('€540', '每年基本補助上限'),
+         ('€300', '每名子女每年補助上限')],
   bullets=[
-   ('適用範圍', '先買後付、零利率分期、200 € 以下小額貸款、三個月內到期的借款都算消費信貸。'),
-   ('信用審查', '業者須先評估還款能力，確認大概還得起才能核貸；德國實施法今年 5 月公布。'),
-   ('評分透明', '評分左右核貸時，Schufa 等徵信機構須說明主因；社群與健康資料不得用於評分。'),
+   ('怎麼補', '自繳前 €360 每 1 歐元補 50 分、€360–1,800 補 25 分；每年至少自繳 €120 才有補助。'),
+   ('投資標的', '以基金、ETF 為主、不保本；各業者須提供年費上限 1% 的標準型產品，可線上開戶。'),
+   ('Riester', '新約只能簽到 12/31；既有契約照舊領補助，也可把餘額轉入新帳戶、不必退還補助。'),
   ],
-  takeaway=('購物提醒', '巴登-符騰堡邦（Baden-Württemberg）消保中心：分期被拒不會留下負面 Schufa 紀錄。'),
-  file='W48_圖卡2_先買後付須審信用.png'),
+  takeaway=('因應建議', '消保中心多建議別急著年底簽 Riester，新帳戶也可等評比出爐再開；低收入多子女家庭例外。'),
+  file='W49_圖卡2_個人養老帳戶一月上路.png'),
  dict(
-  theme='#C0392B', badges=[('汽車產業', True), ('勞資協商', False)], illu='bargaining',
-  title='金屬業 50 萬人罷工後，第四輪協商登場',
-  subtitle='11/25 起在 Mannheim 協商、截稿時尚無結果，全國約 370 萬人將比照',
-  stats=[('約 50 萬人', '三天全天罷工人數（工會統計）'),
-         ('5% vs 1.3%', '工會要求與資方提議調幅')],
+  theme='#C0392B', badges=[('汽車產業', True), ('勞資協約', False)], illu='tariffdeal',
+  title='金屬業協約達成：加薪 4.3%、不主動裁員',
+  subtitle='11/26 Mannheim 試點協約談成，各區 11/30 前陸續跟進',
+  stats=[('4.3%', '2027–28 年分兩階段調薪'),
+         ('€150–450', '一次性給付（依獲利率）')],
   bullets=[
-   ('罷工規模', '工會統計約 330 家工廠參與三天全天罷工，賓士 Sindelfingen、Rastatt、Bremen 等廠停產。'),
-   ('雙方立場', '工會要 12 個月加薪 5%；資方提 2027 年一次性給付、2028 年 7 月起調薪 1.3%。'),
-   ('試點協約', '由巴登-符騰堡邦（Baden-Württemberg）與北萊茵-西發利亞邦（Nordrhein-Westfalen）共同談判。'),
+   ('涵蓋', '巴登-符騰堡邦（Baden-Württemberg）與北萊茵-西發利亞邦（Nordrhein-Westfalen）先談成，全國約 370 萬人比照。'),
+   ('投資協約', '新設「投資與就業協約」：企業承諾在德投資、不主動裁員，可換取偏離協約的彈性，例如延長工時。'),
+   ('車廠', '福斯企業協約 12/15 在 Zwickau 續談，資方要 2027–28 年不加薪；賓士 12 月起推新一輪自願離職方案。'),
   ],
-  takeaway=('觀察重點', '若破局，工會可發動會員投票（需 75% 同意）走向無限期罷工；賓士另要求週工時增至 38 小時。'),
-  file='W48_圖卡3_金屬業第四輪協商.png'),
+  takeaway=('各方觀點', '雇主聯合會 Gesamtmetall 稱是「一大突破」；LBBW 首席經濟學家 Kraemer 警告勞動成本恐加速產業外移。'),
+  file='W49_圖卡3_金屬業協約加薪四點三.png'),
  dict(
-  theme='#7C3AED', badges=[('社會安全', True), ('官方報告', False)], illu='helpline',
-  title='家暴受害人數創新高：2025 年逾 28 萬人',
-  subtitle='聯邦刑事警察局（BKA）11/24 發布年度報告，七成受害者為女性',
-  stats=[('280,129 人', '2025 年家暴受害者（+2.8%）'),
-         ('209 人', '死於家暴的女性與女孩')],
+  theme='#2563EB', badges=[('物價', True), ('官方初估', False)], illu='cartdown',
+  title='11 月通膨降到 2.6%：能源仍漲近一成',
+  subtitle='聯邦統計局 11/30 初估，比 10 月的 2.8% 再回落',
+  stats=[('2.6%', '11 月消費者物價年增率（初估）'),
+         ('9.6%', '能源價格年增率，仍是主要推手')],
   bullets=[
-   ('伴侶暴力', '伴侶暴力受害者 179,940 人、79.4% 是女性，相當於每小時逾 16 名女性受害。'),
-   ('致命暴力', '共 292 人死於家暴，其中女性與女孩 209 人；130 起是現任或前任伴侶下手。'),
-   ('數位暴力', '女性數位暴力受害者增 15.7% 至 31,221 人；報告首次採用統一的「殺害女性」定義。'),
+   ('月比', '與 10 月相比物價下跌 0.5%；歐盟調和消費者物價指數（HVPI）年增 2.7%。'),
+   ('核心通膨', '扣除食品與能源的核心通膨微升到 2.2%（10 月 2.1%），服務類年增 2.6%。'),
+   ('央行', '歐元區 11 月通膨初估 3.7%；路透社調查的經濟學家一致預期歐洲央行 12 月再升息。'),
   ],
-  takeaway=('求助管道', '「對婦女暴力」求助專線 116 016 免費、全天候；2032 年起受害者依法有權獲得庇護所床位。'),
-  file='W48_圖卡4_家暴受害創新高.png'),
+  takeaway=('數據解讀', '燃油減稅年底到期、1 月油價上限能否接手是下一個變數；正式數據 12/10 公布。'),
+  file='W49_圖卡4_十一月通膨降到二點六.png'),
  dict(
-  theme='#0D9488', badges=[('聯邦預算', True), ('聯邦議院', False)], illu='reichstag',
-  title='2027 年聯邦預算創新高：5,609 億歐元',
-  subtitle='Merz 11/25 總辯論為預算辯護，聯邦議院預定 11/27 最終表決',
-  stats=[('5,609 億歐元', '2027 年聯邦總支出'),
-         ('約 1,230 億歐元', '核心預算新增借款')],
+  theme='#0D9488', badges=[('居住', True), ('內閣通過', False)], illu='simplehouse',
+  title='新屋可簡化規格：建造成本估省 10–15%',
+  subtitle='內閣 12/2 通過「建築類型 E」（Gebäudetyp E）法案',
+  stats=[('10–15%', '政府估計可省下的建造成本'),
+         ('2027 年中', '最快生效時間（仍待國會審議）')],
   bullets=[
-   ('借款', '加計基礎建設與國防特別基金，新增借款合計約 2,104 億歐元。'),
-   ('國防', '核心預算國防支出約 1,097 億歐元，比 2026 年多三分之一、近總支出五分之一。'),
-   ('最大項目', '勞動與社會部約 2,015 億歐元居各部會之首；電力稅全面調降的財源到最後仍有爭議。'),
+   ('改什麼', '業主與營造商可約定「基本標準」，省掉非必要的舒適規格；安全與居住健康要求不變。'),
+   ('租屋', '房東事先告知採此標準，租客不能只因規格低於一般水準就主張房屋有瑕疵。'),
+   ('誰推動', '司法部長 Hubig 擬案、建設部長 Hubertz（SPD）力推；適用範圍擴及戶外設施與重大維修。'),
   ],
-  takeaway=('各方觀點', 'Merz 稱國家「無法再負擔一切」；左翼黨（Die Linke）批社會刪減，綠黨（Grüne）譏為「沒有地基的木板屋」。'),
-  file='W48_圖卡5_2027預算本週表決.png'),
+  takeaway=('各方觀點', '租客協會要求設租金上限，確保省下的錢反映在租金；房東協會與營造業則嫌法律風險未解。'),
+  file='W49_圖卡5_建築類型E降低建造成本.png'),
 ]
 
 # 備用卡：不屬於本週正式圖卡，只用 --backup 產出（版主決定是否換入正式週報）
-BACKUP_CARDS = [
- dict(
-  theme='#2E8B57', badges=[('兵役', True), ('青年抗議', False)], illu='draftletter',
-  title='學生罷課反徵兵，自願從軍遠低於目標',
-  subtitle='11/20 全國罷課；2027 年 7 月起 18 歲男性須強制體檢',
-  stats=[('約 530 人', '年中前透過問卷招到的自願役'),
-         ('2 萬人', '2026 年自願役目標')],
-  bullets=[
-   ('罷課', '主辦單位稱逾 5 萬人、100 多城參加，訴求停止強制體檢；人數未經警方證實。'),
-   ('招募', '年中前寄出近 30 萬份兵役問卷、約 1,500 人受檢；國防部則稱報名明顯成長。'),
-   ('下一步', '2027 年起國會依半年報告檢討，人數不足可另立法啟動「必要時徵兵」。'),
-  ],
-  takeaway=('適用範圍', '兵役只適用德國國籍者；持台灣護照者不受影響，已入籍或具雙重國籍的子女則在範圍內。'),
-  file='W48_備用_反徵兵罷課與自願役.png'),
-]
+BACKUP_CARDS = []
 
 # ── 邦名德文全名檢查 ────────────────────────────────────────
 # CLAUDE.md 鐵則：提到聯邦邦一律寫「◯◯邦」並附德文全名，不可只給簡寫或只有中文。
