@@ -23,7 +23,8 @@ FB 排程：2026-12-13 20:00（Europe/Berlin）　IG 排程：2026-12-13 20:00�
 ⏳ 二、退休改革延到明年：45 年資方案卡關
 ▪️ 原定【耶誕前】送內閣，執政聯盟談不攏，改與新的資本型年金（Kapitalrente）明年整包處理
 ▪️ 現制：繳滿 45 年保費可比法定退休年齡【早 2 年】、不扣減領退休金（1964 年後出生者為 65 歲）
-▪️ 勞動部長 Schweitzer（SPD）草案改為只能【早 1 年】、過渡到 2047 年；CDU 秘書長 Hoppermann 說黨內過不了
+▪️ 勞動部長 Schweitzer（SPD）原案保留制度但收緊年資採計（失業給付、病假給付、Minijob 期間不再計入），估計約【27%】現有符合者失去資格；CDU 秘書長 Hoppermann 說黨內過不了
+▪️ 之後與總理府、內政部深夜協商的折衷版：改為只能【早 1 年】、過渡到 2047 年，但整個改革仍延到明年
 ▪️ 退休委員會 6 月的 33 項建議主張直接廢除；ZDF 政治晴雨表：【69%】民眾反對取消
 ▪️ 影響評估：延後代表現制繼續適用，近期退休的人不受影響，但明年的版本仍可能改變規則
 
@@ -31,23 +32,23 @@ FB 排程：2026-12-13 20:00（Europe/Berlin）　IG 排程：2026-12-13 20:00�
 ▪️ 總員工代表會【12/7】公布資方方案：在德國再減最多【12,500 個職位】，Audi 未證實也未否認數字
 ▪️ 拆解數字：這是 2025 年已議定、2029 年前減少 7,500 個職位之外的【新增上限】，全數實施累計約 2 萬個
 ▪️ 據報還包括底薪最多降【20%】、取消獲利分紅；IG Metall 稱 Ingolstadt 與 Neckarsulm 每 4 個職位就有 1 個受波及
-▪️ 約 1.5 萬人的 Neckarsulm 廠據報將導入新電動車款、保障到 2034 年後；雙方本週開始協商
+▪️ 2025 年未來協議保障【2033 年底前】不做經營性解僱，這項保障能否守住是談判焦點；雙方本週開始協商
 ▪️ 觀察重點：員工代表會主席 Schlagbauer 斥為「全面砍伐行動」；若推出合意解約（Aufhebungsvertrag），簽約前先確認失業給付等待期（Sperrzeit）
 
 🚆 四、德鐵 12/13 換新時刻表：長途票價不調漲
 ▪️ 往年 12 月常伴隨調價，今年長途彈性票、早鳥票與 BahnCard 25／50／100【全部不漲】
 ▪️ 漢堡–慕尼黑新增 ICE Sprinter，每向【每天 3 班】，只停漢諾威、紐倫堡
 ▪️ 柏林–斯圖加特 Sprinter 從每天 1 班增為 3 班；柏林–漢堡恢復【每半小時一班】
-▪️ 6–18 歲免費的青少年 BahnCard 25 延長到 2027 年底；柏林–漢諾威仍因整修繞道
+▪️ 漢堡–慕尼黑車程縮短 20 分鐘到 5 小時 20 分；柏林–漢諾威仍因整修繞道
 ▪️ 乘車提醒：德國月票（Deutschland-Ticket）【1/1 起每月 €66.80】
 ▪️ 📖 延伸閱讀：這篇你可能會喜歡 —— 德國月票訂閱、取消與解約教學 https://taiwanese-in-germany.com/posts/deutschland-ticket.html
 
 📋 五、機關 3 個月沒回覆，申請就視同核准
 ▪️ 聯邦內閣【12/9】通過行政程序法修正草案，把「擬制核准」（Genehmigungsfiktion）改為原則
-▪️ 資料齊全送件後，機關若在【3 個月】內未作決定，申請即視為核准
-▪️ 須實質審查、主要涉及個人情況的程序排除在外；DIHK 統計約【120 部】法律另設例外——居留這類個人案件很可能不適用
+▪️ 機關【1 個月】內沒要求補件，資料就視為齊全；之後【3 個月】仍未決定，申請即視為核准
+▪️ 主要涉及申請人個人情況的程序排除在外；草案第 11 條另整批排除約【120 部】法律，【居留法也在其中】
 ▪️ 草案也建立機關以自動化、包括 AI 系統作成行政處分的法律基礎；仍須聯邦議院與參議院通過
-▪️ 各方觀點：手工業界要求保障鄰近業者等第三人權利；業者團體擔心例外太多讓新制流於形式
+▪️ 各方觀點：德國工業聯合會 BDI 批評逾 120 項例外削弱加速效果；手工業界要求保障鄰近業者等第三人權利
 
 📚 資料來源
 AfD 邦總理：
@@ -56,14 +57,17 @@ https://www.nzz.ch/deutschland/politik/wahl-in-sachsen-anhalt-ulrich-siegmund-is
 https://www.zdfheute.de/politik/deutschland/lanz-soeder-sachsen-anhalt-siegmund-afd-cdu-stimmen-100.html
 https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-plaene-100.html
 https://www.tagesspiegel.de/politik/ab-tag-eins-welche-moglichkeiten-haben-ulrich-siegmund-und-sein-kabinett-jetzt-16380113.html
+https://www.lto.de/recht/nachrichten/n/ministerpraesident-wahl-landtag-sachsen-anhalt-siegmund-afd-wahlgang-live
 退休改革：
 https://www.handelsblatt.com/politik/deutschland/bundesregierung-rentenreform-verschoben-daran-hakt-es/100275933.html
 https://tagesspiegel.de/politik/dpa-grossreform-zeitplan-gekippt-rentenpaket-erst-nachstes-jahr-16379595.html
 https://www.wiwo.de/politik/deutschland/grossreform-rentenpaket-wird-verschoben-erst-naechstes-jahr-im-kabinett/100275825.html
+https://www.cash-online.de/a/rentenreform-rente-mit-63-cdu-spitze-lehnt-schweitzers-entwurf-ab-732761/
 Audi：
 https://www.handelsblatt.com/unternehmen/industrie/audi-operation-kahlschlag-vorstand-will-bis-zu-12.500-stellen-streichen/100275635.html
 https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html
 https://www.stuttgarter-zeitung.de/wirtschaft/massive-einsparungen-geplant-audi-will-12500-jobs-abbauen-und-gehaelter-kuerzen-betriebsrat-operation-kahlschlag-79829455.html
+https://www.porscheholding-newsroom.at/pressemeldungen/detail/2025-03-17-unternehmensleitung-und-betriebsrat-schliessen-zukunftsvereinbarung
 德鐵新時刻表：
 https://www.bahn.de/info/neue-angebote
 https://newstime.joyn.de/themen/panorama/fernverkehr-bahn-fahrplanwechsel2026-227569
@@ -72,6 +76,8 @@ https://berlin.t-online.de/region/berlin/id_101478356/fahrplanwechsel-der-bahn-d
 https://www.bmi.bund.de/SharedDocs/kurzmeldungen/DE/2026/12/vwvfg.html
 https://www.bundesregierung.de/breg-de/aktuelles/schnellere-behoerden-bescheide-2464384
 https://www.deutsche-handwerks-zeitung.de/kabinett-beschliesst-regel-gegen-buerokratische-langsamkeit-387710/
+https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/umweltschutz/aktuelles1/novelle-vwvfg-7252286
+https://bdi.eu/de/articles/energie-mobilitaet-und-umwelt/vwvfg-novelle-beschleunigung-braucht-breite-anwendung
 
 完整深度解析 → https://taiwanese-in-germany.com/posts/weekly-digest.html#dec7-13
 
@@ -79,7 +85,7 @@ https://www.deutsche-handwerks-zeitung.de/kabinett-beschliesst-regel-gegen-buero
 
 ========================================================================
 
-【IG 版（精簡版，554 字元）】
+【IG 版（精簡版，548 字元）】
 ------------------------------------------------------------------------
 
 🇩🇪 德國週報 W50｜12/7–12/13
@@ -87,13 +93,13 @@ AfD 邦總理、退休改革延後、Audi 裁員、德鐵新時刻表、機關�
 
 🏛️ AfD 首度拿下邦總理｜薩克森-安哈特邦（Sachsen-Anhalt）議會 12/8 第二輪以 44 票選出 Siegmund，AfD 只有 39 席，多出的票源成謎；百日計畫鎖定移民與退出公共廣播協約
 
-⏳ 退休改革延到明年｜45 年資免扣減提早退休談不攏，草案擬從早 2 年改為早 1 年；現制繼續適用，69% 民眾反對取消
+⏳ 退休改革延到明年｜45 年資免扣減提早退休談不攏，折衷版擬從早 2 年改為早 1 年；現制繼續適用，69% 民眾反對取消
 
 🚗 Audi 傳再減 12,500 職位｜員工代表會公布資方方案，在既有 7,500 個之外新增，另含底薪最多降 20%；Audi 未證實
 
 🚆 德鐵 12/13 換新時刻表｜長途票價與 BahnCard 不漲，漢堡–慕尼黑新增每天 3 班 Sprinter；德國月票 1/1 起 €66.80
 
-📋 機關 3 個月沒回覆就視同核准｜內閣 12/9 通過草案，約 120 部法律另設例外，居留這類個人案件很可能不適用
+📋 機關 3 個月沒回覆就視同核准｜內閣 12/9 通過草案，約 120 部法律整批排除，居留法也在其中
 
 📚 完整解析與來源 → FB 粉專或網站（連結在 bio）
 
