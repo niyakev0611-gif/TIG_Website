@@ -845,6 +845,61 @@ body { padding-left: 64px; }
   color: var(--tertiary);
 }
 
+/* ---------- SOCIAL LINKS（FB／IG／Threads 線條 icon；頂部右上角＋頁尾） ---------- */
+.social-links { display: flex; gap: 8px; }
+.social-link {
+  width: 36px; height: 36px;
+  display: inline-flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: var(--secondary);
+  border: 1.5px solid var(--border);
+  transition: background var(--duration), color var(--duration), border-color var(--duration);
+}
+.social-link svg { display: block; }
+.social-link:hover,
+.social-link:focus-visible {
+  color: var(--primary);
+  border-color: var(--primary);
+  background: rgba(128,128,128,.1);
+}
+
+/* 頂部：浮在頁面右上角（隨頁面捲走，不固定），落在各頁既有的上方留白內 */
+.social-top {
+  position: absolute;
+  top: 12px; right: 16px;
+  z-index: 50;
+  display: flex;
+  gap: 6px;
+}
+.social-top .social-link {
+  background: var(--navbar-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.social-top .social-link:hover { background: var(--navbar-bg); }
+@media (max-width: 768px) {
+  /* 與左上角漢堡鍵（40px、top 12px）對齊同一列 */
+  .social-top { right: 12px; }
+  .social-top .social-link { width: 40px; height: 40px; border-radius: 10px; border-width: 1px; border-color: var(--navbar-border); }
+}
+
+/* 頁尾：放在品牌說明下方 */
+.footer__social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.footer__social--solo { margin: 0 0 20px; }
+.footer__social-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--tertiary);
+}
+
 /* ---------- CATEGORY PAGE ---------- */
 .cat-hero {
   padding: 64px 0 48px;
