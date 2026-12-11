@@ -570,7 +570,7 @@ IG 曾因貼文超過字數上限被拒登（"Text des Beitrags ist zu lang"）�
 | ① | **PNG 放進 repo** | `assets/images/2026/weekly/W{N}_圖卡{i}_{主題}.png` |
 | ⓪′ | **日期一律寫整週** | 該 ISO 週的週一–週日（見上方「📅 日期一律寫整週」），圖卡註腳／`data.js` 的 `date`／`<h2>` 錨點與標題／FB・IG 標頭四處一致，**不可以跑稿當天為結尾** |
 | ② | **更新 `js/data.js`** | 在 `slug: 'weekly-digest'` 物件內：<br>　• `date:` 改成該週週日（如 `'2026-06-07'`）<br>　• `excerpt:` 改寫，把本週最大事件擺前面<br>　• `content:` 中 TOC 新增 `<li><a href="#jun{月}-{日}">...</a></li>`（最上方）<br>　• `content:` 中新增 `<h2 id="jun{月}-{日}">` 區段（最上方），包含：<br>　　　1 段 lead `<p>` 講本週重點<br>　　　每張卡：`<img>` → `<h3>` → `<p>` 深度內文 → `<p class="post-sources">📚 來源：...</p>`<br>　　結束接 `<hr>` 分隔 |
-| ③ | **跑 build** | `node scripts/build.js` 重生 `posts/weekly-digest.html`、`sitemap.xml`、`feed.xml` |
+| ③ | **轉 WebP＋跑 build** | 先 `python3 scripts/make_webp.py`（替新圖卡產生網站用的 `.webp`，PNG 保留給社群發文），再 `node scripts/build.js` 重生 `posts/weekly-digest.html`、`sitemap.xml`、`feed.xml`；build 會自動把有 WebP 的圖包成 `<picture>`、並替內文圖片加延遲載入 |
 | ④ | **commit、push、開 PR** | commit 訊息要明列「新增 W{N} 圖卡 + 更新 data.js + 重建靜態頁」三件事 |
 | ⑤ | **排程社群發文** | PR 合併、網站部署完成後：產 `social/weekly/W{N}_posts.json`（含 Threads 版）→ `node scripts/social-post.mjs --week {N} --dry-run` 給用戶過目 → OK 後正式排程（FB 原生排程 + IG／Threads launchd） |
 

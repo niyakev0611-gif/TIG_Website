@@ -66,6 +66,18 @@ function rewriteAssetPaths(html) {
     .replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:|data:)/g, '$1/');
 }
 
+// 有同名 .webp（由 scripts/make_webp.py 產生）的站內 PNG／JPG，包成 <picture>：
+// 支援 WebP 的瀏覽器載入 WebP（約省七成流量），其餘自動退回原圖。
+// <img> 本身維持指向原圖，所以 og:image 與 FB／IG 用的 PNG 網址都不受影響。
+function webpPictures(html) {
+  return html.replace(/<img\b[^>]*\bsrc="(\/assets\/[^"]+?)\.(png|jpe?g)"[^>]*>/gi, (tag, base) => {
+    let fsBase;
+    try { fsBase = decodeURIComponent(base); } catch { fsBase = base; }
+    if (!fs.existsSync(path.join(ROOT, fsBase + '.webp'))) return tag;
+    return `<picture><source srcset="${base}.webp" type="image/webp">${tag}</picture>`;
+  });
+}
+
 // 內文圖片延遲載入：第一張圖保留即時載入（首屏 LCP），其餘補 loading="lazy" decoding="async"。
 // 週報一頁兩百多張圖卡，沒有這步開頁就會一次下載全部 PNG。
 function lazyImages(html) {
@@ -125,7 +137,7 @@ const FOOTER_ABS  = absolutizeLinks(FOOTER_BLOCK);
 
 // ---------- Render a single post ----------
 function renderPost(post) {
-  const cleanContent = lazyImages(rewriteAssetPaths(cleanWordPressContent(post.content)));
+  const cleanContent = webpPictures(lazyImages(rewriteAssetPaths(cleanWordPressContent(post.content))));
   const canonical = `${SITE}/posts/${post.slug}.html`;
   const ogImageRaw = firstImage(cleanContent);
   const ogImage = ogImageRaw || `${SITE}/assets/og-default.png`;
