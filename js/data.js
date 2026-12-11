@@ -1081,21 +1081,21 @@ const POSTS = [
     slug: 'payback-amex-2026',
     title: 'PAYBACK American Express 免年費卡值不值得辦？推薦點數、集點率與 PLUS 方案全解析',
     date: '2026-09-12',
-    updated: '2026-10-29',
+    updated: '2026-12-11',
     categories: ['德國生活'],
     tags: ['American Express', 'PAYBACK', '信用卡', '省錢', 'Cashback', '推薦碼', '德國生活'],
-    excerpt: '（2026/10/29 更新：9/27 截止的雙方各 4.000 點加碼已結束，推薦點數以申辦頁當期顯示為準；PLUS 方案已於 10/13 上路。）透過推薦連結申辦 PAYBACK American Express 卡可拿 PAYBACK 點數歡迎禮——1 點等於 1 分歐元。這張卡終身免年費、附卡也免費，但日常回饋率只有 0.33%（在 PAYBACK 夥伴約 0.83%），Amex 在德國約 85% 商家能刷、小店常不收，而且它是每月全額扣款的簽帳卡。本文整理領點的五個條件（18 個月新客戶、發卡後 4–6 週入帳、12 個月內不可解約）、費用一覽、PAYBACK 點的四種用法，以及 10/13 已上路的 Amex PLUS 該不該升級（要年刷 €10,500 才回本）。',
+    excerpt: '（2026/10/29 更新：9/27 截止的雙方各 4,000 點加碼已結束，推薦點數以申辦頁當期顯示為準；PLUS 方案已於 10/13 上路。）透過推薦連結申辦 PAYBACK American Express 卡可拿 PAYBACK 點數歡迎禮——1 點等於 1 分歐元。這張卡終身免年費、附卡也免費，但日常回饋率只有 0.33%（在 PAYBACK 夥伴約 0.83%），Amex 在德國約 85% 商家能刷、小店常不收，而且它是每月全額扣款的簽帳卡。本文整理領點的五個條件（18 個月新客戶、發卡後 4–6 週入帳、12 個月內不可解約）、費用一覽、PAYBACK 點的四種用法，以及 10/13 已上路的 Amex PLUS 該不該升級（要年刷 €10,500 才回本）。',
     emoji: '💳',
     content: `
 <p class="post-meta-line"><em>德國知識小種子｜2026.09.12 發表 · 2026.10.29 更新 · 省錢情報</em></p>
 
-<p class="post-callout"><strong>⏰ 2026/10/29 更新：9/27 截止的「雙方各 4.000 點」加碼已經結束。</strong>推薦活動的點數會隨檔期變動，現在透過推薦連結申辦能拿多少點、有沒有附加條件（例如首月刷卡金額），<strong>一律以你點進申辦頁看到的當期內容為準</strong>。下文的加碼段落保留作為紀錄；集點率、PLUS 方案試算、領點條件與費用一覽等內容仍然適用。另外 PAYBACK MAX 已於 10/13 正式改制為 PLUS。</p>
+<p class="post-callout"><strong>⏰ 2026/10/29 更新：9/27 截止的「雙方各 4,000 點」加碼已經結束。</strong>推薦活動的點數會隨檔期變動，現在透過推薦連結申辦能拿多少點、有沒有附加條件（例如首月刷卡金額），<strong>一律以你點進申辦頁看到的當期內容為準</strong>。下文的加碼段落保留作為紀錄；集點率、PLUS 方案試算、領點條件與費用一覽等內容仍然適用。另外 PAYBACK MAX 已於 10/13 正式改制為 PLUS。</p>
 
-<p>（以下為 2026/9/12 發文時的內容，加碼已於 9/27 結束。）American Express 的推薦活動這個月加碼了：透過推薦連結申辦 <strong>PAYBACK American Express 卡</strong>，<strong>被推薦人與推薦人各拿 4.000 PAYBACK 點</strong>——PAYBACK 點 1 點等於 1 分歐元，<strong>4.000 點就是實打實的 €40</strong>。平常這個數字是 1.000 點，加碼<strong>只到 2026 年 9 月 27 日</strong>。這張卡本身<strong>終身免年費、附卡也免費</strong>，所以最壞的情況也只是「拿了 €40 之後把它放在抽屜裡」。</p>
+<p>（以下為 2026/9/12 發文時的內容，加碼已於 9/27 結束。）American Express 的推薦活動這個月加碼了：透過推薦連結申辦 <strong>PAYBACK American Express 卡</strong>，<strong>被推薦人與推薦人各拿 4,000 PAYBACK 點</strong>——PAYBACK 點 1 點等於 1 分歐元，<strong>4,000 點就是實打實的 €40</strong>。平常這個數字是 1,000 點，加碼<strong>只到 2026 年 9 月 27 日</strong>。這張卡本身<strong>終身免年費、附卡也免費</strong>，所以最壞的情況也只是「拿了 €40 之後把它放在抽屜裡」。</p>
 
 <p>但這 €40 不是無條件入帳：領這筆點數有五個條件，而且這張卡的<strong>日常回饋率其實不高</strong>、Amex 在德國也不是到處能刷。這篇把好處與代價一次攤開講清楚。</p>
 
-<p class="post-callout"><strong>📌 揭露與時效：</strong>本文的申辦連結是<strong>版主的推薦連結（Freundschaftswerbung）</strong>——你透過它申辦，<strong>你我都會拿到推薦點數</strong>，對你不會比較貴，也不會少拿。9/12 發文時的加碼（各 4.000 點）<strong>已於 9 月 27 日截止</strong>，目前點數以申辦頁當期顯示為準。</p>
+<p class="post-callout"><strong>📌 揭露與時效：</strong>本文的申辦連結是<strong>版主的推薦連結（Freundschaftswerbung）</strong>——你透過它申辦，<strong>你我都會拿到推薦點數</strong>，對你不會比較貴，也不會少拿。9/12 發文時的加碼（各 4,000 點）<strong>已於 9 月 27 日截止</strong>，目前點數以申辦頁當期顯示為準。</p>
 
 <nav class="post-toc" aria-label="本篇目錄">
   <p class="post-toc__title">快速跳轉</p>
@@ -1111,25 +1111,25 @@ const POSTS = [
   </ul>
 </nav>
 
-<img src="assets/images/2026/payback/PaybackAmex_圖卡1_雙方各四千點.png" alt="PAYBACK American Express 推薦加碼：被推薦人與推薦人各得 4.000 PAYBACK 點等於 40 歐元，活動至 2026 年 9 月 27 日，卡片終身免年費">
+<img src="assets/images/2026/payback/PaybackAmex_圖卡1_雙方各四千點.png" alt="PAYBACK American Express 推薦加碼：被推薦人與推薦人各得 4,000 PAYBACK 點等於 40 歐元，活動至 2026 年 9 月 27 日，卡片終身免年費">
 <h2 id="aktion">9 月加碼紀錄與版主實測查證（已於 9/27 結束）</h2>
 
-<p>American Express 的「Freundschaftswerbung」（好友推薦）平常給雙方各 1.000 點，這一檔加碼到<strong>各 4.000 點</strong>：</p>
+<p>American Express 的「Freundschaftswerbung」（好友推薦）平常給雙方各 1,000 點，這一檔加碼到<strong>各 4,000 點</strong>：</p>
 
 <table>
   <thead>
     <tr><th>對象</th><th>平常</th><th>加碼期間（至 2026/9/27）</th></tr>
   </thead>
   <tbody>
-    <tr><td>被推薦人（申辦的人）</td><td>1.000 點</td><td><strong>4.000 點 ≒ €40</strong></td></tr>
-    <tr><td>推薦人</td><td>1.000 點</td><td><strong>4.000 點 ≒ €40</strong></td></tr>
+    <tr><td>被推薦人（申辦的人）</td><td>1,000 點</td><td><strong>4,000 點 ≒ €40</strong></td></tr>
+    <tr><td>推薦人</td><td>1,000 點</td><td><strong>4,000 點 ≒ €40</strong></td></tr>
   </tbody>
 </table>
 
 <h3>版主做了什麼查證</h3>
-<p>推薦連結這種東西最怕「講的跟實際看到的不一樣」，所以這篇的數字不是從別人的部落格抄來的。版主<strong>用自己的推薦連結、在未登入的瀏覽器實測打開</strong>，也就是完全模擬「你點進去會看到什麼」——結果如下圖：頁面上 <strong>1.000 被劃掉、改成 4.000 PAYBACK 點</strong>，右上角掛著黃色的「<strong>Aktion bis 27.09.2026</strong>」標籤，下方列出卡片權益。</p>
+<p>推薦連結這種東西最怕「講的跟實際看到的不一樣」，所以這篇的數字不是從別人的部落格抄來的。版主<strong>用自己的推薦連結、在未登入的瀏覽器實測打開</strong>，也就是完全模擬「你點進去會看到什麼」——結果如下圖：頁面上 <strong>1,000 被劃掉、改成 4,000 PAYBACK 點</strong>，右上角掛著黃色的「<strong>Aktion bis 27.09.2026</strong>」標籤，下方列出卡片權益。</p>
 
-<img src="assets/images/2026/payback/PaybackAmex_官網_推薦頁實測.png" alt="American Express 推薦頁實測截圖：1.000 劃掉改成 4.000 PAYBACK 點，黃標 Aktion bis 27.09.2026，卡片權益列出終身免年費、每 3 歐元 1 點、附卡免費、90 天退貨保障">
+<img src="assets/images/2026/payback/PaybackAmex_官網_推薦頁實測.png" alt="American Express 推薦頁實測截圖：1,000 劃掉改成 4,000 PAYBACK 點，黃標 Aktion bis 27.09.2026，卡片權益列出終身免年費、每 3 歐元 1 點、附卡免費、90 天退貨保障">
 
 <p>另外有一個細節值得先講，因為它會影響你怎麼操作：<strong>官方頁面的大字寫「für die erste Zahlung」（首次刷卡後給點），但同一頁的腳註卻寫「前提是成功發卡……發卡後 4 到 6 週入帳」。</strong>兩種說法不完全一致。保險做法很簡單：<strong>拿到卡就先刷一筆</strong>，兩邊條件都滿足。</p>
 
@@ -1164,36 +1164,36 @@ const POSTS = [
   <tbody>
     <tr><td>費用</td><td><strong>€0</strong></td><td>€35／年</td><td>€35／年</td></tr>
     <tr><td>集點率</td><td>每 €3 1 點<br>（約 0.33%）</td><td>每 €3 2 點<br>（約 0.67%）</td><td>每 €3 2 點<br>（約 0.67%）</td></tr>
-    <tr><td>翻倍上限</td><td>—</td><td><strong>無上限</strong></td><td><strong>年消費 €20.000 為止</strong><br>超過回到每 €3 1 點</td></tr>
-    <tr><td>月度加碼</td><td>無</td><td>無</td><td>月消費 €3.500 給 250 點、<br>€5.000 給 1.000 點（不累計）</td></tr>
-    <tr><td>年度券包</td><td>無</td><td>無</td><td>線上購物 1.000 點、Expedia 15 倍券、<br>MILES 共享汽車 €10 券、獎品店 500 點</td></tr>
+    <tr><td>翻倍上限</td><td>—</td><td><strong>無上限</strong></td><td><strong>年消費 €20,000 為止</strong><br>超過回到每 €3 1 點</td></tr>
+    <tr><td>月度加碼</td><td>無</td><td>無</td><td>月消費 €3,500 給 250 點、<br>€5,000 給 1,000 點（不累計）</td></tr>
+    <tr><td>年度券包</td><td>無</td><td>無</td><td>線上購物 1,000 點、Expedia 15 倍券、<br>MILES 共享汽車 €10 券、獎品店 500 點</td></tr>
     <tr><td>誰能用</td><td>所有持卡人</td><td>2023 年起只留給既有客戶</td><td><strong>重新開放所有持卡人</strong></td></tr>
   </tbody>
 </table>
 
 <h4>要刷多少才值得升級 PLUS？</h4>
-<p>翻倍等於每 €1 多拿 0.33 分，所以把 €35 年費賺回來需要<strong>一年刷 €10.500</strong>。下表是「點數價值扣掉年費」之後的淨值（不含月度加碼與券包）：</p>
+<p>翻倍等於每 €1 多拿 0.33 分，所以把 €35 年費賺回來需要<strong>一年刷 €10,500</strong>。下表是「點數價值扣掉年費」之後的淨值（不含月度加碼與券包）：</p>
 
 <table>
   <thead>
     <tr><th>一年刷卡金額</th><th>免費版淨值</th><th>PLUS 淨值（已扣 €35）</th><th>差額</th></tr>
   </thead>
   <tbody>
-    <tr><td>€6.000</td><td>€20.0</td><td>€5.0</td><td><strong>−€15.0（升級是虧的）</strong></td></tr>
-    <tr><td>€10.500</td><td>€35.0</td><td>€35.0</td><td>€0（打平點）</td></tr>
-    <tr><td>€20.000</td><td>€66.7</td><td>€98.3</td><td>+€31.7</td></tr>
-    <tr><td>€30.000</td><td>€100.0</td><td>€131.7</td><td>+€31.7</td></tr>
-    <tr><td>€50.000</td><td>€166.7</td><td>€198.3</td><td>+€31.7</td></tr>
+    <tr><td>€6,000</td><td>€20.0</td><td>€5.0</td><td><strong>−€15.0（升級是虧的）</strong></td></tr>
+    <tr><td>€10,500</td><td>€35.0</td><td>€35.0</td><td>€0（打平點）</td></tr>
+    <tr><td>€20,000</td><td>€66.7</td><td>€98.3</td><td>+€31.7</td></tr>
+    <tr><td>€30,000</td><td>€100.0</td><td>€131.7</td><td>+€31.7</td></tr>
+    <tr><td>€50,000</td><td>€166.7</td><td>€198.3</td><td>+€31.7</td></tr>
   </tbody>
 </table>
 
-<p>注意最後三列：<strong>差額停在 €31.7 不動了</strong>。因為翻倍在年消費 €20.000 就封頂，之後刷再多，PLUS 的優勢也不會再增加——<strong>對大額消費者來說，這次改制其實是減碼</strong>：同樣年刷 €30.000，舊 MAX 淨值 €165、新 PLUS 只有 €131.7（少 €33）；年刷 €50.000 的人更是<strong>一年少賺 €100</strong>。</p>
+<p>注意最後三列：<strong>差額停在 €31.7 不動了</strong>。因為翻倍在年消費 €20,000 就封頂，之後刷再多，PLUS 的優勢也不會再增加——<strong>對大額消費者來說，這次改制其實是減碼</strong>：同樣年刷 €30,000，舊 MAX 淨值 €165、新 PLUS 只有 €131.7（少 €33）；年刷 €50,000 的人更是<strong>一年少賺 €100</strong>。</p>
 
-<p>還有一個沒被明講的矛盾值得注意：<strong>月度加碼的門檻與翻倍上限打架</strong>。月消費 €3.500 換算成年消費是 €42.000，早就超過 €20.000 的翻倍上限——換句話說，<strong>刷得多到能拿月度加碼的人，同時也是被上限砍最兇的人</strong>。</p>
+<p>還有一個沒被明講的矛盾值得注意：<strong>月度加碼的門檻與翻倍上限打架</strong>。月消費 €3,500 換算成年消費是 €42,000，早就超過 €20,000 的翻倍上限——換句話說，<strong>刷得多到能拿月度加碼的人，同時也是被上限砍最兇的人</strong>。</p>
 
-<p class="post-callout"><strong>⚠️ 手上有 PAYBACK MAX 的人請注意：</strong>10/13 起<strong>已自動轉成 PLUS，不需要你同意</strong>（2026/10/29 補註：轉換已生效；異議期限依你收到的 Amex 通知）。不想轉的人要主動提出異議（依報導，期限落在轉換日前，Amex 會另行通知；提出後 MAX 隨即終止、已繳年費按比例退還）。<strong>以你收到的 Amex 官方通知為準</strong>——年刷金額在 €20.000 以內的人其實條件沒變差，還多了券包與月度加碼，多半沒必要退。</p>
+<p class="post-callout"><strong>⚠️ 手上有 PAYBACK MAX 的人請注意：</strong>10/13 起<strong>已自動轉成 PLUS，不需要你同意</strong>（2026/10/29 補註：轉換已生效；異議期限依你收到的 Amex 通知）。不想轉的人要主動提出異議（依報導，期限落在轉換日前，Amex 會另行通知；提出後 MAX 隨即終止、已繳年費按比例退還）。<strong>以你收到的 Amex 官方通知為準</strong>——年刷金額在 €20,000 以內的人其實條件沒變差，還多了券包與月度加碼，多半沒必要退。</p>
 
-<p><strong>結論：</strong>年刷不到 €10.500 就維持免費版，這也是絕大多數人的情況；本文其餘部分講的都是免費版。</p>
+<p><strong>結論：</strong>年刷不到 €10,500 就維持免費版，這也是絕大多數人的情況；本文其餘部分講的都是免費版。</p>
 
 <hr>
 
@@ -1248,20 +1248,20 @@ const POSTS = [
 
 <hr>
 
-<img src="assets/images/2026/payback/PaybackAmex_圖卡6_五個條件.png" alt="拿到 4.000 PAYBACK 點的五個條件：18 個月新客戶認定、須從推薦連結申辦、發卡後 4 到 6 週入帳、12 個月內不可解約、須通過 SCHUFA 與收入審核">
+<img src="assets/images/2026/payback/PaybackAmex_圖卡6_五個條件.png" alt="拿到 4,000 PAYBACK 點的五個條件：18 個月新客戶認定、須從推薦連結申辦、發卡後 4 到 6 週入帳、12 個月內不可解約、須通過 SCHUFA 與收入審核">
 <h2 id="bedingungen">想拿到推薦點數的五個條件</h2>
 
 <p>這些條件都寫在推薦頁的腳註裡，字很小但每一條都會讓點數飛掉：</p>
 
 <ol>
   <li><strong>你必須算「新客戶」</strong>：申請前 <strong>18 個月內</strong>不能是<strong>同一款</strong>德國 Amex 卡的主卡持有人——<strong>不論當初為什麼終止</strong>（撤回、解約、退出都算）。持有其他款 Amex 卡不影響這一款的資格。</li>
-  <li><strong>一定要從推薦連結進去申辦</strong>：直接到官網申請只會拿到一般的 1.000 點歡迎禮。</li>
+  <li><strong>一定要從推薦連結進去申辦</strong>：直接到官網申請只會拿到一般的 1,000 點歡迎禮。</li>
   <li><strong>要成功發卡（並建議立刻刷一筆）</strong>：點數在<strong>發卡後 4 到 6 週</strong>入帳；如前所述，官方大字說「首次刷卡」、腳註說「成功發卡」，刷一筆最保險。</li>
   <li><strong>12 個月內不要解約或換卡</strong>：發卡後一年內解約或更換卡種，<strong>點數資格會被追溯取消</strong>。想「領完就跑」的人請把日期記下來。</li>
   <li><strong>要通過審核</strong>：年滿 18 歲、主要居住地在德國、有 SEPA 區的歐元帳戶、通過 SCHUFA 與收入審核。另外你得是 PAYBACK 會員（申辦流程中可以順便註冊）。</li>
 </ol>
 
-<p class="post-callout"><strong>💡 給想當推薦人的人：</strong>你自己拿到卡之後也可以推薦別人。Amex 對推薦獎勵設有上限——<strong>每個日曆年最多 50.000 點</strong>；加碼檔期間，官方保留限制成功推薦筆數的權利。要推薦前先到你的 Amex 帳戶後台看當期條件。</p>
+<p class="post-callout"><strong>💡 給想當推薦人的人：</strong>你自己拿到卡之後也可以推薦別人。Amex 對推薦獎勵設有上限——<strong>每個日曆年最多 50,000 點</strong>；加碼檔期間，官方保留限制成功推薦筆數的權利。要推薦前先到你的 Amex 帳戶後台看當期條件。</p>
 
 <hr>
 
@@ -1560,16 +1560,16 @@ const POSTS = [
   },
   {
     slug: 'visa-bonus-cashback-2026',
-    title: 'Visa 官方活動：網購 2% 現金回饋——只認線上付款、不限商家國別，9/15–11/15 上限 €15',
+    title: 'Visa 官方活動：網購 2% 現金回饋（9/15–11/15，已結束）——只認線上付款、不限商家國別，上限 €15',
     date: '2026-07-19',
-    updated: '2026-12-05',
+    updated: '2026-12-11',
     categories: ['德國生活'],
     tags: ['Visa', 'Cashback', '現金回饋', '省錢', '信用卡', '金融卡', '網購', '德國生活'],
     excerpt: 'Visa Bonus 秋季線上購物檔「KLICK. BEZAHLT. CASHBACK.」9/15–11/15（已結束）：用德國發行的 Visa 卡線上付款，單筆 €75 以內回饋 2%、每人上限 €15。與夏季檔的差別在判定基準——這次只認線上付款、實體店刷卡不計，但不限商家國別，Amazon.de、Zalando 等德國網店同樣回饋，不必出國。誰能參加、哪些卡被排除（Prepaid／V PAY／Klarna）、N26 與 BBVA 為何不行、怎麼兩分鐘完成註冊——版主實測＋官方截圖一次整理。',
 
     emoji: '💳',
     content: `
-<p class="post-meta-line"><em>德國知識小種子｜2026.07.19 發表 · 2026.09.16 更新 · 省錢情報</em></p>
+<p class="post-meta-line"><em>德國知識小種子｜2026.07.19 發表 · 2026.12.05 更新 · 省錢情報</em></p>
 
 <p>Visa 在德國的官方回饋計畫「<strong>Visa Bonus</strong>」推出秋季線上購物檔<strong>「KLICK. BEZAHLT. CASHBACK.」</strong>：<strong>9/15–11/15 期間，用德國發行的 Visa 卡線上付款回饋 2% 現金</strong>，每人最多拿 €15。跟夏季檔的差別在<strong>判定基準換了</strong>——夏季檔看消費地點（德國以外才算、實體店可以），<strong>秋季檔看付款方式：只有線上付款才算，實體店刷卡一律不計</strong>；好處是<strong>不限商家國別</strong>，Amazon.de、Zalando 這類德國網店同樣回饋，不必出國。不用抽獎、沒有最低消費門檻，但有幾個容易踩雷的細節（單筆上限、排除卡種），這篇一次整理清楚，附版主實測註冊截圖。</p>
 
@@ -1694,14 +1694,31 @@ const POSTS = [
   },
   {
     slug: 'world-cup-2026-special',
-    title: '2026 世界盃特別報導：德國爆冷、日本不敗、黑馬攪局——32 強前夕戰況全解析',
+    title: '2026 世界盃特別報導：德國 32 強 PK 出局、西班牙二度封王——小組賽到決賽全回顧',
     date: '2026-06-27',
+    updated: '2026-12-11',
     categories: ['專題報導'],
     tags: ['世界盃', '2026世界盃', '德國隊', '日本隊', '足球', '德國時事'],
-    excerpt: '四屆冠軍德國 6/25 爆冷 1：2 不敵厄瓜多，卻仍以 E 組第一晉級 32 強；日本三戰不敗、次輪硬碰巴西；厄瓜多扳倒德國、挪威 Haaland 兩戰 4 球睽違 28 年回歸、維德角首度參賽就晉級。本屆首見 48 隊新制與史上第一輪「32 強」淘汰賽——六張圖卡＋深度解析一次看懂。',
+    excerpt: '【賽後更新】德國 6/29 在 32 強與巴拉圭 1：1 戰成平手、PK 大戰 3：4 落敗，隊史首度在世界盃 PK 大戰輸球；日本補時被巴西絕殺、1：2 止步；西班牙 7/19 延長賽 1：0 擊敗阿根廷，第二度奪冠。以下保留 32 強前夕的完整戰況：四屆冠軍德國 6/25 爆冷 1：2 不敵厄瓜多，卻仍以 E 組第一晉級 32 強；日本三戰不敗、次輪硬碰巴西；厄瓜多扳倒德國、挪威 Haaland 兩戰 4 球睽違 28 年回歸、維德角首度參賽就晉級。本屆首見 48 隊新制與史上第一輪「32 強」淘汰賽——六張圖卡＋深度解析一次看懂。',
     emoji: '⚽',
     content: `
-<p class="post-meta-line"><em>德國知識小種子｜2026.06.27 發表 · 2026 FIFA 世界盃特別報導</em></p>
+<p class="post-meta-line"><em>德國知識小種子｜2026.06.27 發表 · 2026.12.11 補上賽後回顧 · 2026 FIFA 世界盃特別報導</em></p>
+
+<h2 id="aftermath">🏁 賽後回顧：德國、日本都止步 32 強，西班牙封王</h2>
+
+<p>本文寫於 32 強開打前夕，以下先補上最終結果，原本的小組賽解析保留在後面。</p>
+
+<ul>
+<li><strong>德國 1：1 巴拉圭，PK 大戰 3：4 出局</strong>（6/29，Foxborough）：巴拉圭的 Enciso 在第 42 分鐘先馳得點，Havertz 第 54 分鐘扳平，延長賽仍分不出勝負，PK 大戰德國以 3：4 落敗——這是<strong>德國隊史第一次在世界盃 PK 大戰輸球</strong>（過去四次全勝）。賽前德國 FIFA 排名第 10、巴拉圭第 41，被外電列為本屆最大冷門之一；加上 2018、2022 兩屆小組出局，德國已經<strong>連續三屆世界盃早早打包</strong>。</li>
+<li><strong>日本 1：2 巴西</strong>（6/29，休士頓）：佐野海舟第 29 分鐘替日本先進一球，Casemiro 第 56 分鐘扳平，Martinelli 在補時第 6 分鐘絕殺。日本至今仍未在世界盃淘汰賽贏過任何一場。</li>
+<li><strong>西班牙 1：0 阿根廷（延長賽）</strong>（7/19，紐約大都會人壽球場）：Ferran Torres 第 106 分鐘攻破僵局，西班牙繼 2010 年後<strong>第二度奪冠</strong>。</li>
+</ul>
+
+<p class="post-sources">📚 來源：<a href="https://www.sportschau.de/fussball/fifa-wm-2026/von-deutschland-ist-nicht-mehr-uebrig-presse-zerreisst-dfb-team,pressestimmen-deutschland-paraguay-100.html" target="_blank" rel="noopener noreferrer">Sportschau｜德國對巴拉圭賽後媒體評論</a> · <a href="https://www.espn.com/soccer/match/_/gameId/760489/paraguay-germany" target="_blank" rel="noopener noreferrer">ESPN｜Germany 1-1 Paraguay</a> · <a href="https://www.aljazeera.com/amp/sports/2026/6/29/paraguay-shock-germany-in-shootout-win-for-one-of-all-time-world-cup-upsets" target="_blank" rel="noopener noreferrer">Al Jazeera｜Paraguay shock Germany in shootout</a> · <a href="https://www.aljazeera.com/sports/2026/6/29/martinelli-scores-late-as-brazil-beat-japan-2-1-enter-world-cup-last-16" target="_blank" rel="noopener noreferrer">Al Jazeera｜Brazil beat Japan 2-1</a> · <a href="https://www.skysports.com/football/brazil-vs-japan/report/549839" target="_blank" rel="noopener noreferrer">Sky Sports｜Brazil vs Japan</a> · <a href="https://www.zdfheute.de/sport/fussball-wm/fussball-wm-2026-finale-spanien-argentinien-new-jersey-100.html" target="_blank" rel="noopener noreferrer">ZDF｜Ferran Torres 射進致勝球、西班牙奪冠</a> · <a href="https://datencenter.dfb.de/datencenter/weltmeisterschaft/2026-in-usa-mexiko-kanada/finale/spanien-argentinien-2412755" target="_blank" rel="noopener noreferrer">DFB 資料中心｜決賽 西班牙－阿根廷</a></p>
+
+<hr>
+
+<h2 id="pre-r32">以下為 32 強前夕的原始報導（2026/06/27）</h2>
 
 <p>2026 美加墨世界盃小組賽進入最後一輪，綠茵場上劇情急轉直下：四屆冠軍<strong>德國 6/25 竟以 1：2 不敵厄瓜多</strong>，卻仍以 E 組第一晉級；<strong>日本三戰不敗</strong>、亞洲之光再起；而從厄瓜多、挪威到大西洋小島維德角，一票「黑馬」正把本屆攪得天翻地覆。本屆首度採 <strong>48 隊新制</strong>，史上第一次出現「32 強」淘汰賽。以下用六張圖卡，帶你一次看懂。</p>
 
@@ -3780,7 +3797,7 @@ const POSTS = [
     slug: 'german-tax-guide-2026',
     title: '2026 德國報稅攻略',
     date: '2026-03-29',
-    updated: '2026-07-17',
+    updated: '2026-12-11',
     categories: ["來德生活必辦事項"],
     tags: [],
     excerpt: '2025 課稅年度的一般申報期限已於 2026 年 7 月 31 日屆滿——有義務者要盡快補交（逾期金每月至少 €25），委託稅務師者則延到 2027 年 3 月 1 日；沒有申報義務、純想退稅的人不受限制，可回溯 4 年。誰有義務申報、能扣什麼、2025 年度有哪些新規定，一次看懂。',
@@ -3790,7 +3807,7 @@ const POSTS = [
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p class="">在德國雖然不是所有人都有報稅義務，但只要月收入超過410歐元就會被自動扣稅。而我們每個人都有可能被預扣比較多稅，加上我們又有一些因為家庭、工作或學校的開銷，申報這些開銷每年可以讓你有機會拿回被多扣的稅款，多退少補，大部分的人都是可以退到稅的，只有少數人可能會被要求補稅。根據德國聯邦統計局的數據，<strong>平均德國納稅人的退稅金額約為1007至1072歐元</strong>！等於你花大概1小時的時間是值得的😆</p>
+<p class="">在德國雖然不是所有人都有報稅義務，但受僱者的薪資稅（Lohnsteuer）每個月都由雇主直接從薪水預扣。預扣是依稅卡級別粗估的，每個人都有可能被預扣比較多稅，加上我們又有一些因為家庭、工作或學校的開銷，申報這些開銷每年可以讓你有機會拿回被多扣的稅款，多退少補，大部分的人都是可以退到稅的，只有少數人可能會被要求補稅。根據德國聯邦統計局的數據，<strong>平均德國納稅人的退稅金額約為1007至1072歐元</strong>！等於你花大概1小時的時間是值得的😆</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -3833,7 +3850,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">特殊扣除項目(如搬家或)</li>
+<li class="">特殊扣除項目（如因工作搬家、在職進修的費用）</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
@@ -4067,9 +4084,10 @@ const POSTS = [
     slug: 'dm-tax-refund',
     title: '德國藥妝店DM退稅攻略',
     date: '2024-08-25',
+    updated: '2026-12-11',
     categories: ["來德生活必辦事項"],
-    tags: [],
-    excerpt: '德國DM藥妝店的退稅流程如下: 購物時請店家開立收據和退稅單。退稅單通常是一張A4大小的表格，需填寫姓名、住址和護照號碼。新型的是直接跟發票聯在一起的。 離境時在機場海關蓋章。如果忘記拿退稅單，海關也可以提供一張A4讓你填寫資料，不過建議是…',
+    tags: ["DM", "退稅", "Tax Free", "旅遊"],
+    excerpt: '來德國玩的家人朋友在 DM 買了一大袋，回台前能把消費稅拿回來嗎？可以，但有三個法定條件：住在歐盟以外、同一張發票超過 €50、購買後第三個月底前帶出歐盟。本文整理從結帳開退稅單、機場海關蓋章，到回 DM 退現金或郵寄退款的完整流程——也提醒持德國居留的台灣人：看的是居住地不是國籍，你不能退。',
     emoji: '🛍️',
     content: `<!-- wp:paragraph -->
 <p class="">德國DM藥妝店的退稅流程如下:</p>
@@ -4077,7 +4095,7 @@ const POSTS = [
 
 <!-- wp:list {"ordered":true} -->
 <ol class="wp-block-list"><!-- wp:list-item -->
-<li class="">購物時請店家開立收據和退稅單。退稅單通常是一張A4大小的表格，需填寫姓名、住址和護照號碼<a href="https://solln.pixnet.net/blog/post/43207864" target="_blank" rel="noreferrer noopener"></a>。新型的是直接跟發票聯在一起的。</li>
+<li class="">購物時請店家開立收據和退稅單。退稅單通常是一張A4大小的表格，需填寫姓名、住址和護照號碼。新型的是直接跟發票聯在一起的。</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -4085,7 +4103,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">蓋到海關張後，退稅方式有以下幾種：<!-- wp:list -->
+<li class="">蓋到海關章後，退稅方式有以下幾種：<!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
 <li class="">三年內親自到DM店鋪退現金（這表示是你下次入境才能退到稅）</li>
 <!-- /wp:list-item -->
@@ -4095,7 +4113,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">將退稅單郵寄至DM公司，地址如下，退稅金會轉帳至歐盟境內銀行帳戶<a href="https://www.safetytaxfree.com/2017/10/18/%E5%BE%B7%E5%9B%BDdm%E6%97%A5%E5%8C%96%E8%B6%85%E5%B8%82%E9%80%80%E7%A8%8E%E6%94%BB%E7%95%A5%E4%B8%8E%E9%A1%BB%E7%9F%A5?lang=zh-hans" target="_blank" rel="noreferrer noopener"></a>。但代表你需要一個歐元的銀行帳戶</li>
+<li class="">將退稅單郵寄至DM公司，地址如下，退稅金會轉帳至歐盟境內銀行帳戶。但代表你需要一個歐元的銀行帳戶</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></li>
 <!-- /wp:list-item --></ol>
@@ -4128,38 +4146,42 @@ const POSTS = [
 <!-- /wp:tadv/classic-paragraph -->
 
 <!-- wp:paragraph -->
-<p class="">注意事項:</p>
+<p class="">注意事項（2026/12 依德國海關與《加值稅法》§ 6 Abs. 3a UStG 重新查核）:</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list -->
 <ul class="wp-block-list"><!-- wp:list-item -->
-<li class="">單張退稅單對應的消費金額需至少<strong>超過50歐元</strong><a href="https://www.safetytaxfree.com/2017/10/18/%E5%BE%B7%E5%9B%BDdm%E6%97%A5%E5%8C%96%E8%B6%85%E5%B8%82%E9%80%80%E7%A8%8E%E6%94%BB%E7%95%A5%E4%B8%8E%E9%A1%BB%E7%9F%A5?lang=zh-hans" target="_blank" rel="noreferrer noopener"></a>。<em>（2024資訊）</em></li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">退稅人必須是非歐盟長居人士。</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">退稅期限為三年<a href="https://solln.pixnet.net/blog/post/43207864" target="_blank" rel="noreferrer noopener"></a><a href="https://www.safetytaxfree.com/2017/10/18/%E5%BE%B7%E5%9B%BDdm%E6%97%A5%E5%8C%96%E8%B6%85%E5%B8%82%E9%80%80%E7%A8%8E%E6%94%BB%E7%95%A5%E4%B8%8E%E9%A1%BB%E7%9F%A5?lang=zh-hans" target="_blank" rel="noreferrer noopener"></a>。</li>
+<li class=""><strong>同一張發票含稅金額必須超過 €50</strong>：這是 2020 年起寫進《加值稅法》的法定門檻（§ 6 Abs. 3a UStG），2026 年仍然適用。看的是單張發票，不是整趟旅程加總——在 DM 想退稅，盡量一次結帳。</li>
+<li class=""><strong>看居住地，不看國籍</strong>：德國海關明講，能不能退取決於你的居住地是否在歐盟以外，護照是哪一國的並不重要。從台灣來玩的家人朋友可以退；<strong>持德國居留、住在德國的台灣人則不能退</strong>，即使拿的是台灣護照。</li>
+<li class=""><strong>購買後第三個月底前要帶出歐盟</strong>：商品必須在購買月份之後第三個月結束前，放在個人行李裡離開歐盟（例如 1 月買的，最晚 4 月底出境），而且出境時要讓海關看到<strong>未使用、原包裝</strong>的商品——別把要退稅的保養品先拆來用，也別先放進託運行李。</li>
+<li class="">蓋好章之後的退款方式與期限（例如回 DM 店鋪退現金的期限）屬於 DM 自家的規定，以結帳時店員的說明或退稅單上的印刷文字為準。</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
-<p class=""></p>
-<!-- /wp:paragraph -->`
+<p class="post-sources">📚 來源：<a href="https://zoll.de/EN/Private-individuals/Travel/Leaving-Germany/Tax-free-shopping/tax-free-shopping.html" target="_blank" rel="noopener noreferrer">德國海關（Zoll）｜Tax-free shopping（以居住地認定）</a> · <a href="https://www.ihk.de/wiesbaden/international/import/export-ueber-den-ladentisch-1252228" target="_blank" rel="noopener noreferrer">IHK Wiesbaden｜Export über den Ladentisch（€50 門檻與三個月期限）</a> · <a href="https://daressalam.diplo.de/tz-de/service/-/2593422" target="_blank" rel="noopener noreferrer">德國外交部｜出境退稅說明（商品須未使用、原包裝）</a></p>`
   },
   {
     slug: 'schufa-free',
     title: '如何免費申請德國Schufa證明',
     date: '2024-02-01',
-    updated: '2026-09-17',
+    updated: '2026-12-11',
     categories: ["來德生活必辦事項", "德國生活"],
-    tags: ["Schufa", "免費", "德國", "證明"],
-    excerpt: '三步驟免費在家就申請德國Schufa證明 點此連結 選擇左邊紙本的 填寫個人資料（只有姓名、出生年月日跟住址是必填，我連email都沒給他們，更遑論證件影本了） 他們會用個人資料去調你在聯合信用中心的信用紀錄，說實在的證件影本跟Email真…',
+    tags: ["Schufa", "免費", "德國", "證明", "Datenkopie", "租屋"],
+    excerpt: '在德國租房常被要求附上 Schufa 信用紀錄，但不必花錢買 BonitätsCheck：依個資保護規則（DSGVO）第 15 條，你可以免費申請資料副本（Datenkopie），線上填表或寄一封信就好，約一到兩週紙本寄到家。本文整理 2026 年的申請方式、要注意的付費陷阱，以及 2026 年 3 月起可免費線上查看分數的新帳戶。',
     emoji: '📊',
     content: `<!-- wp:paragraph -->
-<p class="">三步驟免費在家就申請德國Schufa證明 <a href="https://www.meineschufa.de/de/datenkopie?etcc_cmp=schufa.de&amp;etcc_med=%20Link/Referrer-schufa.de&amp;et_cmp_seg5=Schnelleinstiege&amp;et_cmp_seg4=dako" target="_blank" rel="noreferrer noopener">點此連結</a></p>
+<p class="">Schufa（Schutzgemeinschaft für allgemeine Kreditsicherung）是德國最大的民間信用評等機構，有點像台灣的聯合徵信中心。租房、辦手機門號、申請信用卡時，對方常會查你的 Schufa 紀錄，房東也常要求你自己附上一份。</p>
+
+<h3>📌 2026/12 更新：現在怎麼免費申請</h3>
+<ul>
+<li><strong>免費的是「資料副本」（Datenkopie）</strong>：依個資保護規則（DSGVO）第 15 條，你有權免費取得 Schufa 存了你哪些資料，不需要說明理由。Schufa 網站上另外有付費的 BonitätsCheck 與月費方案，<strong>申請資料副本不需要買任何付費方案</strong>，填表時看到付費選項直接略過。</li>
+<li><strong>線上申請</strong>：到 <a href="https://www.meineschufa.de/de/datenkopie" target="_blank" rel="noopener noreferrer">meineschufa.de 的 Datenkopie 頁面</a> 填表送出，紙本會郵寄到家，多半一到兩週收到。</li>
+<li><strong>郵寄申請</strong>：寫一封簡單的信，附上姓名、出生日期與地址，寄到 SCHUFA Holding AG, Postfach 10 25 66, 44725 Bochum 即可。</li>
+<li><strong>2026 年 3 月底起的新功能</strong>：Schufa 開放免費的數位帳戶，可以隨時線上查看自己的分數；但含完整明細的資料副本仍維持<strong>每年一次免費</strong>。</li>
+</ul>
+<p class="post-sources">📚 來源：<a href="https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/so-verlangen-sie-auskunft-bei-schufa-co-12756" target="_blank" rel="noopener noreferrer">消費者保護中心（Verbraucherzentrale）｜如何向 Schufa 等機構申請資料</a> · <a href="https://www.pcwelt.de/article/1199539/schufa-auskunft-kostenlos-beantragen-so-geht-s.html" target="_blank" rel="noopener noreferrer">PC-Welt｜Schufa 免費資料副本申請教學</a></p>
+
+<h3>2024 年的申請畫面（舊版網站，僅供參考）</h3>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":961,"sizeSlug":"full","linkDestination":"none"} -->
@@ -4171,7 +4193,7 @@ const POSTS = [
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
-<p class="">他們會用個人資料去調你在聯合信用中心的信用紀錄，說實在的證件影本跟Email真的不用給，少點個資外洩的疑慮</p>
+<p class="">他們會用個人資料去調你在 Schufa 的信用紀錄，說實在的證件影本跟Email真的不用給，少點個資外洩的疑慮</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":962,"sizeSlug":"full","linkDestination":"none"} -->
@@ -4179,7 +4201,7 @@ const POSTS = [
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
-<p class=""><strong>2026 年 9 月更新：</strong>依個資保護規則（DSGVO）第 15 條，<strong>每年一次的免費資料副本（Datenkopie）依然存在</strong>，線上申請入口仍是 <code>meineschufa.de</code> 的 Datenkopie 頁面，也可以改用郵寄（SCHUFA Holding AG, Postfach 102566, 44725 Bochum）或電子郵件申請。線上送出後多半 1 至 2 週會收到。另一項新變化是：<strong>2026 年 3 月底起，SCHUFA 提供免費的數位帳戶，可以隨時線上查看自己的分數</strong>；但含完整明細的資料副本仍維持<strong>每年一次免費</strong>的上限。</p>
+
 <!-- /wp:paragraph -->`
   },
   {
@@ -5892,18 +5914,25 @@ const POSTS = [
   },
   {
     slug: 'ebay-phishing',
-    title: 'Ebay Kleinanzeige Phishing 德國Ebay網路釣魚詐騙',
+    title: 'Kleinanzeigen（原 eBay Kleinanzeigen）網路釣魚詐騙：我差點把兩張信用卡都交出去',
     date: '2023-04-01',
+    updated: '2026-12-11',
     categories: ["德國生活"],
-    tags: ["ebay", "Kleinanzeige", "德國", "詐騙"],
-    excerpt: '前言 一直都覺得我算是小心警慎的人，尤其是在網路釣魚詐騙上，沒想到這件事也會發生在我身上，算是學了一課。只能說詐騙釣魚的手法真的日新月異，弄得非常逼真，這次可以說是已經受騙上當了。希望能藉由我的經驗，警惕其他在德國的台灣朋友們。 經過 住在…',
+    tags: ["Kleinanzeigen", "ebay", "Kleinanzeige", "德國", "詐騙", "網路釣魚"],
+    excerpt: '在德國二手平台 Kleinanzeigen（2023 年 5 月以前叫 eBay Kleinanzeigen）賣東西，買家一句「用 Sicher Zahlen 付款、去垃圾信件匣看通知」，就把我帶進仿冒得幾可亂真的假網站，連信用卡背面的安全碼都輸了進去。這篇用截圖還原詐騙集團的每一步，整理三個我當下忽略的警訊，以及事後鎖卡、換卡的處理經過。',
     emoji: '⚠️',
-    content: `<!-- wp:heading {"level":3} -->
+    content: `<!-- wp:paragraph -->
+<p>📌 <strong>2026/12 更新：</strong>文中提到的 eBay Kleinanzeigen 已於 <strong>2023 年 5 月 16 日改名為 Kleinanzeigen</strong>，網址改為 kleinanzeigen.de。這是因為平台早在 2021 年就賣給了挪威的分類廣告集團 Adevinta、與 eBay 分家，改名後登入帳號與刊登中的商品都不受影響。下面的經過發生在改名前，所以保留當時的稱呼；但詐騙手法到今天仍然常見，判斷原則也沒變：<strong>賣東西收款，永遠不需要提供信用卡號、到期日與背面的安全碼（CVV）</strong>；買家要你的 email、要你離開平台改用 email 或通訊軟體聯絡，就該提高警覺。</p>
+<!-- /wp:paragraph -->
+
+<p class="post-sources">📚 來源：<a href="https://adevinta.com/press-releases/adevintas-ebay-kleinanzeigen-is-now-kleinanzeigen/" target="_blank" rel="noopener noreferrer">Adevinta｜eBay Kleinanzeigen is now Kleinanzeigen（官方新聞稿）</a> · <a href="https://borncity.com/blog/2023/05/02/ebay-kleinanzeigen-ab-16-mai-2023-nur-noch-kleinanzeigen-de/" target="_blank" rel="noopener noreferrer">Born's Tech and Windows World｜2023/5/16 起改用 kleinanzeigen.de</a></p>
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">前言</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>一直都覺得我算是小心警慎的人，尤其是在網路釣魚詐騙上，沒想到這件事也會發生在我身上，算是學了一課。只能說詐騙釣魚的手法真的日新月異，弄得非常逼真，這次可以說是已經受騙上當了。希望能藉由我的經驗，警惕其他在德國的台灣朋友們。</p>
+<p>一直都覺得我算是小心謹慎的人，尤其是在網路釣魚詐騙上，沒想到這件事也會發生在我身上，算是學了一課。只能說詐騙釣魚的手法真的日新月異，弄得非常逼真，這次可以說是已經受騙上當了。希望能藉由我的經驗，警惕其他在德國的台灣朋友們。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -5911,7 +5940,7 @@ const POSTS = [
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>住在德國的朋友們應該都很熟悉Ebay，在台灣可能沒什麼知名度，不過在這算是網購電商的二三哥了吧。Ebay有個Ebay Kleinanzeige的網站，基本上就是類似我們蝦皮自己放東西上去賣，通常都是那種家裡用不到或是二手的商品，放上去便宜賣。這次放了一個全新的Google Nest Hub 2上去，因為自己用不到了，所以想說便宜賣。</p>
+<p>住在德國的朋友們應該都很熟悉Ebay，在台灣可能沒什麼知名度，不過在這算是網購電商的二三哥了吧。Ebay有個Ebay Kleinanzeige的網站（現已改名 Kleinanzeigen，見文首說明），基本上就是類似我們蝦皮自己放東西上去賣，通常都是那種家裡用不到或是二手的商品，放上去便宜賣。這次放了一個全新的Google Nest Hub 2上去，因為自己用不到了，所以想說便宜賣。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -6007,7 +6036,7 @@ const POSTS = [
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
-<p>兩間信用卡公司也都似乎司空見慣了，沒有跟我多收任何費用，新卡大約三天後就寄到家了，把舊的卡剪了，然後新卡開通，真的算是學了一課。網路上，<strong>不要相信任何人，不要亂點任何可疑的網址，不要輕易把信用卡的資訊給出去</strong>（也是為什麼我喜歡用Revolut跟Paypal的原因，Revolut有虛擬拋棄一次性的信用卡、Paypal不會把你的信用卡資訊給第三方）這次完全沒有冷靜思考，細想之後，發覺怎麼會那麼笨上鉤，在這裡分享給大家我的經驗，希望你們不要重蹈覆徹！</p>
+<p>兩間信用卡公司也都似乎司空見慣了，沒有跟我多收任何費用，新卡大約三天後就寄到家了，把舊的卡剪了，然後新卡開通，真的算是學了一課。網路上，<strong>不要相信任何人，不要亂點任何可疑的網址，不要輕易把信用卡的資訊給出去</strong>（也是為什麼我喜歡用Revolut跟Paypal的原因，Revolut有虛擬拋棄一次性的信用卡、Paypal不會把你的信用卡資訊給第三方）這次完全沒有冷靜思考，細想之後，發覺怎麼會那麼笨上鉤，在這裡分享給大家我的經驗，希望你們不要重蹈覆轍！</p>
 <!-- /wp:paragraph -->`
   },
   {
@@ -6552,11 +6581,12 @@ const POSTS = [
   },
   {
     slug: 'pension-certificate',
-    title: '德國養老退休金證明如何申請Rentenversicherungsbeiträge',
+    title: '德國退休保險繳費紀錄（Versicherungsverlauf）怎麼申請？永居、入籍都要附，免費線上申請',
     date: '2023-03-22',
+    updated: '2026-12-11',
     categories: ["來德生活必辦事項", "德國生活"],
-    tags: ["德國", "養老金"],
-    excerpt: '申請德國永久居留權的一項條件是，繳納德國養老退休金的證明。問題來了，究竟要如何申請呢？ 這篇會一步一步教你如何線上申請，坐在家裡等紙本寄到😆 首先先上德國養老退休金的官方網站（點我！我是超連結） 選擇左邊數來第三個Rente-捲到最底下-選…',
+    tags: ["德國", "養老金", "退休保險", "Versicherungsverlauf", "Rentenversicherungsbeiträge", "永居"],
+    excerpt: '申請德國永居與入籍，都要附上退休保險繳費紀錄（Versicherungsverlauf）。這份文件可以在德國退休保險局（DRV）官網免費線上申請，不用註冊帳號，只要退休保險號碼，約一週紙本就寄到家。本文整理 2026 年現行的申請方式、保險號碼去哪找、為什麼常常只拿到「去年底為止」的紀錄，以及要避開的收費代辦網站。',
     emoji: '👴',
     content: `<!-- wp:paragraph {"textColor":"foreground"} -->
 <p class="has-foreground-color has-text-color">申請德國永久居留權的一項條件是，繳納德國養老退休金的證明。問題來了，究竟要如何申請呢？</p>
@@ -6564,6 +6594,26 @@ const POSTS = [
 
 <!-- wp:paragraph {"textColor":"foreground"} -->
 <p class="has-foreground-color has-text-color">這篇會一步一步教你如何線上申請，坐在家裡等紙本寄到😆</p>
+
+<h3>📌 2026/12 更新：現在怎麼申請</h3>
+
+<p>德國退休保險局（Deutsche Rentenversicherung，DRV）的官網已經改版，下方 2023 年的逐步截圖僅供參考。現行做法如下：</p>
+
+<ul>
+<li><strong>入口</strong>：DRV 官網的「<a href="https://www.deutsche-rentenversicherung.de/DRV/DE/Online-Services/informationen_anfordern.html" target="_blank" rel="noopener noreferrer">Online-Services → Informationen anfordern</a>」，選 <strong>Versicherungsverlauf</strong>（保險繳費紀錄）。</li>
+<li><strong>不用註冊帳號</strong>：填入<strong>退休保險號碼（Versicherungsnummer）</strong>與姓名、地址等個人資料即可送出，紀錄以紙本郵寄到家。同一個頁面也能申請退休金試算（Rentenauskunft）等其他文件。</li>
+<li><strong>保險號碼在哪裡</strong>：薪資單（Gehaltsabrechnung）上就有，也印在當初寄給你的社會保險證明（Sozialversicherungsausweis）上，是一串含英文字母的 12 碼號碼。</li>
+<li><strong>想線上直接看</strong>：持有可線上認證的德國證件（eID），也可以登入 DRV 的客戶入口網站（Kundenportal）處理。</li>
+<li><strong>完全免費，小心收費代辦網站</strong>：DRV 各地分局 2026 年多次發布警告，有私人網站把這些免費文件包裝成收費服務。請認明 <strong>deutsche-rentenversicherung.de</strong> 官方網域再填資料。</li>
+</ul>
+
+<p>為什麼常常只拿到「去年底為止」的紀錄？雇主是在隔年初才把前一年的薪資與保費資料整批申報給 DRV，所以年初申請時，去年的紀錄常常還沒進系統。若外事局（Ausländerbehörde）或入籍機關要求涵蓋到最近幾個月，可以另外附上最近的薪資單，證明保費仍持續在繳。</p>
+
+<p>📖 這份紀錄最常用在申請永居——版主送件時被要了哪些文件，請看〈<a href="/posts/blue-card-permanent-residence-experience.html">藍卡換永居：只有 B1 不夠</a>〉。</p>
+
+<p class="post-sources">📚 來源：<a href="https://www.deutsche-rentenversicherung.de/DRV/DE/Online-Services/informationen_anfordern.html" target="_blank" rel="noopener noreferrer">Deutsche Rentenversicherung｜Online-Services 申請文件</a> · <a href="https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-01-22-leistungen-kostenfrei" target="_blank" rel="noopener noreferrer">DRV Rheinland｜網路代辦業者對免費服務收費（2026/01/22）</a></p>
+
+<h3>2023 年的申請過程（舊版網站，僅供參考）</h3>
 <!-- /wp:paragraph -->
 
 <!-- wp:list {"ordered":true,"textColor":"foreground"} -->
@@ -6572,7 +6622,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li>選擇左邊數來第三個Rente-捲到最底下-選擇Allgemine Info （退休金 － 一般資訊）</li>
+<li>選擇左邊數來第三個Rente-捲到最底下-選擇Allgemeine Info （退休金 － 一般資訊）</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
