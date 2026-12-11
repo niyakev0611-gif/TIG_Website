@@ -4,7 +4,7 @@
    ============================================================ */
 
 /* Noto Sans TC（內文）+ LXGW WenKai TC（標題手寫感）+ Inter（西文） */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+@import url('fonts.css'); /* 自架字型（原 Google Fonts），見 css/fonts.css */
 
 /* ---------- CSS Variables ---------- */
 :root {

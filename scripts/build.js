@@ -112,7 +112,7 @@ function getRelated(post) {
 }
 
 // ---------- Shared HTML chunks (copy verbatim from post.html so look/feel matches) ----------
-const HEAD_CSP = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://analytics.google.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />`;
+const HEAD_CSP = `<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://analytics.google.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />`;
 
 // Extract sidebar (hamburger + nav) and search overlay as separate, balanced blocks
 const POST_SRC = fs.readFileSync(path.join(ROOT, 'post.html'), 'utf8');
