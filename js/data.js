@@ -6664,6 +6664,17 @@ function h(tag, className, text) {
   return el;
 }
 
+// 首頁與頁尾「最新文章」用：週報固定第一，其餘依發布日（date）由新到舊。
+// 不依賴 POSTS 陣列的手動順序。刻意不用 updated 排序——舊文小幅修訂
+// （例如標註活動已結束）不該把它推回首頁、擠掉真正的新文章。
+function getRecentPosts(n) {
+  const digest = POSTS.filter(p => p.slug === 'weekly-digest');
+  const rest = POSTS
+    .filter(p => p.slug !== 'weekly-digest')
+    .sort((a, b) => b.date.localeCompare(a.date));
+  return digest.concat(rest).slice(0, n);
+}
+
 // All unique categories with counts
 const CATEGORIES = [
   { name: '來德生活必辦事項', emoji: '📋', desc: '來德國前後必知的實用資訊' },

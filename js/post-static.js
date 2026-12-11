@@ -66,7 +66,7 @@ function initProgressBar() {
 function renderFooterLinks() {
   const list = document.getElementById('footerLinks');
   if (!list || typeof POSTS === 'undefined') return;
-  POSTS.slice(0, 5).forEach(p => {
+  getRecentPosts(5).forEach(p => {
     const li = document.createElement('li');
     const a = document.createElement('a');
     a.href = `/posts/${p.slug}.html`;
