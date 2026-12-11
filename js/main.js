@@ -69,7 +69,7 @@ function renderRecentPosts() {
   const grid = document.getElementById('postsGrid');
   if (!grid) return;
 
-  const recent = POSTS.slice(0, 6);
+  const recent = getRecentPosts(6);
   recent.forEach(post => {
     const card = createPostCard(post);
     grid.appendChild(card);
@@ -104,7 +104,7 @@ function createPostCard(post) {
 function renderFooterLinks() {
   const list = document.getElementById('footerLinks');
   if (!list) return;
-  POSTS.slice(0, 5).forEach(post => {
+  getRecentPosts(5).forEach(post => {
     const li = document.createElement('li');
     const a = document.createElement('a');
     a.href = `/posts/${post.slug}.html`;

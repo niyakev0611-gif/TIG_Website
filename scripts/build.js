@@ -66,6 +66,16 @@ function rewriteAssetPaths(html) {
     .replace(/(\s(?:src|href)=")(?!https?:|\/\/|\/|#|mailto:|tel:|data:)/g, '$1/');
 }
 
+// 內文圖片延遲載入：第一張圖保留即時載入（首屏 LCP），其餘補 loading="lazy" decoding="async"。
+// 週報一頁兩百多張圖卡，沒有這步開頁就會一次下載全部 PNG。
+function lazyImages(html) {
+  let seen = 0;
+  return html.replace(/<img\b(?![^>]*\bloading=)/gi, (m) => {
+    seen++;
+    return seen === 1 ? m : '<img loading="lazy" decoding="async"';
+  });
+}
+
 // Estimate reading minutes (350 Chinese chars per minute, matches post.js)
 function readingTime(html) {
   const text = html.replace(/<[^>]+>/g, '');
@@ -115,7 +125,7 @@ const FOOTER_ABS  = absolutizeLinks(FOOTER_BLOCK);
 
 // ---------- Render a single post ----------
 function renderPost(post) {
-  const cleanContent = rewriteAssetPaths(cleanWordPressContent(post.content));
+  const cleanContent = lazyImages(rewriteAssetPaths(cleanWordPressContent(post.content)));
   const canonical = `${SITE}/posts/${post.slug}.html`;
   const ogImageRaw = firstImage(cleanContent);
   const ogImage = ogImageRaw || `${SITE}/assets/og-default.png`;
@@ -318,7 +328,11 @@ function renderFeed() {
   <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml" />
 ${items.map(p => {
   const url = `${SITE}/posts/${p.slug}.html`;
-  const cleaned = cleanWordPressContent(p.content);
+  // 週報是單頁滾動累積的長文（數百張圖卡），全文塞進 RSS 會讓 feed 膨脹到 MB 級，
+  // 只放摘要＋連結；其他文章維持全文。
+  const cleaned = p.slug === 'weekly-digest'
+    ? `<p>${escapeXml(p.excerpt || '')}</p><p><a href="${url}">閱讀完整週報 →</a></p>`
+    : cleanWordPressContent(p.content);
   return `  <item>
     <title>${escapeXml(p.title)}</title>
     <link>${url}</link>
