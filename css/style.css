@@ -4,7 +4,7 @@
    ============================================================ */
 
 /* Noto Sans TC（內文）+ LXGW WenKai TC（標題手寫感）+ Inter（西文） */
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=LXGW+WenKai+TC:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+@import url('fonts.css'); /* 自架字型（原 Google Fonts），見 css/fonts.css */
 
 /* ---------- CSS Variables ---------- */
 :root {
@@ -96,6 +96,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; display: block; }
+/* build.js 會把有 WebP 版本的圖包進 <picture>；display: contents 讓這層包裝不產生任何版面框 */
+picture { display: contents; }
 a { color: inherit; text-decoration: none; }
 button { font-family: inherit; cursor: pointer; border: none; background: none; }
 ul, ol { list-style: none; }
