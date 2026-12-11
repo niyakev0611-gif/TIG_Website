@@ -2816,6 +2816,87 @@ def illu_simplehouse(d, R, S, cx, cy, theme):
     for yy, w in ((gy-10, 14), (gy, 11), (gy+10, 14)):
         d.line(R(gx-6, yy, gx-6+w, yy), fill=OUTLINE, width=5*S)
 
+def illu_statehouse(d, R, S, cx, cy, theme):
+    """邦議會建築（三角山牆柱廊、無圓頂）＋金色鑰匙徽章（邦政權更迭／組閣執政）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-70, -34, 3, GOLD), (-72, 22, 3, tint(theme, 0.5)),
+                         (70, 40, 3, theme)))
+    d.ellipse(R(cx-62, cy+48, cx+58, cy+58), fill=tint(theme, 0.18))
+    # 基座台階（兩層）
+    d.rounded_rectangle(R(cx-62, cy+40, cx+58, cy+50), radius=3*S,
+                        fill=tint(theme, 0.25), outline=OUTLINE, width=3*S)
+    d.rounded_rectangle(R(cx-54, cy+30, cx+50, cy+40), radius=3*S,
+                        fill='white', outline=OUTLINE, width=3*S)
+    # 柱廊：5 根白柱
+    for dx in (-40, -20, 0, 20, 40):
+        d.rectangle(R(cx-2+dx-6, cy-4, cx-2+dx+6, cy+30), fill='white', outline=OUTLINE, width=3*S)
+    # 簷部
+    d.rounded_rectangle(R(cx-56, cy-16, cx+52, cy-2), radius=3*S, fill=theme, outline=OUTLINE, width=ow)
+    # 三角山牆（淡主題色）＋中央圓窗
+    d.polygon(R(cx-60, cy-16, cx-2, cy-48, cx+56, cy-16), fill=tint(theme, 0.45), outline=OUTLINE, width=ow)
+    d.ellipse(R(cx-9, cy-35, cx+5, cy-21), fill='white', outline=OUTLINE, width=3*S)
+    # 屋頂小旗
+    d.line(R(cx-2, cy-48, cx-2, cy-57), fill=OUTLINE, width=3*S)
+    d.polygon(R(cx-2, cy-57, cx+14, cy-54, cx-2, cy-51), fill=theme, outline=OUTLINE)
+    # 焦點細節：金色鑰匙徽章（執政權）
+    gx, gy, gr = cx+56, cy-30, 19
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.ellipse(R(gx-11, gy-6, gx-1, gy+4), outline=OUTLINE, width=3*S)
+    d.line(R(gx-1, gy-1, gx+11, gy-1), fill=OUTLINE, width=3*S)
+    d.line(R(gx+7, gy-1, gx+7, gy+5), fill=OUTLINE, width=3*S)
+    d.line(R(gx+11, gy-1, gx+11, gy+6), fill=OUTLINE, width=3*S)
+
+def illu_workbadge(d, R, S, cx, cy, theme):
+    """員工識別證＋掛繩＋金色減號徽章（裁員／職位縮減）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -40, 3, GOLD), (-70, 34, 3, tint(theme, 0.5)),
+                         (72, -46, 3, theme)))
+    d.ellipse(R(cx-54, cy+48, cx+52, cy+58), fill=tint(theme, 0.18))
+    # 後層：另一張識別證（分層表達深度）
+    d.rounded_rectangle(R(cx-18, cy-22, cx+40, cy+52), radius=7*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=ow)
+    # 掛繩
+    d.line(R(cx-40, cy-56, cx-22, cy-30), fill=theme, width=6*S)
+    d.line(R(cx+10, cy-56, cx-8, cy-30), fill=theme, width=6*S)
+    # 前景識別證
+    d.rounded_rectangle(R(cx-46, cy-32, cx+16, cy+48), radius=7*S,
+                        fill='white', outline=OUTLINE, width=ow)
+    d.rounded_rectangle(R(cx-43, cy-29, cx+13, cy-16), radius=4*S, fill=theme)
+    d.rounded_rectangle(R(cx-22, cy-36, cx-8, cy-26), radius=3*S, fill='white', outline=OUTLINE, width=3*S)
+    # 人像
+    d.ellipse(R(cx-25, cy-10, cx-5, cy+10), fill=tint(theme, 0.45), outline=OUTLINE, width=3*S)
+    d.pieslice(R(cx-33, cy+10, cx+3, cy+42), start=180, end=360,
+               fill=tint(theme, 0.45), outline=OUTLINE, width=3*S)
+    d.line(R(cx-34, cy+34, cx+4, cy+34), fill=tint(theme, 0.55), width=3*S)
+    # 焦點細節：金色減號徽章
+    gx, gy, gr = cx+52, cy+12, 20
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-10, gy, gx+10, gy), fill=OUTLINE, width=6*S)
+
+def illu_approvalstamp(d, R, S, cx, cy, theme):
+    """申請文件＋審查時鐘＋金色核准勾徽章（期限內未決視同核准／行政程序）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -44, 3, GOLD), (-72, 30, 3, tint(theme, 0.5)),
+                         (70, 50, 3, theme)))
+    d.ellipse(R(cx-56, cy+48, cx+58, cy+58), fill=tint(theme, 0.18))
+    # 申請文件
+    d.rounded_rectangle(R(cx-54, cy-46, cx+10, cy+50), radius=6*S, fill='white', outline=OUTLINE, width=ow)
+    d.rectangle(R(cx-51, cy-43, cx+7, cy-32), fill=theme)
+    for i, w in enumerate((44, 34, 40, 26)):
+        yy = cy-20 + i*12
+        d.line(R(cx-44, yy, cx-44+w, yy), fill=tint(theme, 0.45), width=3*S)
+    # 審查時鐘（主題色外圈＋白色錶面）
+    kx, ky, kr = cx+28, cy+20, 28
+    d.ellipse(R(kx-kr, ky-kr, kx+kr, ky+kr), fill=theme, outline=OUTLINE, width=ow)
+    d.ellipse(R(kx-20, ky-20, kx+20, ky+20), fill='white', outline=OUTLINE, width=3*S)
+    d.line(R(kx, ky, kx, ky-13), fill=OUTLINE, width=4*S)
+    d.line(R(kx, ky, kx+10, ky+5), fill=OUTLINE, width=4*S)
+    d.ellipse(R(kx-3, ky-3, kx+3, ky+3), fill=OUTLINE)
+    # 焦點細節：金色核准勾徽章
+    gx, gy, gr = cx+50, cy-32, 20
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-10, gy+1, gx-3, gy+8, gx+10, gy-7), fill=OUTLINE, width=5*S, joint='curve')
+
 ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              idcard=illu_idcard, camera=illu_camera, trophy=illu_trophy,
              bankcard=illu_bankcard, checklist=illu_checklist,
@@ -2865,7 +2946,9 @@ ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              helpline=illu_helpline, draftletter=illu_draftletter,
              fuelcap=illu_fuelcap, seedpot=illu_seedpot,
              tariffdeal=illu_tariffdeal, cartdown=illu_cartdown,
-             simplehouse=illu_simplehouse)
+             simplehouse=illu_simplehouse,
+             statehouse=illu_statehouse, workbadge=illu_workbadge,
+             approvalstamp=illu_approvalstamp)
 
 # ── 版型 ────────────────────────────────────────────────────
 
@@ -3186,93 +3269,92 @@ def make_chart_card(spec, path, week_label='W?', date_label=''):
 # ════════════════════════════════════════════════════════════
 # 每週卡片內容（範本：W29）——之後每週改這一段即可
 # ════════════════════════════════════════════════════════════
-WEEK = 'W49'
-DATE_RANGE = '2026/11/30-12/06'
+WEEK = 'W50'
+DATE_RANGE = '2026/12/07-12/13'
 
 CARDS = [
  dict(
-  theme='#D4740E', badges=[('能源與荷包', True), ('內閣通過', False)], illu='fuelcap',
-  title='油價 1 月起設上限：加油站毛利封頂',
-  subtitle='內閣 12/2 通過法案與行政命令；燃油減稅 12/31 到期',
-  stats=[('12.2 ct', 'E10 每公升毛利上限'),
-         ('3 個月', '先試行到 2027 年 3 月底')],
+  theme='#7C3AED', badges=[('邦政局', True), ('史上首次', False)], illu='statehouse',
+  title='AfD 首度拿下邦總理：44 票過半當選',
+  subtitle='薩克森-安哈特邦（Sachsen-Anhalt）議會 12/8 選出 Siegmund',
+  stats=[('44／83', '第二輪得票（過半門檻 42 票）'),
+         ('5 票', 'AfD 39 席之外的票源成謎')],
   bullets=[
-   ('怎麼算', '聯邦卡特爾署每個工作日以批發價＋固定毛利＋加值稅算出最高價，首批預計 1/4 公布。'),
-   ('比草案嚴', '毛利從草案的 15–20 ct 砍到 12.2–16.1 ct；批發價改採較低區域均價、計算期拉長到 7 天。'),
-   ('高速公路', '高速公路加油站不再豁免，但依 ZDF 報導，上限比一般加油站高 35 ct。'),
+   ('CDU 開除', '圖林根邦（Thüringen）前 CDU 主席 Mohring 接任新政府次長，CDU 聯邦理事會一致通過啟動開除黨籍程序。'),
+   ('新內閣', '8 名部長全是男性；該邦 AfD 被邦憲法保衛局列為「確定右翼極端」，如今由 AfD 籍內政部長主管該局。'),
+   ('百日計畫', '首要處理「失控的移民」：擴大遣返拘留、要求庇護申請者勞動；並擬退出公共廣播邦際協約。'),
   ],
-  takeaway=('各方觀點', '經濟研究所 RWI 估一般駕駛人每年只省 €10–15；自由加油站協會警告小站恐撐不下去。仍待國會完成立法。'),
-  file='W49_圖卡1_油價一月起設上限.png'),
+  takeaway=('各方觀點', 'Merz 稱是「深刻的轉折」，仍書面祝賀；Söder 懷疑有 CDU 議員倒戈，CDU 否認；Siegmund 稱防火牆「是幻想」。'),
+  file='W50_圖卡1_AfD首度拿下邦總理.png'),
  dict(
-  theme='#2E8B57', badges=[('退休理財', True), ('1/1 新制', False)], illu='seedpot',
-  title='養老帳戶 1 月上路：每年最高補 €540',
-  subtitle='取代 Riester：新約只收到 12/31，既有契約可續繳或轉入',
-  stats=[('€540', '每年基本補助上限'),
-         ('€300', '每名子女每年補助上限')],
+  theme='#7C3AED', badges=[('邦政局', True), ('圖解', False)], illu='ballotbox',
+  title='邦總理怎麼選？秘密投票、最多三輪',
+  subtitle='薩克森-安哈特邦（Sachsen-Anhalt）議會 83 席，門檻看全體席次',
+  stats=[('42 票', '前兩輪門檻（全體 83 席過半）'),
+         ('25 票', '第二高票：CDU 的 Zieschang')],
   bullets=[
-   ('怎麼補', '自繳前 €360 每 1 歐元補 50 分、€360–1,800 補 25 分；每年至少自繳 €120 才有補助。'),
-   ('投資標的', '以基金、ETF 為主、不保本；各業者須提供年費上限 1% 的標準型產品，可線上開戶。'),
-   ('Riester', '新約只能簽到 12/31；既有契約照舊領補助，也可把餘額轉入新帳戶、不必退還補助。'),
+   ('流程', '不經辯論、秘密投票；第一輪須全體過半，未過就在 7 天內辦第二輪，門檻仍是 42 票。'),
+   ('若仍失敗', '議會 14 天內表決是否解散改選；不解散就立刻進行第三輪，得票最多者當選。'),
+   ('跑票算術', '第二輪 44：25：9、棄權 5 票；AfD 只有 39 席，至少 5 名非 AfD 議員投給 Siegmund。'),
   ],
-  takeaway=('因應建議', '消保中心多建議別急著年底簽 Riester，新帳戶也可等評比出爐再開；低收入多子女家庭例外。'),
-  file='W49_圖卡2_個人養老帳戶一月上路.png'),
+  takeaway=('數據解讀', 'BSW 5 席稱全數棄權，恰好對上 5 張棄權票；若屬實，跑票者就在 CDU、SPD、綠黨、左翼黨之中。'),
+  file='W50_圖卡2_邦總理怎麼選.png'),
  dict(
-  theme='#C0392B', badges=[('汽車產業', True), ('關廠', False)], illu='carplant',
-  title='Ford 關閉科隆車廠：2,300 個職位受影響',
-  subtitle='12/1 宣布 2028 年 6 月停產，Ford 在德國將不再生產轎車',
-  stats=[('2,300', '受影響職位（Ford 公司數字）'),
-         ('2028/6', '科隆 Niehl 廠停產時間')],
+  theme='#2E8B57', badges=[('退休金', True), ('延到明年', False)], illu='hourglass',
+  title='退休改革延到明年：45 年資方案卡關',
+  subtitle='原定耶誕前過內閣；執政聯盟改與新的資本型年金整包處理',
+  stats=[('2 年→1 年', '折衷版：可提早退休年限'),
+         ('69%', '反對取消（ZDF 民調）')],
   bullets=[
-   ('為什麼', '在此組裝的電動車 Explorer、Capri（福斯 MEB 平台）賣得不如預期。'),
-   ('留下什麼', '德國與歐洲總部、零件生產與研發中心仍留在科隆。'),
-   ('產業全景', '車業就業一年少 4.23 萬人、創 2005 年來新低；IAB 估每月再少約 4,000 個職位。'),
+   ('現制', '繳滿 45 年保費者可比法定退休年齡早 2 年、不扣減領退休金；1964 年後出生者為 65 歲。'),
+   ('卡在哪', '勞動部長 Schweitzer（SPD）原案只收緊年資採計，CDU 稱過不了；折衷版改為只能早 1 年、過渡到 2047 年。'),
+   ('委員會', '退休委員會 6 月提出 33 項建議，主張廢除 45 年資免扣減退休；Merz 要求照單全收，SPD 反對。'),
   ],
-  takeaway=('因應建議', '離職方案仍待勞資協商；簽合意解約（Aufhebungsvertrag）前，先確認失業給付等待期（Sperrzeit）。'),
-  file='W49_圖卡3_Ford關閉科隆車廠.png'),
+  takeaway=('影響評估', '改革延後代表現制繼續適用，近期退休的人不受影響；但 2027 年的版本仍可能改變規則。'),
+  file='W50_圖卡3_退休改革延到明年.png'),
  dict(
-  theme='#7C3AED', badges=[('薪資與就業', True), ('勞資協約', False)], illu='tariffdeal',
-  title='金屬業協約達成：加薪 4.3%、不主動裁員',
-  subtitle='11/26 Mannheim 試點協約談成，各區 11/30 前陸續跟進',
-  stats=[('4.3%', '2027–28 年分兩階段調薪'),
-         ('€150–450', '一次性給付（依獲利率）')],
+  theme='#C0392B', badges=[('汽車產業', True), ('裁員', False)], illu='workbadge',
+  title='Audi 傳再減 12,500 職位：底薪砍兩成',
+  subtitle='員工代表會 12/7 公布資方方案；Audi 未證實數字，本週起協商',
+  stats=[('12,500', '新增減少職位（勞方公布）'),
+         ('7,500', '2025 年已議定、2029 年前減少')],
   bullets=[
-   ('涵蓋', '巴登-符騰堡邦（Baden-Württemberg）與北萊茵-西發利亞邦（Nordrhein-Westfalen）先談成，全國約 370 萬人比照。'),
-   ('投資協約', '新設「投資與就業協約」：企業承諾在德投資、不主動裁員，可換取偏離協約的彈性，例如延長工時。'),
-   ('車廠', '福斯企業協約 12/15 在 Zwickau 續談，資方要 2027–28 年不加薪；賓士 12 月起推新一輪自願離職方案。'),
+   ('拆解數字', '12,500 是在既有 7,500 之外的新增上限；若全數實施，累計最多約 2 萬個職位。'),
+   ('薪資', '據報底薪最多降 20%、取消獲利分紅；IG Metall 稱兩大廠每 4 個職位就有 1 個受波及。'),
+   ('既有保障', '2025 年協議保障到 2033 年底不做經營性解僱；資方已援引協議條款要求重談。'),
   ],
-  takeaway=('各方觀點', '雇主聯合會 Gesamtmetall 稱是「一大突破」；LBBW 首席經濟學家 Kraemer 警告勞動成本恐加速產業外移。'),
-  file='W49_圖卡4_金屬業協約加薪四點三.png'),
+  takeaway=('觀察重點', '員工代表會主席 Schlagbauer 斥為「全面砍伐行動」；簽合意解約前，先確認失業給付等待期（Sperrzeit）。'),
+  file='W50_圖卡4_Audi傳再減一萬兩千五百職位.png'),
  dict(
-  theme='#2563EB', badges=[('物價', True), ('官方初估', False)], illu='cartdown',
-  title='11 月通膨降到 2.6%：能源仍漲近一成',
-  subtitle='聯邦統計局 11/30 初估，比 10 月的 2.8% 再回落',
-  stats=[('2.6%', '11 月消費者物價年增率（初估）'),
-         ('9.6%', '能源價格年增率，仍是主要推手')],
+  theme='#2563EB', badges=[('交通', True), ('12/13 生效', False)], illu='train',
+  title='德鐵 12/13 換新時刻表：長途票價不調漲',
+  subtitle='柏林–漢堡恢復半小時一班，漢堡–慕尼黑新增直達快車',
+  stats=[('票價不漲', '長途車票與 BahnCard'),
+         ('每天 3 班', '漢堡–慕尼黑 Sprinter 每向')],
   bullets=[
-   ('月比', '與 10 月相比物價下跌 0.5%；歐盟調和消費者物價指數（HVPI）年增 2.7%。'),
-   ('核心通膨', '扣除食品與能源的核心通膨微升到 2.2%（10 月 2.1%），服務類年增 2.6%。'),
-   ('央行', '歐元區 11 月通膨初估 3.7%；路透社調查的經濟學家一致預期歐洲央行 12 月再升息。'),
+   ('票價', '12 月換時刻表常伴隨調價，今年長途彈性票、早鳥票與 BahnCard 25／50／100 都維持原價。'),
+   ('新班次', '漢堡–慕尼黑 Sprinter 只停漢諾威、紐倫堡，車程縮短到 5 小時 20 分；柏林–斯圖加特 Sprinter 從每天 1 班增為 3 班。'),
+   ('要留意', '柏林–漢諾威高鐵仍在整修，ICE 繼續繞道、車程較長。'),
   ],
-  takeaway=('數據解讀', '燃油減稅年底到期、1 月油價上限能否接手是下一個變數；正式數據 12/10 公布。'),
-  file='W49_圖卡5_十一月通膨降到二點六.png'),
+  takeaway=('乘車提醒', '德國月票（Deutschland-Ticket）1 月起漲到每月 €66.80；跨年出遊前先用 DB Navigator 確認班次。'),
+  file='W50_圖卡5_德鐵新時刻表票價不漲.png'),
+ dict(
+  theme='#0D9488', badges=[('行政程序', True), ('內閣通過', False)], illu='approvalstamp',
+  title='申請案機關 3 個月沒回覆，就視同核准',
+  subtitle='內閣 12/9 通過行政程序法修正草案（Genehmigungsfiktion）',
+  stats=[('3 個月', '資料齊全後的一般審查期限'),
+         ('約 120 部', '法律整批排除（含居留法）')],
+  bullets=[
+   ('怎麼運作', '機關 1 個月內沒要求補件，資料就視為齊全；之後 3 個月仍未決定，申請即視為核准。'),
+   ('不適用', '主要涉及申請人個人情況的程序排除在外；草案另整批排除約 120 部法律，居留法也在其中。'),
+   ('AI 決定', '草案也建立機關以自動化、包括 AI 系統作成行政處分的法律基礎；仍須聯邦議院與參議院通過。'),
+  ],
+  takeaway=('各方觀點', '德國工業聯合會 BDI 批評逾 120 項例外會削弱加速效果；手工業界要求保障鄰近業者等第三人的權利。'),
+  file='W50_圖卡6_機關三個月未回覆視同核准.png'),
 ]
 
 # 備用卡：不屬於本週正式圖卡，只用 --backup 產出（版主決定是否換入正式週報）
-BACKUP_CARDS = [
- dict(
-  theme='#0D9488', badges=[('居住', True), ('內閣通過', False)], illu='simplehouse',
-  title='新屋可簡化規格：建造成本估省 10–15%',
-  subtitle='內閣 12/2 通過「建築類型 E」（Gebäudetyp E）法案',
-  stats=[('10–15%', '政府估計可省下的建造成本'),
-         ('2027 年中', '最快生效時間（仍待國會審議）')],
-  bullets=[
-   ('改什麼', '業主與營造商可約定「基本標準」，省掉非必要的舒適規格；安全與居住健康要求不變。'),
-   ('租屋', '房東事先告知採此標準，租客不能只因規格低於一般水準就主張房屋有瑕疵。'),
-   ('誰推動', '司法部長 Hubig 擬案、建設部長 Hubertz（SPD）力推；適用範圍擴及戶外設施與重大維修。'),
-  ],
-  takeaway=('各方觀點', '租客協會要求設租金上限，確保省下的錢反映在租金；房東協會與營造業則嫌法律風險未解。'),
-  file='W49_備用_建築類型E降低建造成本.png'),
-]
+BACKUP_CARDS = []
 
 # ── 邦名德文全名檢查 ────────────────────────────────────────
 # CLAUDE.md 鐵則：提到聯邦邦一律寫「◯◯邦」並附德文全名，不可只給簡寫或只有中文。
