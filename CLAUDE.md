@@ -140,7 +140,7 @@
   `fingerscan` EES 自助機＋指紋徽章（生物辨識登記／邊境查驗）、`egate` 自動通關閘門＋電子護照（EasyPASS）、
   `webpermit` 網頁申請表＋沙漏徽章（線上旅行許可／制度延期）、
   `newyearcal` 月曆「1」＋金色上升幣章（一月起新制）、`banknotebird` 歐元鈔票＋停棲翠鳥＋星環（新版鈔票）、
-  `facemask` FFP2 口罩＋小法槌＋歐元幣章（口罩採購訴訟）。
+  `facemask` FFP2 口罩＋小法槌＋歐元幣章（口罩採購訴訟）、`overtimeclock` 時鐘＋金色加時扇形＋薪資單（工時延長不加薪）。
   新主題若無合適元件，**依設計哲學新增一個**，不要湊合。
 - **Seedling Flat 鐵則**（詳見 `design_philosophy_seedling_flat.md`）：
   描邊一律 #1F2937（5px @1080）；每卡限「主題色＋金 #F0C24B＋白」三色系；

@@ -2989,6 +2989,40 @@ def illu_facemask(d, R, S, cx, cy, theme):
     d.line(R(gx-12, gy-3, gx+3, gy-3), fill=OUTLINE, width=3*S)
     d.line(R(gx-12, gy+4, gx+3, gy+4), fill=OUTLINE, width=3*S)
 
+def illu_overtimeclock(d, R, S, cx, cy, theme):
+    """時鐘＋金色加時扇形＋薪資單（工時延長、薪資不變）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -44, 3, GOLD), (-74, 34, 3, tint(theme, 0.5)),
+                         (72, 50, 3, theme)))
+    d.ellipse(R(cx-58, cy+46, cx+60, cy+56), fill=tint(theme, 0.18))
+    # 後層：薪資單（金額不變）
+    d.rounded_rectangle(R(cx+6, cy-40, cx+64, cy+40), radius=6*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=ow)
+    for i, w in enumerate((36, 28, 36)):
+        yy = cy-24 + i*12
+        d.line(R(cx+30, yy, cx+30+w*0.8, yy), fill='white', width=3*S)
+    d.rounded_rectangle(R(cx+28, cy+16, cx+58, cy+30), radius=3*S, fill='white', outline=OUTLINE, width=3*S)
+    # 前景時鐘
+    kx, ky, kr = cx-18, cy+4, 42
+    d.ellipse(R(kx-kr, ky-kr, kx+kr, ky+kr), fill=theme, outline=OUTLINE, width=ow)
+    d.ellipse(R(kx-32, ky-32, kx+32, ky+32), fill='white', outline=OUTLINE, width=3*S)
+    # 焦點細節：金色加時扇形（多出來的工時）
+    d.pieslice(R(kx-32, ky-32, kx+32, ky+32), start=-90, end=-30, fill=GOLD, outline=OUTLINE, width=3*S)
+    for a in range(0, 360, 90):
+        import math
+        r1, r2 = 26, 31
+        x1, y1 = kx + r1*math.cos(math.radians(a)), ky + r1*math.sin(math.radians(a))
+        x2, y2 = kx + r2*math.cos(math.radians(a)), ky + r2*math.sin(math.radians(a))
+        d.line(R(x1, y1, x2, y2), fill=OUTLINE, width=3*S)
+    d.line(R(kx, ky, kx, ky-22), fill=OUTLINE, width=5*S)
+    d.line(R(kx, ky, kx+14, ky+8), fill=OUTLINE, width=5*S)
+    d.ellipse(R(kx-4, ky-4, kx+4, ky+4), fill=OUTLINE)
+    # 金色「+」徽章
+    gx, gy, gr = cx+20, cy-38, 16
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-8, gy, gx+8, gy), fill=OUTLINE, width=5*S)
+    d.line(R(gx, gy-8, gx, gy+8), fill=OUTLINE, width=5*S)
+
 ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              idcard=illu_idcard, camera=illu_camera, trophy=illu_trophy,
              bankcard=illu_bankcard, checklist=illu_checklist,
@@ -3042,7 +3076,7 @@ ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              statehouse=illu_statehouse, workbadge=illu_workbadge,
              approvalstamp=illu_approvalstamp,
              newyearcal=illu_newyearcal, banknotebird=illu_banknotebird,
-             facemask=illu_facemask)
+             facemask=illu_facemask, overtimeclock=illu_overtimeclock)
 
 # ── 版型 ────────────────────────────────────────────────────
 
@@ -3407,6 +3441,19 @@ CARDS = [
   takeaway=('觀察重點', 'IG Metall 協約委員會 12/21 決定下一步；據報 2030 年前不做經營性解僱的保障不受協約終止影響。'),
   file='W51_圖卡3_福斯勞資協商破局.png'),
  dict(
+  theme='#0D9488', badges=[('汽車產業', True), ('員工投票', False)], illu='overtimeclock',
+  title='賓士員工同意每週多工 2.5 小時、不加薪',
+  subtitle='IG Metall 會員 12/10 投票通過「未來方案」，換取德國廠區全數保留',
+  stats=[('37.5 小時', '每週工時（原 35 小時）'),
+         ('逾 70 億歐元', '承諾投資德國廠區')],
+  bullets=[
+   ('交換條件', '工時延長、薪資不變，換取保留所有德國生產據點；最長實施到 2031 年底。'),
+   ('特別給付', '2027 年起，協約約定的特別給付（Sonderzahlungen）也將削減。'),
+   ('投票', '整體多數同意，但杜塞道夫（Düsseldorf）的 Sprinter 廠多數反對，依整體結果仍須適用。'),
+  ],
+  takeaway=('數據解讀', '工時多約 7%、薪水不變，時薪等於降約 6.7%；資方原本要求 40 小時，稱這是讓德國廠區獲得投資的「絕對最低限度」。'),
+  file='W51_圖卡4_賓士員工同意多工不加薪.png'),
+ dict(
   theme='#2563EB', badges=[('歐元', True), ('新設計', False)], illu='banknotebird',
   title='歐元新鈔設計出爐：正面印鳥類',
   subtitle='歐洲央行 12/14 選定「河流與鳥類」主題，2030 年代初發行',
@@ -3418,7 +3465,7 @@ CARDS = [
    ('舊鈔', '現行鈔票繼續有效、與新鈔並行流通，不需要兌換。'),
   ],
   takeaway=('數據解讀', '接下來要研發新的防偽特徵、印刷測試再量產；這將是 2002 年歐元現鈔問世以來的第三代鈔票。'),
-  file='W51_圖卡4_歐元新鈔印鳥類.png'),
+  file='W51_圖卡5_歐元新鈔印鳥類.png'),
  dict(
   theme='#7C3AED', badges=[('司法', True), ('判決', False)], illu='facemask',
   title='疫情口罩官司：最高法院判政府階段勝訴',
@@ -3431,7 +3478,7 @@ CARDS = [
    ('背景', '2020 年政府以每片 FFP2 €4.50 開放供應商登記供貨，700 多家得標；約 57 億片中只發出 17 億片。'),
   ],
   takeaway=('政策觀察', '加計利息，業者請求總額據報約 38 億歐元；官司尚未終結，最終要動用多少納稅人的錢仍未定。'),
-  file='W51_圖卡5_口罩官司政府階段勝訴.png'),
+  file='W51_圖卡6_口罩官司政府階段勝訴.png'),
 ]
 
 # 備用卡：不屬於本週正式圖卡，只用 --backup 產出（版主決定是否換入正式週報）
