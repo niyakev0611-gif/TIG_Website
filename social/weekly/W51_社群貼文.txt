@@ -2,7 +2,7 @@
 社群貼文（FB 條列版 ＋ IG 精簡版 ＋ Threads 版）
 FB 排程：2026-12-19 20:00（Europe/Berlin）　IG 排程：2026-12-19 20:00　Threads 排程：2026-12-19 20:00
 圖卡順序（五處一致）：1 一月起新制／2 護理保險改革三讀／3 福斯勞資協商破局／4 賓士員工同意多工不加薪／5 歐元新鈔印鳥類／6 口罩官司政府階段勝訴
-⚠️ 發布前請確認：聯邦參議院 12/18 對稅改（兒童金 €267）與護理改革的表決結果——若通過，可把「待參議院表決」改成「參議院已通過」；若送協調委員會，圖卡 1、2 與貼文需改寫
+⚠️ 發布前請確認：聯邦參議院 12/18 對護理改革的表決結果——若通過，可把「參議院 12/18 最後把關」改成「參議院已通過」；若送協調委員會，圖卡 2 與貼文需改寫。（12/18 已更正兒童金：稅改法案聯邦議院尚未表決，改寫為「能否如期還不確定」）
 ========================================================================
 
 【FB 版（重點條列版）】
@@ -15,7 +15,7 @@ FB 排程：2026-12-19 20:00（Europe/Berlin）　IG 排程：2026-12-19 20:00�
 💶 一、一月起新制：最低工資每小時 €14.60
 ▪️ 法定最低工資【1/1 起從 €13.90 調到 €14.60】
 ▪️ 迷你工作（Minijob）上限跟著連動：每月【€603 → €633】，全年 €7,596；以最低工資計，每月仍約可工作 43 小時
-▪️ 兒童金（Kindergeld）每名子女每月【€259 → €267】，基本免稅額升到 €12,564——稅改法案列在聯邦參議院【12/18】議程，通過後自動發放
+▪️ 兒童金（Kindergeld）原定每名子女每月【€259 → €267】、基本免稅額升到 €12,564，但稅改法案卡在聯盟黨與 SPD 的歧見、聯邦議院尚未表決，【能否 1 月如期還不確定】
 ▪️ 7 月通過的健保費率穩定法 1 月生效：藥品自付額從每件 €5–10 調高到【€7.50–15】
 ▪️ 德國月票（Deutschland-Ticket）1 月起每月【€66.80】，多 €3.80
 ▪️ 因應建議：做迷你工作的學生與配偶，1 月薪資單先核對時薪與每月總額；超過 €633 就變成須繳社會保險的 Midijob
@@ -62,6 +62,7 @@ FB 排程：2026-12-19 20:00（Europe/Berlin）　IG 排程：2026-12-19 20:00�
 https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010
 https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192
 https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/bundesrat-kompakt-node.html
+https://berliner-zeitung.de/article/steuerreform-sozialabgaben-koalitionsstreit-arbeitnehmer-10703351
 https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791
 https://www.apotheken-umschau.de/gesundheitspolitik/bundestag-beschliesst-sparpaket-fuer-krankenkassen-1552543.html
 護理保險改革：
@@ -92,13 +93,13 @@ https://de.euronews.com/2026/12/15/bgh-entscheidet-heute-jens-spahns-milliardens
 
 ========================================================================
 
-【IG 版（精簡版，559 字元）】
+【IG 版（精簡版，558 字元）】
 ------------------------------------------------------------------------
 
 🇩🇪 德國週報 W51｜12/14–12/20
 一月起新制、護理保險改革、福斯與賓士勞資動向、歐元新鈔、口罩官司。六張圖卡滑到底 👉
 
-💶 一月起新制｜最低工資每小時 €14.60、迷你工作上限 €633；兒童金 €267 待參議院 12/18 表決；藥品自付額調高到 €7.50–15
+💶 一月起新制｜最低工資每小時 €14.60、迷你工作上限 €633；兒童金 €267 能否 1 月如期還不確定；藥品自付額調高到 €7.50–15
 
 🧓 護理保險改革三讀｜無子女附加費升到 0.9%，月薪 €4,000 每月約多繳 €12；照護等級 1 新評定者不再有每月 €131
 
