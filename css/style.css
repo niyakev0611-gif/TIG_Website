@@ -12,8 +12,9 @@
   --bg-secondary: #F3F1EA;
   --bg-card:      #FFFFFF;
   --primary:      #2B2B28;   /* 墨黑（手寫字色） */
-  --secondary:    #6B6B64;
-  --tertiary:     #94948A;
+  --secondary:    #51514C;   /* 2026/12/16 調深：對 --bg 7.6:1 */
+  --tertiary:     #6E6E65;   /* 2026/12/16 調深：原 #94948A 僅 2.9:1，未達 WCAG AA 4.5:1 */
+  --danger:       #D41C1C;   /* 警語紅字：對 --bg 5.0:1 */
   --accent:       #5E7150;   /* 深鼠尾草綠（連結／按鈕） */
   --accent-hover: #4A5A3E;
   --sage:         #8A9A7B;   /* 品牌主綠（裝飾） */
@@ -67,6 +68,7 @@
   --primary:      #EDEEE6;
   --secondary:    #ACAEA0;
   --tertiary:     #8B8D80;
+  --danger:       #EA6060;   /* 暗色警語紅字：對 --bg 5.2:1 */
   --accent:       #A9BC95;
   --accent-hover: #BCCDA9;
   --sage:         #8A9A7B;
@@ -1444,7 +1446,7 @@ body { padding-left: 64px; }
 /* Color helper classes — override any inline style="color:…" from WordPress */
 .post-content .has-foreground-color          { color: var(--primary)    !important; }
 .post-content .has-text-color                { color: var(--primary)    !important; }
-.post-content .has-vivid-red-color           { color: #e53e3e           !important; }
+.post-content .has-vivid-red-color           { color: var(--danger)     !important; }
 
 /* Background helper classes */
 .post-content .has-tertiary-background-color {
