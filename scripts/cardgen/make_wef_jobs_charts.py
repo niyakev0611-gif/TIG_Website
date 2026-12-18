@@ -1,10 +1,13 @@
 # -*- coding: utf-8 -*-
-"""世界經濟論壇《未來就業報告 2027》— 自繪長條圖圖卡
+"""世界經濟論壇《未來就業報告 2027》— 自繪數據圖表（畫風A：報紙數據版）
 ================================================================
 社群貼文不放報告原圖截圖（WEF 授權限非商業、平台條款要求再授權），
-改用報告公開的數字自己重畫。版面沿用 make_weekly_cards 的外框、badge、
-手寫品牌 lockup 與頁尾；圖表配色沿用 make_chart_card 驗過的
-橙 #D4740E × 藍 #2563EB 組合（色盲可分）。
+改用報告公開的數字自己重畫。用戶 2026/12/18 從三種試作畫風中選定
+「報紙數據版」（試作見 style_lab_wef.py）：
+  - 全版米白 #FBFAF7、不加卡片外框；上方粗黑線、下方細黑線收邊
+  - 標題用 Noto Serif CJK TC Bold；內文、數字仍用 Noto Sans
+  - 只用兩色：重點深青 #0B5D63、對照橙 #D4740E；比較用的次要數列用暖灰 #B9B3A8
+  - 長條為細直角條；右上保留品牌手寫 lockup
 
   1. 成長與衰退最快的職位（圖 2.1，只取報告內文有寫明數字者）
   2. 德國 vs 全球：雇主對貿易壁壘的淨影響分數（德國專頁）
@@ -16,152 +19,152 @@
 import os
 import sys
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
 
-from make_weekly_cards import (
-    W, H, S, BG, CARD, BORDER, TITLE_C, SUB_C, BODY_C, FOOT_C,
-    SERIES_OLD, SERIES_NEW, GRID_C,
-    mixed_width, draw_mixed, draw_mixed_vcentered, paste_wordmark, tint,
-)
+from make_weekly_cards import W, H, S, mixed_width, draw_mixed, draw_mixed_vcentered
 
-LABEL = '就業趨勢'
-DATE_RANGE = '2026/12'
-SOURCE = '數據來源：World Economic Forum《Future of Jobs Report 2027》'
+PAPER, INK, MUTED, RULE = '#FBFAF7', '#14161A', '#5B616B', '#D7D2C8'
+TEAL, ORANGE, GREY = '#0B5D63', '#D4740E', '#B9B3A8'
+SERIES_NEW, SERIES_OLD = TEAL, ORANGE   # 與舊版欄位名稱相容
+SERIF_B = '/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc'
+if not os.path.exists(SERIF_B):   # macOS：Homebrew 字型
+    SERIF_B = os.path.expanduser('~/Library/Fonts/NotoSerifCJKtc-Bold.otf')
+LOCKUP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'brand_lockup.png')
+SOURCE = '資料：World Economic Forum《Future of Jobs Report 2027》'
+
+
+def serif(size):
+    try:
+        return ImageFont.truetype(SERIF_B, size, index=3)
+    except OSError:
+        return ImageFont.truetype(SERIF_B, size)
 
 
 def frame(spec):
-    """外框、badge、品牌 lockup、標題、副標——與 make_card 完全相同的幾何"""
-    theme = spec['theme']
-    img = Image.new('RGB', (W*S, H*S), BG)
+    img = Image.new('RGB', (W*S, H*S), PAPER)
     d = ImageDraw.Draw(img)
 
     def R(*v):
         return [x*S for x in v]
 
-    d.rectangle(R(0, 0, W, 40), fill=theme)
-    d.rectangle(R(0, H-12, W, H), fill=theme)
-    d.rounded_rectangle(R(36, 60, W-36, 1002), radius=28*S, fill=CARD,
-                        outline=BORDER, width=2*S)
-    bx = 100
-    for label, filled in spec['badges']:
-        bw = mixed_width(label, 30*S, bold=True)/S + 52
-        if filled:
-            d.rounded_rectangle(R(bx, 100, bx+bw, 146), radius=23*S, fill=theme)
-            draw_mixed_vcentered(d, R(bx+26, 123), label, 30*S, 'white', bold=True)
-        else:
-            d.rounded_rectangle(R(bx, 100, bx+bw, 146), radius=23*S, outline=theme, width=3*S)
-            draw_mixed_vcentered(d, R(bx+26, 123), label, 30*S, theme, bold=True)
-        bx += bw + 18
-    paste_wordmark(img)
-
-    tsize = 62
-    while mixed_width(spec['title'], tsize*S, bold=True) > 884*S and tsize > 46:
-        tsize -= 2
-    draw_mixed(d, R(100, 186 + (62-tsize)//2), spec['title'], tsize*S, TITLE_C, bold=True)
-    if mixed_width(spec['title'], tsize*S, bold=True) > 884*S:
-        print(f"  ⚠️ title clipped: {spec['file']}")
-    ssize = 34
-    while mixed_width(spec['subtitle'], ssize*S) > 884*S and ssize > 26:
+    draw_mixed(d, R(72, 64), spec['kicker'], 26*S, TEAL, bold=True)
+    lk = Image.open(LOCKUP).convert('RGBA')
+    w = 250*S
+    lk = lk.resize((w, round(lk.height*w/lk.width)), Image.LANCZOS)
+    img.paste(lk, (1008*S - w, 50*S), lk)
+    d.line(R(72, 112, 1008, 112), fill=INK, width=3*S)
+    size = 70
+    while d.textlength(spec['title'], font=serif(size*S)) > 936*S and size > 50:
+        size -= 2
+    d.text(R(72, 132 + (70-size)//2), spec['title'], font=serif(size*S), fill=INK)
+    ssize = 30
+    while mixed_width(spec['subtitle'], ssize*S) > 936*S and ssize > 24:
         ssize -= 1
-    draw_mixed(d, R(100, 266 + (34-ssize)//2), spec['subtitle'], ssize*S, SUB_C)
+    draw_mixed(d, R(72, 232), spec['subtitle'], ssize*S, MUTED)
     return img, d, R
 
 
-def finish(img, d, R, spec, bottom, out):
-    """註腳＋資料來源＋頁尾；檢查是否溢出卡片下緣"""
-    y = bottom
-    for line in spec.get('notes', ()) + (SOURCE,):
-        draw_mixed(d, R(100, y), line, 22*S, SUB_C)
-        y += 30
-    if y > 996:
-        print(f"  ⚠️ overflow: 註腳結束 {y} 超出卡片下緣  ({spec['file']})")
-    draw_mixed(d, R(64, 1018), '德國知識小種子', 30*S, SUB_C)
-    draw_mixed(d, R(316, 1018), f'{LABEL} · {DATE_RANGE}', 30*S, FOOT_C)
-    draw_mixed(d, R(1016, 1018), 'Das deutsche Wissen', 30*S, SUB_C, anchor='right')
-    path = os.path.join(out, spec['file'])
-    img.resize((W, H), Image.LANCZOS).save(path, 'PNG')
+def footer_top(spec):
+    n = len(spec.get('notes', ())) + 1
+    return 1010 - 32*n - 16
+
+
+def finish(img, d, R, spec, chart_bottom, out):
+    ft = footer_top(spec)
+    if chart_bottom > ft - 10:
+        print(f"  ⚠️ overflow: 圖表結束 {chart_bottom} 壓到頁尾 {ft}  ({spec['file']})")
+    d.line(R(72, ft, 1008, ft), fill=INK, width=2*S)
+    y = ft + 14
+    for line in spec.get('notes', ()):
+        draw_mixed(d, R(72, y), line, 21*S, MUTED)
+        y += 32
+    draw_mixed(d, R(72, y), SOURCE, 21*S, MUTED)
+    draw_mixed(d, R(1008, y), 'Das deutsche Wissen', 21*S, MUTED, anchor='right')
+    img.resize((W, H), Image.LANCZOS).save(os.path.join(out, spec['file']), 'PNG')
     print('✓', spec['file'])
-
-
-def legend(d, R, items, y=338):
-    lx = 100
-    for col, name in items:
-        d.rounded_rectangle(R(lx, y-9, lx+26, y+9), radius=4*S, fill=col)
-        draw_mixed_vcentered(d, R(lx+36, y), name, 26*S, BODY_C, bold=True)
-        lx += 36 + mixed_width(name, 26*S, bold=True)/S + 34
 
 
 def grid(d, R, x0, x1, vmax, step, top, bot, fmt):
     for g in range(0, vmax+1, step):
         gx = x0 + (x1-x0)*g/vmax
-        d.line(R(gx, top, gx, bot), fill=GRID_C, width=2*S)
-        draw_mixed_vcentered(d, R(gx, bot + 22), fmt(g), 21*S, FOOT_C, anchor='center')
+        d.line(R(gx, top, gx, bot), fill=RULE, width=1*S)
+        draw_mixed_vcentered(d, R(gx, bot + 20), fmt(g), 20*S, MUTED, anchor='center')
 
 
-# ── 1. 分組單列長條（成長／衰退兩段，同一刻度）──────────────
+# ── 分組單列長條（各組一色，同一刻度）────────────────────────
 def grouped_bars(spec, out):
     img, d, R = frame(spec)
-    X0, X1, VMAX = spec['x0'], 880, spec['vmax']
-    ROW_H, BAR_H, HEAD_H = spec.get('row_h', 40), 24, 46
-    y = 322
-    rows_drawn = []
-    for head, col, rows in spec['groups']:
-        draw_mixed_vcentered(d, R(100, y + HEAD_H/2), head, 29*S, col, bold=True)
+    X0, X1, VMAX = spec['x0'], spec.get('x1', 900), spec['vmax']
+    ROW_H, HEAD_H = spec.get('row_h', 40), 50
+    y, rows = 300, []
+    for head, col, items in spec['groups']:
+        draw_mixed_vcentered(d, R(72, y + 24), head, 28*S, '#8A8378' if col == GREY else col, bold=True)
+        hw = mixed_width(head, 28*S, bold=True)/S
+        d.line(R(72 + hw + 20, y + 25, 1008, y + 25), fill=RULE, width=2*S)
         y += HEAD_H
-        for name, v, lab in rows:
-            rows_drawn.append((y, name, v, lab, col))
+        for item in items:
+            rows.append((y, col) + tuple(item))
             y += ROW_H
-        y += 6
-    top, bot = 322 + HEAD_H - 6, y - 6
-    grid(d, R, X0, X1, VMAX, spec['step'], top, bot, spec['tick'])
-    for ry, name, v, lab, col in rows_drawn:
+        y += 8
+    bot = y - 8
+    if spec.get('ticks', True):
+        grid(d, R, X0, X1, VMAX, spec['step'], 300 + HEAD_H, bot, spec['tick'])
+        bot += 40
+    for ry, col, name, v, lab in rows:
         mid = ry + ROW_H/2
-        draw_mixed_vcentered(d, R(X0 - 18, mid), name, 26*S, TITLE_C, anchor='right')
-        bx1 = X0 + (X1-X0)*abs(v)/VMAX
-        d.rounded_rectangle(R(X0, mid - BAR_H/2, bx1, mid + BAR_H/2), radius=4*S, fill=col)
-        draw_mixed_vcentered(d, R(bx1 + 12, mid), lab, 25*S, BODY_C, bold=True)
-    finish(img, d, R, spec, bot + 52, out)
+        draw_mixed_vcentered(d, R(X0 - 20, mid), name, 27*S, INK, anchor='right')
+        bx = X0 + (X1-X0)*abs(v)/VMAX
+        d.rectangle(R(X0, mid - 8, bx, mid + 8), fill=col)
+        draw_mixed_vcentered(d, R(bx + 12, mid), lab, 26*S, INK, bold=True)
+    finish(img, d, R, spec, bot, out)
 
 
-# ── 2. 成對長條（兩組數列逐項比較）──────────────────────────
+# ── 成對長條（次要數列暖灰、重點數列深青）─────────────────────
 def paired_bars(spec, out):
     img, d, R = frame(spec)
     (c_a, name_a), (c_b, name_b) = spec['series']
-    legend(d, R, [(c_a, name_a), (c_b, name_b)])
-    X0, X1, VMAX = spec['x0'], spec.get('x1', 800), spec['vmax']
-    TOP, ROW_H, BAR_H, GAP = 376, spec.get('row_h', 74), 22, 6
+    lx, ly = 72, 312
+    for col, name in ((c_a, name_a), (c_b, name_b)):
+        d.rectangle(R(lx, ly - 7, lx + 30, ly + 7), fill=col)
+        draw_mixed_vcentered(d, R(lx + 40, ly), name, 25*S, INK, bold=True)
+        lx += 40 + mixed_width(name, 25*S, bold=True)/S + 36
+    if spec.get('delta_head'):
+        draw_mixed_vcentered(d, R(1008, ly), spec['delta_head'], 22*S, MUTED, anchor='right')
+    X0, X1, VMAX = spec['x0'], spec.get('x1', 820), spec['vmax']
+    TOP, ROW_H, BAR_H, GAP = 348, spec.get('row_h', 74), 16, 6
     PAIR = BAR_H*2 + GAP
     rows = spec['rows']
 
     def pt(i):
         return TOP + i*ROW_H + (ROW_H - PAIR)/2
-    bot = pt(len(rows)-1) + PAIR + 8
+    bot = pt(len(rows) - 1) + PAIR + 8
     grid(d, R, X0, X1, VMAX, spec['step'], TOP, bot, spec['tick'])
     for i, (name, va, vb, delta) in enumerate(rows):
         p = pt(i)
         mid = p + PAIR/2
-        draw_mixed_vcentered(d, R(X0 - 18, mid), name, 26*S, TITLE_C, bold=True, anchor='right')
+        if i:
+            d.line(R(72, TOP + i*ROW_H, 1008, TOP + i*ROW_H), fill=RULE, width=1*S)
+        draw_mixed_vcentered(d, R(X0 - 20, mid), name, 26*S, INK, bold=True, anchor='right')
         for k, (v, col) in enumerate(((va, c_a), (vb, c_b))):
             by = p + k*(BAR_H + GAP)
             if v is None:
-                draw_mixed_vcentered(d, R(X0 + 8, by + BAR_H/2), '—（未列入）', 21*S, FOOT_C)
+                draw_mixed_vcentered(d, R(X0 + 6, by + BAR_H/2), '（未列入）', 20*S, MUTED)
                 continue
-            bx1 = max(X0 + (X1-X0)*abs(v)/VMAX, X0 + 6)
-            d.rounded_rectangle(R(X0, by, bx1, by + BAR_H), radius=4*S, fill=col)
-            draw_mixed_vcentered(d, R(bx1 + 10, by + BAR_H/2), spec['fmt'](v), 23*S, BODY_C, bold=True)
-        draw_mixed_vcentered(d, R(990, mid), delta, 26*S, spec.get('delta_c', BODY_C), bold=True, anchor='right')
-    if spec.get('delta_head'):
-        draw_mixed_vcentered(d, R(990, 338), spec['delta_head'], 22*S, SUB_C, anchor='right')
-    finish(img, d, R, spec, bot + 52, out)
+            bx = max(X0 + (X1-X0)*abs(v)/VMAX, X0 + 4)
+            d.rectangle(R(X0, by, bx, by + BAR_H), fill=col)
+            draw_mixed_vcentered(d, R(bx + 10, by + BAR_H/2), spec['fmt'](v), 22*S,
+                                 INK if col != GREY else MUTED, bold=True)
+        draw_mixed_vcentered(d, R(1008, mid), delta, 26*S, TEAL, bold=True, anchor='right')
+    finish(img, d, R, spec, bot + 40, out)
 
 
 pct = lambda g: f'{g}%'
 CHARTS = [
  dict(kind=grouped_bars,
-  theme='#2563EB', badges=[('數據圖表', True), ('2027–2032', False)],
+  kicker='就業趨勢　數據圖表',
   title='成長與衰退最快的職位',
   subtitle='雇主預估五年內各職位人數的增減幅度（以目前人數計）',
-  x0=360, vmax=50, step=10, tick=pct, row_h=36,
+  x0=360, vmax=50, step=10, tick=pct, row_h=39,
   groups=[
    ('成長最快', SERIES_NEW, [
      ('資安管理專家', 44, '+44%'), ('流程自動化專家', 43, '+43%'),
@@ -175,11 +178,11 @@ CHARTS = [
   notes=('行政助理、會計記帳也在衰退前 15 名，報告未公布確切幅度，故未列入。',),
   file='WEF2027_圖表1_成長衰退職位.png'),
  dict(kind=paired_bars,
-  theme='#C0392B', badges=[('數據圖表', True), ('德國專頁', False)],
+  kicker='德國專頁　數據圖表',
   title='德國企業比全球更擔心貿易壁壘',
   subtitle='淨影響分數：看壞的雇主比例減去看好的比例，負得越多越悲觀',
-  series=[(SERIES_OLD, '全球'), (SERIES_NEW, '德國')],
-  x0=390, x1=820, vmax=100, step=20, row_h=96,
+  series=[(GREY, '全球'), (TEAL, '德國')],
+  x0=390, x1=820, vmax=100, step=20, row_h=104,
   tick=lambda g: '0' if g == 0 else f'-{g}', fmt=lambda v: f'-{abs(v)}',
   delta_head='德國比全球',
   rows=[('關稅與進口壁壘', -74, -96, '悲觀 +22'),
@@ -190,10 +193,10 @@ CHARTS = [
   notes=('這五項之中，只有人口老化是德國雇主比全球平均樂觀。',),
   file='WEF2027_圖表2_德國貿易壁壘.png'),
  dict(kind=paired_bars,
-  theme='#7C3AED', badges=[('數據圖表', True), ('招募趨勢', False)],
+  kicker='招募趨勢　數據圖表',
   title='雇主怎麼評估求職者：學歷大幅退位',
   subtitle='認為該方式是前三有效評估方式的雇主比例',
-  series=[(SERIES_OLD, '2023 年版'), (SERIES_NEW, '2027 年版')],
+  series=[(GREY, '2023 年版'), (TEAL, '2027 年版')],
   x0=330, x1=850, vmax=80, step=20, row_h=72,
   tick=pct, fmt=lambda v: f'{v}%', delta_head='變化',
   rows=[('工作經驗', 71, 64, '-7'),
@@ -206,22 +209,23 @@ CHARTS = [
   notes=('專業證照是 2027 年版新增的選項；變化單位為百分點。',),
   file='WEF2027_圖表3_招募評估方式.png'),
  dict(kind=grouped_bars,
-  theme='#7C3AED', badges=[('數據圖表', True), ('技能', False)],
+  kicker='技能需求　數據圖表',
   title='哪些技能越來越重要？',
   subtitle='預期需求上升的雇主比例，減去預期下降的比例（淨增）',
   x0=400, vmax=80, step=20, tick=pct, row_h=44,
   groups=[
-   ('淨增最多', '#7C3AED', [
+   ('淨增最多', TEAL, [
      ('AI 素養', 77, '+77'), ('AI、自動化與資料應用', 75, '+75'),
      ('資安與網路', 63, '+63'), ('科技素養', 58, '+58'),
      ('韌性與彈性', 57, '+57'), ('創意思考', 55, '+55'),
      ('分析思考', 53, '+53')]),
-   ('排在後段', '#A78BFA', [
+   ('排在後段', GREY, [
      ('程式設計', 12, '+12'), ('多語能力', 11, '+11')]),
   ],
   notes=('程式設計與多語能力仍在增加，但已不是雇主的投資重點；24% 雇主預期程式設計需求下降。',),
   file='WEF2027_圖表4_技能需求.png'),
 ]
+
 
 if __name__ == '__main__':
     OUT = sys.argv[1] if len(sys.argv) > 1 else '.'
