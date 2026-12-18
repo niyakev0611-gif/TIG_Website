@@ -84,3 +84,9 @@ function initTheme() {
 // initTheme() is called by each page's own DOMContentLoaded handler
 // (main.js, post.js, category.js) — do NOT auto-init here to avoid
 // double-binding the toggle click listener.
+
+// 頁尾版權年份：靜態頁寫死的年份跨年就會過期，改由瀏覽器填入今年（沒跑 JS 時退回 HTML 內的數字）
+document.addEventListener('DOMContentLoaded', () => {
+  const year = String(new Date().getFullYear());
+  document.querySelectorAll('.js-year').forEach((el) => { el.textContent = year; });
+});

@@ -74,7 +74,8 @@ function webpPictures(html) {
     let fsBase;
     try { fsBase = decodeURIComponent(base); } catch { fsBase = base; }
     if (!fs.existsSync(path.join(ROOT, fsBase + '.webp'))) return tag;
-    return `<picture><source srcset="${base}.webp" type="image/webp">${tag}</picture>`;
+    // srcset 以空白分隔候選與描述子，檔名含空白時必須編碼，否則整個 WebP 來源會被瀏覽器丟掉
+    return `<picture><source srcset="${base.replace(/ /g, '%20')}.webp" type="image/webp">${tag}</picture>`;
   });
 }
 
