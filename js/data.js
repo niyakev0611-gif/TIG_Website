@@ -132,7 +132,7 @@ const POSTS = [
 
 <h2 id="taiwanese">對在德台灣人代表什麼</h2>
 
-<img src="assets/images/2026/wef/WEF2027_圖卡5_求職建議.png" alt="在德國找工作怎麼跟上這波轉變：2027 年藍卡年薪門檻預計 53,100 歐元，德國 11 月失業率 6.2%；德國企業提高 AI 生產力的首選是把 AI 整合進企業系統；做測試、行政或記帳的人可往資安、DevOps、商業智慧分析移動；業務與客戶經理在德國淨增 11%，懂亞洲市場與供應鏈更有優勢">
+<img src="assets/images/2026/wef/WEF2027_圖卡5_求職建議.png" alt="在德國找工作怎麼跟上這波轉變：2027 年藍卡年薪門檻 53,100 歐元，德國 11 月失業率 6.2%；德國企業提高 AI 生產力的首選是把 AI 整合進企業系統；做測試、行政或記帳的人可往資安、DevOps、商業智慧分析移動；業務與客戶經理在德國淨增 11%，懂亞洲市場與供應鏈更有優勢">
 
 <p>報告沒有專門談外籍人士，以下是把報告數據放回在德台灣人處境的整理，屬於版主的解讀。</p>
 
@@ -151,7 +151,7 @@ const POSTS = [
 <p>企業越來越看工作經驗、技能測驗和證照，比較不看學歷。學歷認證卡關、或是想轉換跑道的人，可以多用<strong>作品集、專案經驗和國際證照</strong>證明能力。</p>
 
 <h3>5. 留意藍卡的薪資門檻</h3>
-<p>持藍卡（Blaue Karte EU）的人還要多考慮一件事：年薪門檻每年調升。2026 年一般職業的門檻是 <strong>€50,700</strong>；依 2027 年退休保險計費上限換算，<strong>2027 年起會升到 €53,100</strong>，缺工職業與畢業 3 年內新鮮人的較低門檻則是 <strong>€48,108.60</strong>（內政部通常年底正式公告）。衰退中的職位，薪資往往也不容易追上門檻；轉往成長領域，同時也是居留上的保障。</p>
+<p>持藍卡（Blaue Karte EU）的人還要多考慮一件事：年薪門檻每年調升。2026 年一般職業的門檻是 <strong>€50,700</strong>；<strong>2027 年 1 月 1 日起升到 €53,100</strong>，缺工職業、畢業 3 年內的新鮮人與沒有學位的 IT 人才適用較低門檻 <strong>€48,108.60</strong>。門檻固定是退休保險計費上限的一半，德國外交部的簽證說明頁已列出 2027 年的金額。衰退中的職位，薪資往往也不容易追上門檻；轉往成長領域，同時也是居留上的保障。</p>
 
 <p class="post-callout"><strong>📖 延伸閱讀：</strong><a href="/posts/blue-card-visa-taiwan-experience.html">從台灣申請德國藍卡</a>：申請條件、文件清單與版主的實際時間線。</p>
 
@@ -180,10 +180,11 @@ const POSTS = [
 <p>德國專頁裡有兩個跟外籍人士直接相關的數字。德國雇主對「移民與人才流動增加」的淨影響分數是 <strong>+17</strong>，比全球的 +24 保守；但對「移民與人才流動減少」是 <strong>−40</strong>，比全球的 −33 更擔心。也就是說，德國企業未必熱烈歡迎更多移民，但很清楚少了外籍人才會傷害公司成長。全球雇主估計，移民增加可淨增 800 萬個工作；移民減少則是少數會讓工作淨減少的趨勢。</p>
 <p class="post-sources">📚 來源：World Economic Forum《Future of Jobs Report 2027》德國專頁（第 147 頁）、第 2 章</p>
 
-<h3>在德國找工作，先看這四個數字</h3>
-<img src="assets/images/2026/wef/WEF2027_求職數據5_關鍵數字.png" alt="在德國找工作的四個數字：2027 年藍卡年薪門檻預計 53,100 歐元；2025 年核發藍卡 54,951 張；2025 年缺工職業 157 個；缺工職業中外籍從業者占 14.6%">
-<p>最後是四個官方統計：2027 年藍卡年薪門檻預計是 <strong>€53,100</strong>；2025 年德國核發了 <strong>54,951 張藍卡</strong>，2026 年 1–4 月再核發 13,606 張，藍卡也是外籍工作者最常見的居留身分；2025 年的缺工職業有 <strong>157 個</strong>（2023 年 183 個），缺最多的是照護、醫療、營建與手工業；2025 年 6 月，在缺工職業工作的約 880 萬人中，有 <strong>130 萬人（14.6%）</strong>是外籍。</p>
-<p class="post-sources">📚 來源：<a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1187880" target="_blank" rel="noopener noreferrer">聯邦議院新聞 hib 497/2026</a>、<a href="https://dserver.bundestag.de/btd/21/075/2107546.pdf" target="_blank" rel="noopener noreferrer">聯邦議院質詢答覆 21/7546</a>、<a href="https://www.destatis.de/DE/Im-Fokus/Fachkraefte/Zuwanderung/_inhalt.html" target="_blank" rel="noopener noreferrer">聯邦統計局：專業人才移入</a>、<a href="https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung" target="_blank" rel="noopener noreferrer">聯邦勞動署</a>、<a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">VisaGuard Berlin</a></p>
+<h3>在德國找工作，先看這六個數字</h3>
+<img src="assets/images/2026/wef/WEF2027_求職數據5_關鍵數字.png" alt="在德國找工作的六個數字：在德台灣人約 7 千至 8 千人（2018 年底）；2025 年核發藍卡 54,951 張；2027 年藍卡年薪門檻 53,100 歐元；缺工職業與新鮮人門檻 48,108.60 歐元；2025 年缺工職業 157 個；缺工職業中外籍從業者占 14.6%">
+<p>最後是六個官方數字。先看在德台灣人有多少：僑務委員會引用德國聯邦統計局的資料，<strong>2018 年底約有 7 千至 8 千名</strong>來自臺灣的移民。這是目前查得到的最近一筆德國專屬數字，已經有點舊；僑委會 2025 年的統計年報只列出歐洲整體約 5.6 萬名臺僑。</p>
+<p>藍卡方面，<strong>2027 年 1 月 1 日起</strong>一般年薪門檻是 <strong>€53,100</strong>，缺工職業、新鮮人與 IT 人才是 <strong>€48,108.60</strong>；2025 年德國核發了 <strong>54,951 張藍卡</strong>，2026 年 1–4 月再核發 13,606 張，藍卡也是外籍工作者最常見的居留身分；2025 年的缺工職業有 <strong>157 個</strong>（2023 年 183 個），缺最多的是照護、醫療、營建與手工業；2025 年 6 月，在缺工職業工作的約 880 萬人中，有 <strong>130 萬人（14.6%）</strong>是外籍。</p>
+<p class="post-sources">📚 來源：<a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1187880" target="_blank" rel="noopener noreferrer">聯邦議院新聞 hib 497/2026</a>、<a href="https://dserver.bundestag.de/btd/21/075/2107546.pdf" target="_blank" rel="noopener noreferrer">聯邦議院質詢答覆 21/7546</a>、<a href="https://www.destatis.de/DE/Im-Fokus/Fachkraefte/Zuwanderung/_inhalt.html" target="_blank" rel="noopener noreferrer">聯邦統計局：專業人才移入</a>、<a href="https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung" target="_blank" rel="noopener noreferrer">聯邦勞動署</a>、<a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">德國外交部：2027 年工作移民最低薪資</a>、<a href="https://www.ocac.gov.tw/OCAC/SubSites/Pages/VDetail.aspx?site=dba35373-7103-466e-a8c4-db577c5818c7&amp;nodeid=1269&amp;pid=13201142" target="_blank" rel="noopener noreferrer">僑務委員會：駐德國代表處僑務秘書地區僑情</a>、<a href="https://www.ocac.gov.tw/OCAC/File/Attach/313/File_594775.pdf" target="_blank" rel="noopener noreferrer">僑務委員會：114 年僑務統計年報</a></p>
 
 線和行政職穩定得多；也可以把電子、能源技術、資安、醫療照護這類成長產業一起列入考慮。</p>
 
@@ -202,7 +203,9 @@ const POSTS = [
   <li><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027" target="_blank" rel="noopener noreferrer">World Economic Forum：The Future of Jobs Report 2027（報告全文與下載頁）</a></li>
   <li><a href="https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032" target="_blank" rel="noopener noreferrer">World Economic Forum 新聞稿：Future of Jobs Report 2027: 89 million net new jobs by 2032</a></li>
   <li><a href="https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026" target="_blank" rel="noopener noreferrer">Bundesagentur für Arbeit：Arbeitsmarkt im November 2026</a></li>
-  <li><a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">VisaGuard Berlin：Blaue Karte Gehalt für 2027 veröffentlicht</a></li>
+  <li><a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">Auswärtiges Amt：Mindestgehalt (in Euro) – Arbeitsmigration 2027</a></li>
+  <li><a href="https://www.ocac.gov.tw/OCAC/SubSites/Pages/VDetail.aspx?site=dba35373-7103-466e-a8c4-db577c5818c7&amp;nodeid=1269&amp;pid=13201142" target="_blank" rel="noopener noreferrer">僑務委員會：駐德國代表處僑務秘書（地區僑情簡介）</a></li>
+  <li><a href="https://www.ocac.gov.tw/OCAC/File/Attach/313/File_594775.pdf" target="_blank" rel="noopener noreferrer">僑務委員會：中華民國 114 年僑務統計年報</a></li>
   <li><a href="https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-hat-sich-in-den-letzten-drei-Jahren-halbiert" target="_blank" rel="noopener noreferrer">Bitkom：IT-Fachkräftemangel hat sich in den letzten drei Jahren halbiert</a></li>
   <li><a href="https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung" target="_blank" rel="noopener noreferrer">Bundesagentur für Arbeit：Fachkräfte bleiben knapp（2025 年缺工分析）</a></li>
   <li><a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1187880" target="_blank" rel="noopener noreferrer">Deutscher Bundestag：hib 497/2026（藍卡核發數）</a></li>

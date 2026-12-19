@@ -170,23 +170,29 @@ def diverging_pairs(spec, out):
 
 # ── 關鍵數字（2×2 大數字）──────────────────────────────────
 def big_numbers(spec, out):
+    """大數字格：每格 (數字, 標題, 說明行們, 顏色)，兩欄排列，列高可用 cell_h 調整"""
     img, d, R = frame(spec)
     cells = spec['cells']
-    top, ch = 316, 290
+    top, ch = 316, spec.get('cell_h', 290)
+    nsize, lsize = spec.get('num_size', 86), spec.get('label_size', 28)
     for i, (num, label, sub, col) in enumerate(cells):
         cx = 72 + (i % 2)*480
         cy = top + (i // 2)*ch
         d.line(R(cx, cy, cx + 444, cy), fill=col, width=4*S)
-        size = 86
+        size = nsize
         while mixed_width(num, size*S, bold=True) > 440*S:
             size -= 4
-        draw_mixed(d, R(cx, cy + 22), num, size*S, col, bold=True)
-        draw_mixed(d, R(cx, cy + 140), label, 28*S, INK, bold=True)
-        yy = cy + 186
+        draw_mixed(d, R(cx, cy + 16), num, size*S, col, bold=True)
+        ly = cy + 16 + round(nsize*1.45)
+        draw_mixed(d, R(cx, ly), label, lsize*S, INK, bold=True)
+        yy = ly + lsize + 16
         for line in sub:
-            draw_mixed(d, R(cx, yy), line, 22*S, MUTED)
-            yy += 32
-    finish(img, d, R, spec, top + 2*ch - 20, out)
+            if mixed_width(line, 21*S)/S > 444:
+                print(f"  ⚠️ 說明行過長：{line}")
+            draw_mixed(d, R(cx, yy), line, 21*S, MUTED)
+            yy += 30
+    rows = (len(cells) + 1)//2
+    finish(img, d, R, spec, top + rows*ch - 20, out)
 
 
 # ── 成對長條（次要數列暖灰、重點數列深青）─────────────────────
