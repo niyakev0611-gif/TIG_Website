@@ -21,7 +21,7 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
-from make_weekly_cards import W, H, S, mixed_width, draw_mixed, draw_mixed_vcentered
+from make_weekly_cards import W, H, S, mixed_width, draw_mixed, draw_mixed_vcentered, wrap_mixed
 
 PAPER, INK, MUTED, RULE = '#FBFAF7', '#14161A', '#5B616B', '#D7D2C8'
 TEAL, ORANGE, GREY = '#0B5D63', '#D4740E', '#B9B3A8'
@@ -166,6 +166,46 @@ def diverging_pairs(spec, out):
             else:
                 draw_mixed_vcentered(d, R(x0 - 8, by + BAR_H/2), lab, 21*S, tc, bold=True, anchor='right')
     finish(img, d, R, spec, bot + 40, out)
+
+
+# ── 資訊卡（報紙數據版）：兩個大數字＋三段重點＋觀察框 ──────────
+def info_card(spec, out):
+    """spec: kicker, title, subtitle, accent, stats=[(數字, 說明)]×2,
+    bullets=[(小標, 內文)], takeaway=(標籤, 內文), source, file
+    各區塊間距依剩餘空間平均分配，避免上擠下空。"""
+    img, d, R = frame(spec)
+    acc = spec.get('accent', TEAL)
+    BF, BL = 26, 38                      # 內文字級、行高
+    bl = [wrap_mixed(body, BF*S, 908*S) for _, body in spec['bullets']]
+    lab, txt = spec['takeaway']
+    tl = wrap_mixed(txt, 25*S, 900*S)
+    th = 52 + 36*len(tl)
+    content = 140 + sum(44 + BL*len(x) for x in bl) + th
+    avail = footer_top(spec) - 30 - 300
+    gap = max(18, (avail - content) / (len(bl) + 1))
+    y = 300
+    for i, (num, lab2) in enumerate(spec['stats']):
+        cx = 72 + i*480
+        d.line(R(cx, y, cx + 444, y), fill=acc, width=4*S)
+        size = 68
+        while mixed_width(num, size*S, bold=True) > 440*S:
+            size -= 4
+        draw_mixed(d, R(cx, y + 14), num, size*S, acc, bold=True)
+        draw_mixed(d, R(cx, y + 108), lab2, 24*S, MUTED)
+    y += 140 + gap
+    for (head, _), lines in zip(spec['bullets'], bl):
+        d.rectangle(R(72, y + 9, 84, y + 21), fill=acc)
+        draw_mixed(d, R(100, y), head, 28*S, INK, bold=True)
+        y += 44
+        for line in lines:
+            draw_mixed(d, R(100, y), line, BF*S, INK)
+            y += BL
+        y += gap
+    d.rectangle(R(72, y, 78, y + th), fill=acc)
+    draw_mixed(d, R(100, y + 8), lab, 25*S, acc, bold=True)
+    for k, line in enumerate(tl):
+        draw_mixed(d, R(100, y + 48 + 36*k), line, 25*S, INK)
+    finish(img, d, R, spec, y + th + 10, out)
 
 
 # ── 關鍵數字（2×2 大數字）──────────────────────────────────

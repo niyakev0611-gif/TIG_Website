@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""世界經濟論壇《未來就業報告 2027》— 主題圖卡產生器
+"""世界經濟論壇《未來就業報告 2027》— 主題圖卡產生器（2026/12/19 起為報紙數據版，原 Seedling Flat 版見 git 歷史）
 ================================================================
 產出 5 張 Seedling Flat 資訊卡（熱門度由高到低）：
   1. 成長與衰退最快的職缺（全球）
@@ -17,7 +17,7 @@
 import os
 import sys
 
-from make_weekly_cards import make_card, check_glyphs
+from make_wef_jobs_charts import info_card, TEAL, ORANGE   # 2026/12/19 起改用報紙數據版（與數據圖表統一）
 
 LABEL = '就業趨勢'
 DATE_RANGE = '2026/12'
@@ -90,10 +90,16 @@ CARDS = [
   file='WEF2027_圖卡5_求職建議.png'),
 ]
 
+ACCENT = {1: TEAL, 2: ORANGE, 3: TEAL, 4: TEAL, 5: ORANGE}
+SOURCES = {5: '資料：World Economic Forum；德國聯邦勞動署；德國外交部'}
+
 if __name__ == '__main__':
     OUT = sys.argv[1] if len(sys.argv) > 1 else '.'
     os.makedirs(OUT, exist_ok=True)
-    for c in CARDS:
-        check_glyphs(c)
-        make_card(c, os.path.join(OUT, c['file']), LABEL, DATE_RANGE)
-        print('✓', c['file'])
+    for n, c in enumerate(CARDS, 1):
+        spec = dict(c)
+        spec['kicker'] = '　'.join(b for b, _ in c['badges'])
+        spec['accent'] = ACCENT[n]
+        if n in SOURCES:
+            spec['source'] = SOURCES[n]
+        info_card(spec, OUT)
