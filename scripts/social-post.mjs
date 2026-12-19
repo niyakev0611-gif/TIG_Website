@@ -516,7 +516,7 @@ function writeAndLoadPlist(label, cmd, calendarXml, scheduleKey = "StartCalendar
 function scheduleLaunchd(platform, post, scheduleStr) {
   // 排程時間一律是 Europe/Berlin；換成絕對時間（Unix 秒），不依賴 Mac 本機時區。
   // 用 StartInterval 每 5 分鐘檢查一次、時間到才發：Mac 在台灣或跨時區飛行都不會提早或延後；
-  // 到點時若在睡眠，喚醒後 5 分鐘內補發。（2026/12/19 修：原本用 StartCalendarInterval，
+  // 到點時若在睡眠或沒網路，喚醒並連上網路後 5 分鐘內補發。（2026/12/19 修：原本用 StartCalendarInterval，
   // 在台灣時區的 Mac 上會變成台灣 19:05＝德國 12:05 發出）
   const targetUnix = berlinToUnix(scheduleStr);
   const { flag, log } = LAUNCHD[platform];
@@ -525,6 +525,8 @@ function scheduleLaunchd(platform, post, scheduleStr) {
   const logPath = path.join(REPO_ROOT, "social", log);
   const cmd = [
     `TIG_TARGET_EPOCH=${targetUnix}; [ "$(date +%s)" -ge "$TIG_TARGET_EPOCH" ] || exit 0;`,
+    // 沒網路（旅途中、剛喚醒還沒連上）就先不發、5 分鐘後再試，避免發文失敗後任務自我刪除而漏發
+    `/usr/bin/curl -s -o /dev/null -m 10 https://graph.facebook.com/ || exit 0;`,
     `cd ${shq(REPO_ROOT)}`,
     `&& ${shq(process.execPath)} scripts/social-post.mjs ${flag} --now --file ${shq(POSTS_FILE)} --id ${shq(post.id)} >> ${shq(logPath)} 2>&1`,
     `; /bin/rm -f ${shq(plist)}`,
