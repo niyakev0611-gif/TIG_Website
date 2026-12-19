@@ -3,10 +3,212 @@
 
 const POSTS = [
   {
+    slug: 'wef-future-of-jobs-2027',
+    title: '哪些工作會被 AI 取代？未來就業報告看德國求職',
+    date: '2026-12-12',
+    updated: '2026-12-19',
+    categories: ['專題報導'],
+    tags: ['未來就業報告', 'Future of Jobs Report', '世界經濟論壇', 'AI', '德國工作', '求職', '藍卡', '汽車產業', '就業趨勢'],
+    excerpt: "世界經濟論壇（World Economic Forum）2026 年 12 月發布《未來就業報告 2027》，調查全球 1,500 多家大企業：五年內新增 2.17 億個工作、消失 1.28 億個，淨增 8,900 萬個。資安、自動化、AI 與資料職位成長最快，文書行政衰退最快，連網頁開發（−22%）和軟體測試（−16%）也在縮。德國專頁顯示，德國企業預期 42% 的核心技能會改變，對關稅與出口管制比全球更悲觀；汽車業縮編比例（28%）也高於全球（17%）。把大學學歷當主要評估方式的雇主從 45% 降到 23%。本文附報告數據截圖，並整理對在德台灣人求職的意義。",
+    emoji: '📊',
+    content: `
+<p class="post-meta-line"><em>德國知識小種子｜2026.12.12 發表 · 就業趨勢</em></p>
+
+<p>世界經濟論壇（World Economic Forum）每兩年發布一次《未來就業報告》（Future of Jobs Report），2026 年 12 月推出第六版、也就是 <strong>2027 年版</strong>。這份報告調查了全球 <strong>1,500 多家大型企業</strong>，橫跨 55 個經濟體、28 個產業，員工合計超過 2,400 萬人，問的是同一件事：<strong>2027 到 2032 年，你們公司會多哪些工作、少哪些工作、要什麼能力？</strong></p>
+
+<p>報告有 345 頁，其中還有一份<strong>德國專頁</strong>。這篇把最關鍵的數據重新畫成圖表、附上部分報告原圖，再放回在德台灣人求職的處境，看看哪些路越走越寬、哪些路正在變窄。</p>
+
+<p class="post-callout"><strong>📌 先講結論：</strong>全球雇主預期五年內<strong>新增 2.17 億個工作、消失 1.28 億個，淨增 8,900 萬個</strong>。成長最快的是資安、自動化、AI、資料這類職位，衰退最快的是文書行政，<strong>連網頁開發（−22%）和軟體測試（−16%）也在縮</strong>。德國企業預期的技能變動（42%）比全球更大，對關稅和出口管制也比全球更悲觀。報告反映的是<strong>雇主的預期</strong>，不是確定的預測，也沒有台灣的經濟體專頁。</p>
+
+<nav class="post-toc" aria-label="本篇目錄">
+  <p class="post-toc__title">快速跳轉</p>
+  <ul>
+    <li><a href="#jobs">哪些工作在長、哪些在縮</a></li>
+    <li><a href="#auto">汽車業：縮編比例比全球高</a></li>
+    <li><a href="#germany">德國專頁：更怕關稅，也更缺 AI 人才</a></li>
+    <li><a href="#skills">技能與招募：學歷不再是敲門磚</a></li>
+    <li><a href="#taiwanese">對在德台灣人代表什麼</a></li>
+    <li><a href="#more-data">在德求職：更多數據</a></li>
+    <li><a href="#caveats">讀這份報告要注意的地方</a></li>
+    <li><a href="#sources">資料來源</a></li>
+  </ul>
+</nav>
+
+<h2 id="jobs">哪些工作在長、哪些在縮</h2>
+
+<img src="assets/images/2026/wef/WEF2027_圖卡1_成長衰退職缺.png" alt="AI 時代哪些工作在長、哪些在縮：2027 到 2032 年全球新增 2.17 億個工作、消失 1.28 億個，淨增 8,900 萬個，約占目前總就業 6%；資安、流程自動化、AI 成長最快，文書行政衰退最快">
+
+<p>報告請雇主估計，2027 到 2032 年各職位的人數會增加或減少幾成。成長最快的前 15 名裡，<strong>有 10 個是數位或資料相關職位</strong>：資安管理專家（+44%）、流程自動化專家（+43%）、AI 與機器學習專家（+38%）、物聯網專家（+35%）排在最前面。前 15 名也有護理師（+33%），以及電動車與自駕車專家、太陽能系統工程師、環境工程師這三個能源轉型職位。</p>
+
+<img src="assets/images/2026/wef/WEF2027_圖表1_成長衰退職位.png" alt="成長與衰退最快的職位：資安管理專家 +44%、流程自動化專家 +43%、AI 與機器學習專家 +38%、物聯網專家 +35%、資料倉儲專家 +35%、資訊安全分析師 +34%；郵務人員 −30%、資料輸入員 −26%、倉儲紀錄員 −25%、網頁開發 −22%、軟體測試 −16%、收銀員 −16%">
+
+<p>衰退最快的多半是<strong>文書與行政工作</strong>：郵務人員（−30%）、資料輸入員（−26%）、倉儲紀錄員（−25%）、行政助理、會計記帳。雇主認為這 15 個職位減少的最大原因，都是<strong>生成式與代理式 AI</strong>。</p>
+
+<p>最值得注意的是，<strong>軟體業內部也在分化</strong>。全端工程師預估成長 32%，<strong>網頁開發卻減少 22%、軟體測試減少 16%</strong>。報告也發現，有 24% 的雇主認為「寫程式」這項技能的使用會減少。會寫程式不再等於有保障，要看寫的是哪一種。</p>
+
+<p>如果改看人數，增加最多的反而是<strong>農業、營建、護理、餐飲</strong>這類實體與照護工作；減少最多的是收銀員、倉儲紀錄員和行政助理。AI 本身帶來的工作淨增只有約 40 萬個，創造和取代幾乎互相抵銷；真正讓總數淨增的，是勞動人口成長（+1,120 萬）和能源轉型（+1,010 萬）。</p>
+
+<h2 id="auto">汽車業：縮編比例比全球高</h2>
+
+<img src="assets/images/2026/wef/WEF2027_圖卡2_汽車業縮編.png" alt="汽車業打算縮編的比例比全球高：28% 的汽車業雇主計畫縮編，全球 17%；汽車業關鍵職位淨增減為 AI 與機器學習專家 +46%、業務與客戶經理 +17%、組裝與工廠作業員 −10%、資料輸入員 −29%、行政助理 −32%">
+
+<p>汽車是德國最重要的產業，報告的汽車業專頁很值得在德國工作的人看一下。汽車業雇主預期 <strong>46% 的核心技能五年內會改變</strong>（全球 40%），54% 認為生成式 AI 影響最大，其次是自動化、機器人與感測技術（47%）。</p>
+
+<p>人力策略上，<strong>28% 的汽車業雇主把縮編列為主要策略，全球平均只有 17%</strong>；選擇「重新設計職務內容」的比例（48%）反而低於全球的 59%。換句話說，汽車業比其他產業更傾向直接減少人力，而不是讓既有員工轉做別的事。</p>
+
+<figure>
+  <img src="assets/images/2026/wef/WEF2027_截圖7_汽車業關鍵職位.png" alt="世界經濟論壇未來就業報告 2027 汽車業專頁：22% 的職位將在 2032 年前結構性轉變（全球 23%）；關鍵職位淨變化為 AI 與機器學習專家 +46、業務與客戶經理 +17、營運經理 0、組裝與工廠作業員 −10、資料輸入員 −29、行政助理 −32">
+  <figcaption>汽車業關鍵職位的人數變化：藍色是新增、橘色是減少，直線是淨變化，菱形是全球平均。來源：World Economic Forum, Future of Jobs Report 2027，汽車業專頁（第 253 頁）</figcaption>
+</figure>
+
+<p>汽車業的組裝與工廠作業員預估<strong>淨減 10%</strong>，全球平均卻是 +3%；行政助理 −32%、資料輸入 −29%，也都比全球更嚴重。AI 與機器學習專家則淨增 46%，高於全球的 38%。</p>
+
+<h2 id="germany">德國專頁：更怕關稅，也更缺 AI 人才</h2>
+
+<img src="assets/images/2026/wef/WEF2027_圖卡3_德國企業.png" alt="德國企業比全球更怕關稅與出口管制：關稅淨影響分數 −96，全球 −74；德國企業關鍵職位淨增減為 AI 與機器學習專家 +35%、業務與客戶經理 +11%、營運經理 +4%、會計與審計 −8%、行政助理 −20%">
+
+<p>報告的德國專頁顯示，德國雇主預期 <strong>42% 的核心技能五年內會改變</strong>，略高於全球的 40%。65% 認為生成式與代理式 AI 對公司影響最大，其次是數位基礎建設（46%）。</p>
+
+<img src="assets/images/2026/wef/WEF2027_圖表2_德國貿易壁壘.png" alt="德國企業比全球更擔心貿易壁壘，淨影響分數德國對全球：關稅與進口壁壘 −96 對 −74、出口管制 −83 對 −64、限制外資與技術流動 −71 對 −55、人口老化 −53 對 −66、產業政策與政府干預 −50 對 −1">
+
+<p>這張圖最值得看的是右邊兩欄數字。它的意思是「看好的雇主比例」減去「看壞的雇主比例」，負得越多，代表越多雇主認為這件事會傷害公司成長。德國有幾項明顯比全球更悲觀：</p>
+
+<table>
+  <thead><tr><th>趨勢</th><th>德國</th><th>全球</th></tr></thead>
+  <tbody>
+    <tr><td>關稅與進口壁壘</td><td><strong>−96</strong></td><td>−74</td></tr>
+    <tr><td>出口管制</td><td><strong>−83</strong></td><td>−64</td></tr>
+    <tr><td>限制外資與技術流動</td><td><strong>−71</strong></td><td>−55</td></tr>
+    <tr><td>產業政策與政府干預</td><td><strong>−50</strong></td><td>−1</td></tr>
+    <tr><td>人口老化、勞動人口減少</td><td>−53</td><td>−66</td></tr>
+  </tbody>
+</table>
+
+<p>以出口為主的德國製造業，對貿易壁壘特別敏感；相對地，德國雇主對人口老化的擔憂反而比全球平均小一點。</p>
+
+<figure>
+  <img src="assets/images/2026/wef/WEF2027_截圖3_德國關鍵職位.png" alt="世界經濟論壇未來就業報告 2027 德國專頁：20% 的職位將在 2032 年前結構性轉變（全球 23%）；關鍵職位淨變化為 AI 與機器學習專家 +35、業務與客戶經理 +11、營運經理 +4、執行長 +3、會計與審計 −8、行政助理 −20">
+  <figcaption>德國企業最常提到的關鍵職位與人數變化。來源：World Economic Forum, Future of Jobs Report 2027，德國專頁（第 147 頁）</figcaption>
+</figure>
+
+<p>德國企業最常提到的關鍵職位裡，<strong>AI 與機器學習專家淨增 35%</strong>、業務與客戶經理淨增 11%；會計與審計 −8%、行政助理 −20%。人力策略方面，<strong>64% 的德國雇主打算重新設計職務內容</strong>，其次是把員工從衰退職位轉到成長職位；第三名則是<strong>「把職位移到其他地點」</strong>。</p>
+
+<figure>
+  <img src="assets/images/2026/wef/WEF2027_截圖4_德國技能與培訓.png" alt="世界經濟論壇未來就業報告 2027 德國專頁技能展望：42% 的核心技能將在 2032 年前改變（全球 40%）；目前最重要的技能為 AI 素養、AI 自動化與資料應用、韌性、分析思考、創意思考；需求上升最多的技能為 AI 自動化與資料應用、AI 素養、資安與網路、韌性、好奇心與終身學習；德國員工 32% 不需培訓、33% 在原職位培訓、22% 培訓後轉調、14% 不太可能獲得培訓">
+  <figcaption>德國的技能展望與員工培訓預期：淺色數字是德國，深色是全球。來源：World Economic Forum, Future of Jobs Report 2027，德國專頁（第 148 頁）</figcaption>
+</figure>
+
+<p>技能方面，德國雇主認為需求上升最多的是 <strong>AI、自動化與資料應用（85%）</strong>，其次是 AI 素養、資安與網路。培訓預期也跟全球不太一樣：德國只有 32% 的員工被認為不需要再訓練（全球 36%），<strong>22% 要先培訓再轉調到其他職位</strong>（全球 19%）。換句話說，德國企業預期要「換位子」的員工比例比全球高。</p>
+
+<h2 id="skills">技能與招募：學歷不再是敲門磚</h2>
+
+<img src="assets/images/2026/wef/WEF2027_圖卡4_學歷與技能.png" alt="學歷不再是敲門磚：把大學學歷列為主要評估方式的雇主，2023 年版 45%、2025 年版 43%、2027 年版 23%；雇主更看工作經驗 64%、公司內部技能測驗 52%、專業證照 42%">
+
+<p>全球雇主預期，五年內員工的核心技能平均有 <strong>40%</strong> 會改變，跟 2025 年版（39%）差不多。<strong>AI 素養</strong>是需求上升最多的技能，82% 的雇主預期會更常用到，只有 5% 認為會減少。</p>
+
+<img src="assets/images/2026/wef/WEF2027_圖表4_技能需求.png" alt="技能需求淨增：AI 素養 +77、AI 自動化與資料應用 +75、資安與網路 +63、科技素養 +58、韌性與彈性 +57、創意思考 +55、分析思考 +53；排在後段的程式設計 +12、多語能力 +11">
+
+<p>這張圖排在最前面的四項都是科技技能，但緊接著是韌性、創意思考、分析思考、好奇心與終身學習、領導力。<strong>程式設計（淨增 12%）和多語能力（淨增 11%）則排在後段</strong>：仍然有人需要，但已經不是雇主優先投資的能力。</p>
+
+<p>招募方式的變化更直接。被問到「2032 年前，哪些方式最能評估求職者的能力」時，選擇<strong>大學學歷</strong>的雇主從 2023 年的 45%、2025 年的 43%，<strong>一路降到 23%</strong>。</p>
+
+<img src="assets/images/2026/wef/WEF2027_圖表3_招募評估方式.png" alt="雇主評估求職者的方式，2023 年版對 2027 年版：工作經驗 71% 對 64%、公司內部技能測驗 47% 對 52%、專業證照 2027 年新增 42%、心理測驗 27% 對 25%、大學學歷 45% 對 23%、學徒制 20% 對 20%、線上課程 20% 對 14%">
+
+<p>現在排在學歷前面的是<strong>工作經驗（64%）、公司內部技能測驗（52%）和專業證照（42%）</strong>。學徒制回到 20%，和 2023 年持平；這對有雙軌職業教育（Ausbildung）傳統的德國來說，並不意外。</p>
+
+<p>另一個值得注意的數字：每 100 名員工中，雇主預估 <strong>64 人</strong>需要再訓練（2025 年是 59 人）。其中 31 人在原職位培訓、19 人培訓後轉調，但有 <strong>14 人可能根本得不到訓練</strong>（2025 年是 11 人）。而且衰退職位的人要轉換跑道並不容易：與衰退職位最相近的工作中，<strong>有 44% 本身也在衰退</strong>。</p>
+
+<h2 id="taiwanese">對在德台灣人代表什麼</h2>
+
+<img src="assets/images/2026/wef/WEF2027_圖卡5_求職建議.png" alt="在德國找工作怎麼跟上這波轉變：藍卡一般年薪門檻 2024 年 45,300 歐元、2025 年 48,300 歐元、2026 年 50,700 歐元、2027 年 1 月 1 日起 53,100 歐元；建議往 AI 整合職位靠，從測試、行政、記帳轉往資安、DevOps、商業智慧分析">
+
+<p>報告沒有專門談外籍人士，以下是把報告數據放回在德台灣人處境的整理，屬於版主的解讀。</p>
+
+<p>先看現況：德國的勞動市場並不熱絡。聯邦勞動署（Bundesagentur für Arbeit）11 月的數據顯示，失業人數 <strong>293.6 萬、失業率 6.2%</strong>，比一年前多 5.1 萬人；但登記的職缺也還有 <strong>64.6 萬個</strong>，比一年前多 2.3 萬。也就是說，問題不是沒有工作，而是<strong>人和職位對不上</strong>。</p>
+
+<h3>1. 往「技術＋整合」的職位靠</h3>
+<p>德國企業最缺 AI、資安、自動化、物聯網和資料人才，對半導體與運算基礎設施也相當看好（淨影響 +90）。台灣人常見的電機、資工、半導體背景正好對得上。不過要注意方向：德國企業認為提高 AI 生產力最有效的做法，第一名是<strong>把 AI 整合進既有的企業系統</strong>，不是從零開發。懂企業系統、又會用 AI 的人，會比只會寫程式的人更吃香。</p>
+
+<h3>2. 傳統的入門路線正在變窄</h3>
+<p>網頁開發、軟體測試、行政助理、會計記帳，是不少外國人進入德國職場的第一份工作，而這幾個剛好都在衰退名單上。如果你現在正在這類職位，可以開始往相鄰的成長職位移動：從測試轉向資安或 DevOps（開發與維運整合），從會計記帳轉向商業智慧分析（Business Intelligence）。</p>
+
+<h3>3. 中文是加分，不是賣點本身</h3>
+<p>多語能力在報告的技能需求排名裡落在後段。中文要配上產業專業才有價值。例如<strong>業務與客戶經理</strong>在德國淨增 11%，懂亞洲市場與供應鏈的人在這類職位更有優勢。德國企業對關稅和出口管制特別焦慮，又把「職位換地點」列為主要策略之一；能處理台德、亞歐兩地供應鏈重組的人，有機會成為公司需要的橋樑角色。反過來說，單純的後勤支援工作，也比較容易被移到海外。</p>
+
+<h3>4. 學歷貶值，對外國人反而有利</h3>
+<p>企業越來越看工作經驗、技能測驗和證照，比較不看學歷。學歷認證卡關、或是想轉換跑道的人，可以多用<strong>作品集、專案經驗和國際證照</strong>證明能力。</p>
+
+<h3>5. 留意藍卡的薪資門檻</h3>
+<p>持藍卡（Blaue Karte EU）的人還要多考慮一件事：年薪門檻每年調升。2026 年一般職業的門檻是 <strong>€50,700</strong>；<strong>2027 年 1 月 1 日起升到 €53,100</strong>，缺工職業、畢業 3 年內的新鮮人與沒有學位的 IT 人才適用較低門檻 <strong>€48,108.60</strong>。門檻固定是退休保險計費上限的一半，德國外交部的簽證說明頁已列出 2027 年的金額。衰退中的職位，薪資往往也不容易追上門檻；轉往成長領域，同時也是居留上的保障。</p>
+
+<p class="post-callout"><strong>📖 延伸閱讀：</strong><a href="/posts/blue-card-visa-taiwan-experience.html">從台灣申請德國藍卡</a>：申請條件、文件清單與版主的實際時間線。</p>
+
+<h3>6. 汽車供應鏈要選對位置</h3>
+<p>汽車業縮編的意願比全球高出許多，但 AI 與機器學習專家仍淨增 46%、業務與客戶經理淨增 17%。在汽車業找工作，<strong>軟體、AI、自動化相關的職位</strong>比生產<h2 id="more-data">在德求職：更多數據</h2>
+
+<p>這一節把報告的產業與德國專頁，加上德國官方與產業公會的最新統計放在一起看，整理出跟在德台灣人求職最直接相關的五組數字。</p>
+
+<h3>德國 IT 職缺三年少了將近一半</h3>
+<img src="assets/images/2026/wef/WEF2027_求職數據1_德國IT職缺.png" alt="德國 IT 職缺三年少了將近一半：企業找不到人的 IT 職缺 2023 年 14.9 萬個、2025 年 10.9 萬個、2026 年 7.9 萬個；企業找不到人的原因是應徵者德語不足 47%、專業能力不足 43%、不熟最新技術 33%">
+<p>德國數位產業公會 Bitkom 2026 年的調查顯示，企業找不到人的 IT 職缺約 <strong>7.9 萬個</strong>，2025 年是 10.9 萬個，2023 年則有 14.9 萬個。企業說找不到人的原因，第一名是<strong>應徵者德語不足（47%）</strong>，其次是專業能力不足（43%）和不熟最新技術（33%）。聯邦勞動署的 2025 年缺工分析也顯示，<strong>軟體開發已不再列為缺工職業</strong>。對想在德國做 IT 的台灣人來說，「會寫程式」已經不夠，德語和 AI、資安這類新技術才是拉開差距的地方。</p>
+<p class="post-sources">📚 來源：<a href="https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-hat-sich-in-den-letzten-drei-Jahren-halbiert" target="_blank" rel="noopener noreferrer">Bitkom 新聞稿（2026/09/03）</a>、<a href="https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung" target="_blank" rel="noopener noreferrer">聯邦勞動署 2025 年缺工分析新聞稿</a></p>
+
+<h3>資訊業：AI 人才在長，軟體開發停滯</h3>
+<img src="assets/images/2026/wef/WEF2027_求職數據2_資訊業職位.png" alt="資訊與科技服務業雇主預估 2027 到 2032 年各職位淨增減：AI 與機器學習專家 +45（各產業平均 +38）、資料分析與資料科學 +26、資料工程師 +23、業務與客戶經理 +16、軟體與應用程式開發 0（各產業平均 +8）、行政助理 −26">
+<p>世界經濟論壇報告的資訊與科技服務業專頁（全球數據）顯示，業內雇主預估 <strong>AI 與機器學習專家淨增 45%</strong>，資料分析、資料工程也都有兩成以上的成長；<strong>軟體與應用程式開發卻是 0</strong>，比各產業平均的 +8% 還低。這跟德國 IT 職缺的變化方向一致：需求沒有消失，但往 AI 和資料集中。</p>
+<p class="post-sources">📚 來源：World Economic Forum《Future of Jobs Report 2027》資訊與科技服務業專頁（第 281 頁）</p>
+
+<h3>哪些產業還在擴編？</h3>
+<img src="assets/images/2026/wef/WEF2027_求職數據3_擴編產業.png" alt="預期 2032 年前人力會增加的雇主比例：照護與社會服務 66%、航太與國防 64%、電子業 55%、營建與工程 55%、醫療保健 54%、汽車業 54%、資訊與科技服務 51%、全部產業平均 49%、工業製造 48%、化學業 44%、銀行與資本市場 37%">
+<p>看產業整體的人力規劃，預期 2032 年前會擴編的雇主比例最高的是照護與社會服務（66%）和航太與國防（64%）。台灣人常見背景對應的<strong>電子業（55%）、醫療保健（54%）、資訊與科技服務（51%）</strong>都高於平均的 49%。汽車業也有 54% 預期擴編，但同時有 28% 把縮編列為主要策略，代表擴編和裁員會同時發生在不同職位。</p>
+<p class="post-sources">📚 來源：World Economic Forum《Future of Jobs Report 2027》各產業專頁（第 249–303 頁）</p>
+
+<h3>德國雇主怎麼看移民與人才流動</h3>
+<img src="assets/images/2026/wef/WEF2027_求職數據4_德國看移民.png" alt="德國雇主對各項趨勢的淨影響分數，括號內為全球：跨國遠距與數位服務 +74（+75）、勞動與青年人口成長 +41（+55）、移民與人才流動增加 +17（+24）、移民與人才流動減少 −40（−33）、人口老化 −53（−66）">
+<p>德國專頁裡有兩個跟外籍人士直接相關的數字。德國雇主對「移民與人才流動增加」的淨影響分數是 <strong>+17</strong>，比全球的 +24 保守；但對「移民與人才流動減少」是 <strong>−40</strong>，比全球的 −33 更擔心。也就是說，德國企業未必熱烈歡迎更多移民，但很清楚少了外籍人才會傷害公司成長。全球雇主估計，移民增加可淨增 800 萬個工作；移民減少則是少數會讓工作淨減少的趨勢。</p>
+<p class="post-sources">📚 來源：World Economic Forum《Future of Jobs Report 2027》德國專頁（第 147 頁）、第 2 章</p>
+
+<h3>在德國找工作，先看這六個數字</h3>
+<img src="assets/images/2026/wef/WEF2027_求職數據5_關鍵數字.png" alt="在德國找工作的六個數字：在德台灣人約 7 千至 8 千人（2018 年底）；2025 年核發藍卡 54,951 張；2027 年藍卡年薪門檻 53,100 歐元；缺工職業與新鮮人門檻 48,108.60 歐元；2025 年缺工職業 157 個；缺工職業中外籍從業者占 14.6%">
+<p>最後是六個官方數字。先看在德台灣人有多少：僑務委員會引用德國聯邦統計局的資料，<strong>2018 年底約有 7 千至 8 千名</strong>來自臺灣的移民。這是目前查得到的最近一筆德國專屬數字，已經有點舊；僑委會 2025 年的統計年報只列出歐洲整體約 5.6 萬名臺僑。</p>
+<p>藍卡方面，<strong>2027 年 1 月 1 日起</strong>一般年薪門檻是 <strong>€53,100</strong>，缺工職業、新鮮人與 IT 人才是 <strong>€48,108.60</strong>；2025 年德國核發了 <strong>54,951 張藍卡</strong>，2026 年 1–4 月再核發 13,606 張，藍卡也是外籍工作者最常見的居留身分；2025 年的缺工職業有 <strong>157 個</strong>（2023 年 183 個），缺最多的是照護、醫療、營建與手工業；2025 年 6 月，在缺工職業工作的約 880 萬人中，有 <strong>130 萬人（14.6%）</strong>是外籍。</p>
+<p class="post-sources">📚 來源：<a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1187880" target="_blank" rel="noopener noreferrer">聯邦議院新聞 hib 497/2026</a>、<a href="https://dserver.bundestag.de/btd/21/075/2107546.pdf" target="_blank" rel="noopener noreferrer">聯邦議院質詢答覆 21/7546</a>、<a href="https://www.destatis.de/DE/Im-Fokus/Fachkraefte/Zuwanderung/_inhalt.html" target="_blank" rel="noopener noreferrer">聯邦統計局：專業人才移入</a>、<a href="https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung" target="_blank" rel="noopener noreferrer">聯邦勞動署</a>、<a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">德國外交部：2027 年工作移民最低薪資</a>、<a href="https://www.ocac.gov.tw/OCAC/SubSites/Pages/VDetail.aspx?site=dba35373-7103-466e-a8c4-db577c5818c7&amp;nodeid=1269&amp;pid=13201142" target="_blank" rel="noopener noreferrer">僑務委員會：駐德國代表處僑務秘書地區僑情</a>、<a href="https://www.ocac.gov.tw/OCAC/File/Attach/313/File_594775.pdf" target="_blank" rel="noopener noreferrer">僑務委員會：114 年僑務統計年報</a></p>
+
+線和行政職穩定得多；也可以把電子、能源技術、資安、醫療照護這類成長產業一起列入考慮。</p>
+
+<h2 id="caveats">讀這份報告要注意的地方</h2>
+<ul>
+  <li><strong>這是雇主預期，不是預測</strong>：數字來自企業在 2026 年 5–9 月填答的問卷，反映的是雇主對未來五年的看法。</li>
+  <li><strong>只調查大企業</strong>：受訪企業員工至少 500 人，中小企業（德國的 Mittelstand）的情況不一定相同。</li>
+  <li><strong>沒有台灣專頁</strong>：55 個經濟體裡沒有台灣，本文對台灣人的分析是根據全球、德國和產業數據推論。</li>
+  <li><strong>百分比是相對於目前人數</strong>：「成長 44%」是指該職位人數增加 44%，人數本來就少的職位，百分比容易看起來很大。</li>
+</ul>
+
+<hr>
+
+<h2 id="sources">資料來源</h2>
+<ul>
+  <li><a href="https://www.weforum.org/publications/the-future-of-jobs-report-2027" target="_blank" rel="noopener noreferrer">World Economic Forum：The Future of Jobs Report 2027（報告全文與下載頁）</a></li>
+  <li><a href="https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032" target="_blank" rel="noopener noreferrer">World Economic Forum 新聞稿：Future of Jobs Report 2027: 89 million net new jobs by 2032</a></li>
+  <li><a href="https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026" target="_blank" rel="noopener noreferrer">Bundesagentur für Arbeit：Arbeitsmarkt im November 2026</a></li>
+  <li><a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">Auswärtiges Amt：Mindestgehalt (in Euro) – Arbeitsmigration 2027</a></li>
+  <li><a href="https://www.ocac.gov.tw/OCAC/SubSites/Pages/VDetail.aspx?site=dba35373-7103-466e-a8c4-db577c5818c7&amp;nodeid=1269&amp;pid=13201142" target="_blank" rel="noopener noreferrer">僑務委員會：駐德國代表處僑務秘書（地區僑情簡介）</a></li>
+  <li><a href="https://www.ocac.gov.tw/OCAC/File/Attach/313/File_594775.pdf" target="_blank" rel="noopener noreferrer">僑務委員會：中華民國 114 年僑務統計年報</a></li>
+  <li><a href="https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-hat-sich-in-den-letzten-drei-Jahren-halbiert" target="_blank" rel="noopener noreferrer">Bitkom：IT-Fachkräftemangel hat sich in den letzten drei Jahren halbiert</a></li>
+  <li><a href="https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung" target="_blank" rel="noopener noreferrer">Bundesagentur für Arbeit：Fachkräfte bleiben knapp（2025 年缺工分析）</a></li>
+  <li><a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1187880" target="_blank" rel="noopener noreferrer">Deutscher Bundestag：hib 497/2026（藍卡核發數）</a></li>
+  <li><a href="https://dserver.bundestag.de/btd/21/075/2107546.pdf" target="_blank" rel="noopener noreferrer">Deutscher Bundestag：Drucksache 21/7546（缺工職業的外籍從業者）</a></li>
+  <li><a href="https://www.destatis.de/DE/Im-Fokus/Fachkraefte/Zuwanderung/_inhalt.html" target="_blank" rel="noopener noreferrer">Statistisches Bundesamt：Zuwanderung von Fachkräften</a></li>
+  <li><a href="https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf" target="_blank" rel="noopener noreferrer">Bundesanzeiger：內政部公告 2026 年藍卡最低薪資</a></li>
+</ul>
+<p>本文截圖取自 World Economic Forum《Future of Jobs Report 2027》，著作權屬 World Economic Forum，僅作引用評論之用。</p>
+`
+  },
+  {
     slug: 'blue-card-visa-taiwan-experience',
     title: '從台灣申請德國藍卡',
     date: '2026-11-26',
-    updated: '2026-12-18',
+    updated: '2026-12-19',
     categories: ['來德生活必辦事項', '德國生活'],
     tags: ['藍卡', 'Blaue Karte EU', '德國簽證', '德國在台協會', 'ZAB', 'anabin', '學歷認證', '外事局', '德國工作'],
     excerpt: '居留三部曲第一篇。申請德國藍卡要同時符合三件事：學歷被認可、有對口的德國工作、年薪過門檻（2026 年一般職業 €50,700，缺工職業與畢業 3 年內新鮮人 €45,934.20；2027 年 1 月 1 日起調高為 €53,100／€48,108.60）。版主 2019 年在台灣申請，從簽約、ZAB 學歷認證、德國在台協會送件，到入境後換發藍卡居留卡約 4 個月。這篇依德國在台協會與 Make it in Germany 的公告整理條件與文件清單，再附上親身經驗與逐日時間線。',
@@ -88,7 +290,7 @@ const POSTS = [
 
 <p><strong>另一個在路上的改變：工作與居留局（Work-and-Stay-Agentur）。</strong>聯邦內閣 2025 年 11 月 5 日通過籌設要點，目標是做一個集中的數位平台，讓外國專業人才的簽證、學歷承認等文件<strong>只交一次</strong>，各機關共用。不過到 2026 年底還沒有正式上路的時間表，德媒也報導各部會對集中化仍有分歧。目前在台灣申請，流程還是照本文的德國在台協會清單。</p>
 
-<p class="post-sources">📚 來源：<a href="https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen" target="_blank" rel="noopener noreferrer">德國退休保險：2027 投保薪資上限 €8,850／月</a> · <a href="https://dserver.bundestag.de/brd/2026/0576-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 576/26：2027 社會保險計算基準</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638" target="_blank" rel="noopener noreferrer">聯邦政府：2027 上限依 2025 年薪資成長 4.38%</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻 €53,100</a> · <a href="https://www.bal.com/immigration-news/germany-updated-eu-blue-card-salary-thresholds-effective-jan-1-2027/" target="_blank" rel="noopener noreferrer">BAL：2027 藍卡門檻 1/1 生效（2026/12/7）</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/kabinett-work-and-stay-agentur-2391978" target="_blank" rel="noopener noreferrer">聯邦政府：工作與居留局籌設要點</a> · <a href="https://dserver.bundestag.de/btd/21/040/2104075.pdf" target="_blank" rel="noopener noreferrer">聯邦議院 21/4075：內閣 2025/11/5 通過要點</a> · <a href="https://www.t-online.de/id=101457096" target="_blank" rel="noopener noreferrer">t-online：工作與居留局遲遲未上路</a></p>
+<p class="post-sources">📚 來源：<a href="https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen" target="_blank" rel="noopener noreferrer">德國退休保險：2027 投保薪資上限 €8,850／月</a> · <a href="https://dserver.bundestag.de/brd/2026/0576-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 576/26：2027 社會保險計算基準</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638" target="_blank" rel="noopener noreferrer">聯邦政府：2027 上限依 2025 年薪資成長 4.38%</a> · <a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">德國外交部：2027 年工作移民最低薪資</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻 €53,100</a> · <a href="https://www.bal.com/immigration-news/germany-updated-eu-blue-card-salary-thresholds-effective-jan-1-2027/" target="_blank" rel="noopener noreferrer">BAL：2027 藍卡門檻 1/1 生效（2026/12/7）</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/kabinett-work-and-stay-agentur-2391978" target="_blank" rel="noopener noreferrer">聯邦政府：工作與居留局籌設要點</a> · <a href="https://dserver.bundestag.de/btd/21/040/2104075.pdf" target="_blank" rel="noopener noreferrer">聯邦議院 21/4075：內閣 2025/11/5 通過要點</a> · <a href="https://www.t-online.de/id=101457096" target="_blank" rel="noopener noreferrer">t-online：工作與居留局遲遲未上路</a></p>
 
 <hr>
 
@@ -217,6 +419,7 @@ const POSTS = [
   <li><a href="https://zab.kmk.org/de/zeugnisbewertung" target="_blank" rel="noopener noreferrer">ZAB：Zeugnisbewertung</a></li>
   <li><a href="https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen" target="_blank" rel="noopener noreferrer">Deutsche Rentenversicherung：Beitragsbemessungsgrenzen 2027 sollen steigen</a></li>
   <li><a href="https://dserver.bundestag.de/brd/2026/0576-26.pdf" target="_blank" rel="noopener noreferrer">Bundesrat Drucksache 576/26：Sozialversicherungsrechengrößen-Verordnung 2027</a></li>
+  <li><a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">Auswärtiges Amt：Mindestgehalt (in Euro) – Arbeitsmigration 2027</a></li>
   <li><a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：Blaue Karte Gehalt für 2027</a></li>
   <li><a href="https://www.bundesregierung.de/breg-de/aktuelles/kabinett-work-and-stay-agentur-2391978" target="_blank" rel="noopener noreferrer">Bundesregierung：Work-and-Stay-Agentur</a></li>
   <li><a href="https://www.fimportal.de/api/v0/xzufi-services/L100002/121357643/de/pdf" target="_blank" rel="noopener noreferrer">FIM-Portal：Zeugnisbewertung beantragen（規費）</a></li>
@@ -229,7 +432,7 @@ const POSTS = [
     slug: 'blue-card-permanent-residence-experience',
     title: '藍卡換永居：只有 B1 不夠',
     date: '2026-11-26',
-    updated: '2026-12-18',
+    updated: '2026-12-19',
     categories: ['來德生活必辦事項', '德國生活'],
     tags: ['申請永居', '藍卡', 'Blaue Karte EU', 'Niederlassungserlaubnis', '入籍測驗', 'Leben in Deutschland', '外事局', '巴登-符騰堡邦', '德國生活'],
     excerpt: '藍卡持有人有 B1 德文，最快 21 個月就能申請德國永居。版主 2019 年在巴登-符騰堡邦（Baden-Württemberg）一座中型城市拿到藍卡，2020 年送出永居申請，卻在 10 月被外事局告知「只有 B1 不夠」——還得證明了解德國法律與社會制度。考完入籍測驗後兩週半就核准，2021 年 4 月永居卡做好。這是「居留三部曲」第二篇：先講考試怎麼準備，再整理 2026 年最新規定（A1 路線縮短為 27 個月、移民德語測驗 11/1 起變嚴、藍卡薪資門檻再調高）、實際被要的文件，最後附上完整時間線。',
@@ -284,7 +487,7 @@ const POSTS = [
 
 <hr>
 
-<img src="assets/images/2026/residence/BlueCardPR_圖卡2_2026新規定.png" alt="2026 年申請永居規定更新：2024 年 3 月 1 日起 A1 德文從 33 個月縮短為 27 個月、B1 維持 21 個月；2026 年 11 月 1 日起移民德語測驗 DTZ 變嚴；2026 年藍卡年薪門檻 50,700 歐元、缺工職業 45,934.20 歐元，2027 年預計 53,100 歐元">
+<img src="assets/images/2026/residence/BlueCardPR_圖卡2_2026新規定.png" alt="2026 年申請永居規定更新：2024 年 3 月 1 日起 A1 德文從 33 個月縮短為 27 個月、B1 維持 21 個月；2026 年 11 月 1 日起移民德語測驗 DTZ 變嚴；2026 年藍卡年薪門檻 50,700 歐元、缺工職業 45,934.20 歐元，2027 年 1 月 1 日起 53,100 歐元">
 <h2 id="neu2026">2026 年最新規定</h2>
 
 <p>我申請的時候是 2020–2021 年，這幾年規定有幾項變動，整理如下：</p>
