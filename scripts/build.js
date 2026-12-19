@@ -74,7 +74,8 @@ function webpPictures(html) {
     let fsBase;
     try { fsBase = decodeURIComponent(base); } catch { fsBase = base; }
     if (!fs.existsSync(path.join(ROOT, fsBase + '.webp'))) return tag;
-    return `<picture><source srcset="${base}.webp" type="image/webp">${tag}</picture>`;
+    // srcset 以空白分隔候選與描述子，檔名含空白時必須編碼，否則整個 WebP 來源會被瀏覽器丟掉
+    return `<picture><source srcset="${base.replace(/ /g, '%20')}.webp" type="image/webp">${tag}</picture>`;
   });
 }
 
@@ -358,6 +359,28 @@ ${items.map(p => {
 </channel>
 </rss>
 `;
+}
+
+// ---------- 目錄（快速跳轉）字數檢查 ----------
+// 2026/12 週報目錄曾把整段 <h2> 複製進來，每項長達數百字。
+// 規則：目錄每項 ≤ 30 字、不加括號細節；超過就讓 build 失敗，逼人當場改短。
+const TOC_MAX = 30;
+const tocErrors = [];
+// 只檢查週報（每週累加一項、最容易越寫越長）；其他文章的目錄本來就短，括號用法也正常。
+for (const post of POSTS.filter(p => p.slug === 'weekly-digest')) {
+  const nav = (post.content || '').match(/<nav class="post-toc"[\s\S]*?<\/nav>/);
+  if (!nav) continue;
+  for (const m of nav[0].matchAll(/<li><a href="#([^"]+)">([\s\S]*?)<\/a><\/li>/g)) {
+    const text = m[2].replace(/<[^>]+>/g, '').trim();
+    const len = [...text].length;
+    if (len > TOC_MAX || /[（(]/.test(text)) {
+      tocErrors.push(`  ${post.slug} #${m[1]}（${len} 字）：${text.slice(0, 40)}…`);
+    }
+  }
+}
+if (tocErrors.length) {
+  console.error(`✖ 目錄項目超過 ${TOC_MAX} 字或含括號，請改短（見 CLAUDE.md「目錄寫法」）：\n${tocErrors.join('\n')}`);
+  process.exit(1);
 }
 
 // ---------- Write files ----------

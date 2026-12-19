@@ -211,7 +211,7 @@ const POSTS = [
     updated: '2026-12-19',
     categories: ['來德生活必辦事項', '德國生活'],
     tags: ['藍卡', 'Blaue Karte EU', '德國簽證', '德國在台協會', 'ZAB', 'anabin', '學歷認證', '外事局', '德國工作'],
-    excerpt: '居留三部曲第一篇。申請德國藍卡要同時符合三件事：學歷被認可、有對口的德國工作、年薪過門檻（2026 年一般職業 €50,700，缺工職業與畢業 3 年內新鮮人 €45,934.20）。版主 2019 年在台灣申請，從簽約、ZAB 學歷認證、德國在台協會送件，到入境後換發藍卡居留卡約 4 個月。這篇依德國在台協會與 Make it in Germany 的公告整理條件與文件清單，再附上親身經驗與逐日時間線。',
+    excerpt: '居留三部曲第一篇。申請德國藍卡要同時符合三件事：學歷被認可、有對口的德國工作、年薪過門檻（2026 年一般職業 €50,700，缺工職業與畢業 3 年內新鮮人 €45,934.20；2027 年 1 月 1 日起調高為 €53,100／€48,108.60）。版主 2019 年在台灣申請，從簽約、ZAB 學歷認證、德國在台協會送件，到入境後換發藍卡居留卡約 4 個月。這篇依德國在台協會與 Make it in Germany 的公告整理條件與文件清單，再附上親身經驗與逐日時間線。',
     emoji: '💼',
     content: `
 <p class="post-meta-line"><em>德國知識小種子｜2026.11.26 發表 · 居留與簽證</em></p>
@@ -220,7 +220,7 @@ const POSTS = [
 
 <p>2019 年，我在台灣拿到德國公司的工作合約，自己跑完<strong>學歷認證、藍卡簽證、入境後換發居留卡</strong>這一整套流程。從簽約到拿到藍卡居留卡，大約 <strong>4 個月</strong>。這篇是「居留三部曲」的第一篇：先整理 <strong>2026 年的申請條件</strong>和<strong>德國在台協會公告的文件清單</strong>，再附上我自己的經驗與完整時間線。</p>
 
-<p class="post-callout"><strong>📌 先講結論：</strong>申請歐盟藍卡（Blaue Karte EU）要同時符合三件事：<strong>學歷被德國認可</strong>、<strong>有對口的德國工作</strong>、<strong>年薪過門檻</strong>（2026 年一般職業 <strong>€50,700</strong>，缺工職業與畢業 3 年內的新鮮人 <strong>€45,934.20</strong>；<strong>2027 年 1 月 1 日起調高到 €53,100／€48,108.60</strong>）。台灣學歷如果在德國官方的外國學歷資料庫 anabin 查不到對應，就要先向德國的外國學歷評估中心（ZAB）申請學歷認證。我的經驗是：簽證送件後約 3 週核發，入境後再到外事局換發居留卡，現場付現 <strong>€100</strong>。</p>
+<p class="post-callout"><strong>📌 先講結論：</strong>申請歐盟藍卡（Blaue Karte EU）要同時符合三件事：<strong>學歷被德國認可</strong>、<strong>有對口的德國工作</strong>、<strong>年薪過門檻</strong>（2026 年一般職業 <strong>€50,700</strong>，缺工職業與畢業 3 年內的新鮮人 <strong>€45,934.20</strong>；<strong>2027 年 1 月 1 日起調高為 €53,100／€48,108.60</strong>）。台灣學歷如果在德國官方的外國學歷資料庫 anabin 查不到對應，就要先向德國的外國學歷評估中心（ZAB）申請學歷認證。我的經驗是：簽證送件後約 3 週核發，入境後再到外事局換發居留卡，現場付現 <strong>€100</strong>。</p>
 
 <nav class="post-toc" aria-label="本篇目錄">
   <p class="post-toc__title">快速跳轉</p>
@@ -249,7 +249,7 @@ const POSTS = [
 
 <table>
   <thead>
-    <tr><th>情況</th><th>2026 年年薪門檻（稅前）</th><th>2027 年（1 月 1 日起）</th><th>要不要聯邦勞動署同意</th></tr>
+    <tr><th>情況</th><th>2026 年年薪門檻（稅前）</th><th>2027 年（1/1 起）</th><th>要不要聯邦勞動署同意</th></tr>
   </thead>
   <tbody>
     <tr><td>一般職業</td><td><strong>€50,700</strong>（月薪 €4,225）</td><td><strong>€53,100</strong>（月薪 €4,425）</td><td>不用</td></tr>
@@ -269,28 +269,28 @@ const POSTS = [
 
 <h2 id="zukunft">2027、2028 年會怎麼變？</h2>
 
-<p><strong>藍卡門檻每年都會調高，2027 年 1 月 1 日起，一般職業 €53,100、缺工職業與新鮮人 €48,108.60。</strong>藍卡門檻不是政府每年自由決定的，而是跟<strong>退休保險的投保薪資上限</strong>（Beitragsbemessungsgrenze）綁在一起。這個「上限」不是藍卡要求的薪水，而是繳退休保險的天花板：月薪超過這個數字的部分，就不用再多繳保費。2027 年的上限是年薪 €106,200，<strong>藍卡只要它的一半</strong>（一般職業 50%），缺工職業與新鮮人是 45.3%。這個上限每年依「前年」的薪資成長調整，所以只要德國薪資上漲，藍卡門檻就跟著漲。</p>
+<p><strong>藍卡門檻每年都會調高：2027 年 1 月 1 日起，一般職業 €53,100、缺工職業與新鮮人 €48,108.60。</strong>藍卡門檻不是政府每年自由決定的，而是跟<strong>退休保險的投保薪資上限</strong>（Beitragsbemessungsgrenze）綁在一起。這個「上限」不是藍卡要求的薪水，而是繳退休保險的天花板：月薪超過這個數字的部分，就不用再多繳保費。2027 年的上限是年薪 €106,200，<strong>藍卡只要它的一半</strong>（一般職業 50%），缺工職業與新鮮人是 45.3%。這個上限每年依「前年」的薪資成長調整，所以只要德國薪資上漲，藍卡門檻就跟著漲。</p>
 
 <table>
   <thead>
     <tr><th>年度</th><th>計算基準：退休保險投保上限（年）</th><th>一般職業（50%）</th><th>缺工職業、新鮮人（45.3%）</th><th>狀態</th></tr>
   </thead>
   <tbody>
-    <tr><td>2026</td><td>€101,400</td><td><strong>€50,700</strong></td><td><strong>€45,934.20</strong></td><td>已公告，現行</td></tr>
-    <tr><td>2027</td><td>€106,200</td><td><strong>€53,100</strong></td><td><strong>€48,108.60</strong></td><td>依 2025 年薪資成長 4.38% 計算；德國外交部簽證說明頁已列出，1 月 1 日起適用</td></tr>
+    <tr><td>2026</td><td>€101,400</td><td><strong>€50,700</strong></td><td><strong>€45,934.20</strong></td><td>2026 年全年適用</td></tr>
+    <tr><td>2027</td><td>€106,200</td><td><strong>€53,100</strong></td><td><strong>€48,108.60</strong></td><td>已確定，2027/1/1 生效（依 2025 年薪資成長 4.38% 計算）</td></tr>
     <tr><td>2028</td><td>尚未決定</td><td>—</td><td>—</td><td>依 2026 年的薪資成長計算，2027 年秋天才會有草案、年底公告</td></tr>
   </tbody>
 </table>
 
 <ul>
-  <li><strong>2027 年怎麼來的：</strong>聯邦內閣 2026 年 10 月 7 日通過的社會保險計算基準，把退休保險的投保上限從每月 €8,450 調到 <strong>€8,850</strong>（年 €106,200，這是保費的計算天花板，不是藍卡門檻），還要聯邦參議院同意，這一步通常只是形式。聯邦內政部再依此在 12 月 31 日前於聯邦公報公告藍卡門檻；50% 就是 €53,100，45.3% 是 €48,108.60。</li>
+  <li><strong>2027 年怎麼來的：</strong>聯邦內閣 2026 年 10 月 7 日通過的社會保險計算基準，把退休保險的投保上限從每月 €8,450 調到 <strong>€8,850</strong>（年 €106,200，這是保費的計算天花板，不是藍卡門檻），藍卡門檻再依這個上限換算：50% 就是 €53,100，45.3% 是 €48,108.60。<strong>2026 年 12 月更新：</strong>新門檻已確定 2027 年 1 月 1 日生效，移民法律服務業者 BAL 12 月 7 日的公告寫的就是這兩個數字。</li>
   <li><strong>2028 年現在還算不出來：</strong>要等聯邦統計局公布 2026 年的薪資成長，2027 年秋天才會出草案。以過去幾年的漲幅看，大概率會再往上，但確切數字請以 2027 年底的公告為準。</li>
-  <li><strong>對你的影響：</strong>簽約時如果薪水剛好卡在門檻邊緣，要注意<strong>送件時是哪一年的門檻</strong>。跨年送件的話，最好確認合約薪水也過得了新年度的門檻。</li>
+  <li><strong>對你的影響：</strong>簽約時如果薪水剛好卡在門檻邊緣，要注意<strong>送件時是哪一年的門檻</strong>。<strong>2027 年 1 月 1 日以後才送件的人，一律看新門檻</strong>——年薪落在 €50,700 到 €53,100 之間的人，就會從「一般職業」掉到需要聯邦勞動署同意的缺工職業路線，或根本不符資格，簽約前要先跟雇主確認。</li>
 </ul>
 
 <p><strong>另一個在路上的改變：工作與居留局（Work-and-Stay-Agentur）。</strong>聯邦內閣 2025 年 11 月 5 日通過籌設要點，目標是做一個集中的數位平台，讓外國專業人才的簽證、學歷承認等文件<strong>只交一次</strong>，各機關共用。不過到 2026 年底還沒有正式上路的時間表，德媒也報導各部會對集中化仍有分歧。目前在台灣申請，流程還是照本文的德國在台協會清單。</p>
 
-<p class="post-sources">📚 來源：<a href="https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen" target="_blank" rel="noopener noreferrer">德國退休保險：2027 投保薪資上限 €8,850／月</a> · <a href="https://dserver.bundestag.de/brd/2026/0576-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 576/26：2027 社會保險計算基準</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638" target="_blank" rel="noopener noreferrer">聯邦政府：2027 上限依 2025 年薪資成長 4.38%</a> · <a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">德國外交部：2027 年工作移民最低薪資</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻 €53,100</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/kabinett-work-and-stay-agentur-2391978" target="_blank" rel="noopener noreferrer">聯邦政府：工作與居留局籌設要點</a> · <a href="https://dserver.bundestag.de/btd/21/040/2104075.pdf" target="_blank" rel="noopener noreferrer">聯邦議院 21/4075：內閣 2025/11/5 通過要點</a> · <a href="https://www.t-online.de/id=101457096" target="_blank" rel="noopener noreferrer">t-online：工作與居留局遲遲未上路</a></p>
+<p class="post-sources">📚 來源：<a href="https://www.deutsche-rentenversicherung.de/Rheinland/DE/Presse/Pressemitteilungen/2026/26-10-09-beitragsgrenzen" target="_blank" rel="noopener noreferrer">德國退休保險：2027 投保薪資上限 €8,850／月</a> · <a href="https://dserver.bundestag.de/brd/2026/0576-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 576/26：2027 社會保險計算基準</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/beitragsbemessungsgrenzen-2027-2454638" target="_blank" rel="noopener noreferrer">聯邦政府：2027 上限依 2025 年薪資成長 4.38%</a> · <a href="https://belgrad.diplo.de/rs-de/service/05-visaeinreise/2570624-2570624" target="_blank" rel="noopener noreferrer">德國外交部：2027 年工作移民最低薪資</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻 €53,100</a> · <a href="https://www.bal.com/immigration-news/germany-updated-eu-blue-card-salary-thresholds-effective-jan-1-2027/" target="_blank" rel="noopener noreferrer">BAL：2027 藍卡門檻 1/1 生效（2026/12/7）</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/kabinett-work-and-stay-agentur-2391978" target="_blank" rel="noopener noreferrer">聯邦政府：工作與居留局籌設要點</a> · <a href="https://dserver.bundestag.de/btd/21/040/2104075.pdf" target="_blank" rel="noopener noreferrer">聯邦議院 21/4075：內閣 2025/11/5 通過要點</a> · <a href="https://www.t-online.de/id=101457096" target="_blank" rel="noopener noreferrer">t-online：工作與居留局遲遲未上路</a></p>
 
 <hr>
 
@@ -442,7 +442,7 @@ const POSTS = [
 
 <p class="post-callout"><strong>🧭 居留三部曲：</strong>① <a href="/posts/blue-card-visa-taiwan-experience.html">藍卡申請</a> → <strong>② 永久居留（本篇）</strong> → ③ <a href="/posts/germany-naturalization-experience.html">入籍（歸化）</a></p>
 
-<p>在〈<a href="/posts/permanent-residence-2026.html">2026 德國永居 vs 歐盟永居 懶人包</a>〉的最後，我說下一篇會分享自己申請德國永居（Niederlassungserlaubnis）的過程。這篇就是那一篇：我在<strong>巴登-符騰堡邦（Baden-Württemberg）的一座中型城市</strong>持<strong>歐盟藍卡</strong>（Blaue Karte EU）工作，2020 年送出永居申請，2021 年 4 月拿到永居卡。這是「居留三部曲」的第二篇，從台灣申請藍卡的過程寫在<a href="/posts/blue-card-visa-taiwan-experience.html">第一篇</a>。</p>
+<p>在〈<a href="/posts/permanent-residence-2026.html">2027 德國永居 vs 歐盟永居 懶人包</a>〉的最後，我說下一篇會分享自己申請德國永居（Niederlassungserlaubnis）的過程。這篇就是那一篇：我在<strong>巴登-符騰堡邦（Baden-Württemberg）的一座中型城市</strong>持<strong>歐盟藍卡</strong>（Blaue Karte EU）工作，2020 年送出永居申請，2021 年 4 月拿到永居卡。這是「居留三部曲」的第二篇，從台灣申請藍卡的過程寫在<a href="/posts/blue-card-visa-taiwan-experience.html">第一篇</a>。</p>
 
 <p>過程中最大的意外是：我已經附了 B1 德文證書，外事局（Ausländerbehörde）卻來電說<strong>還缺一張證明</strong>——要證明我了解德國的法律、社會制度與生活（Grundkenntnisse der Rechts- und Gesellschaftsordnung）。為了這張證明，我多等了好幾個月。下面先講這場考試，再整理 <strong>2026 年最新規定</strong>和要準備的文件，最後附上我的完整時間線。</p>
 
@@ -496,13 +496,13 @@ const POSTS = [
 
 <p><strong>2. 移民德語測驗 11/1 起變嚴。</strong>聯邦內政部 2026 年 10 月修改整合課程測驗規定，<strong>2026 年 11 月 1 日起</strong>，移民德語測驗（Deutsch-Test für Zuwanderer，DTZ）要拿到 B1，各部分都有最低門檻，不能再靠單科高分把總成績拉過關；官方說法是為了防範考試舞弊。<strong>11 月 1 日前拿到的證書照樣有效，不必重考。</strong>Goethe、telc 等一般 B1 考試不受這次修改影響，但送件前仍建議先問外事局接不接受。</p>
 
-<p><strong>3. 藍卡薪資門檻再調高。</strong>2026 年藍卡的年薪門檻是一般職業 <strong>€50,700</strong>、缺工職業 <strong>€45,934.20</strong>。門檻跟著退休保險的投保薪資上限連動，內閣 10 月已通過 2027 年的新上限，<strong>2027 年 1 月 1 日起一般職業升到 €53,100、缺工職業 €48,108.60</strong>，德國外交部的簽證說明頁已列出這兩個金額；2028 年要等 2027 年底才知道。詳細算法見<a href="/posts/blue-card-visa-taiwan-experience.html#zukunft">藍卡篇</a>。已經持有藍卡的人，續發時通常也會以當年度門檻檢視。</p>
+<p><strong>3. 藍卡薪資門檻再調高。</strong>2026 年藍卡的年薪門檻是一般職業 <strong>€50,700</strong>、缺工職業 <strong>€45,934.20</strong>。門檻跟著退休保險的投保薪資上限連動，<strong>2027 年 1 月 1 日起確定調高為一般職業 €53,100、缺工職業 €48,108.60</strong>（2026/12 更新）；2028 年要等 2027 年底才知道。詳細算法見<a href="/posts/blue-card-visa-taiwan-experience.html#zukunft">藍卡篇</a>。已經持有藍卡的人，續發時通常也會以當年度門檻檢視。</p>
 
 <p><strong>4. 續發居留卡，指紋照片可以沿用。</strong>聯邦議院 7 月通過、聯邦參議院 7 月 10 日放行的移民管理數位化法（MDWG），讓申辦電子居留卡時採集的照片、指紋與簽名可以儲存，<strong>成人最長 7 年</strong>內申請或續發有期限的居留卡時重複使用，少跑一趟外事局。對還在持藍卡、需要續發的人最有感。</p>
 
 <p><strong>5. 入籍年限調整不影響永居。</strong>「3 年快速入籍」已在 2025 年 10 月撤回，入籍回到 5 年；這改的是國籍法，<strong>永居的申請條件不受影響</strong>。如果你之後還打算入籍：入籍規費目前仍是 €255，各邦內政部長 2025 年 12 月要求調高到至少 €500，聯邦內政部表示正在評估，但還沒有提出法案。另外，政府規劃的數位化「Work-and-Stay-Agentur」還在建置初期，目前永居仍是向你居住地的外事局申請。</p>
 
-<p class="post-sources">📚 來源：<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG</a> · <a href="https://www.dgfp.de/uploads/documents/12-2023-01-2024-DGFP-Wissenswert-Deutsche-Einwanderungsreform-2023-2024.pdf" target="_blank" rel="noopener noreferrer">DGFP：2023／2024 移民法改革（永居部分 2024/3/1 生效）</a> · <a href="https://www.asyl.net/view/neue-anforderungen-beim-deutsch-test-fuer-zuwanderer" target="_blank" rel="noopener noreferrer">asyl.net：DTZ 新規定（2026/10/20）</a> · <a href="https://migrando.de/news/integration/deutsch-test-fuer-zuwanderer-wird-strenger-neue-regeln-fuer-b1-ab-november-2026/" target="_blank" rel="noopener noreferrer">Migrando：DTZ 11/1 起變嚴</a> · <a href="https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf" target="_blank" rel="noopener noreferrer">聯邦公報：2026 藍卡最低薪資公告</a> · <a href="https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung" target="_blank" rel="noopener noreferrer">Make it in Germany：2026 薪資門檻</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻推算</a> · <a href="https://www.bundesregierung.de/breg-de/suche/digitalisierung-migrationsverwaltung-2399874" target="_blank" rel="noopener noreferrer">聯邦政府：移民管理數位化</a> · <a href="https://dserver.bundestag.de/brd/2026/0406-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 406/26：MDWG</a> · <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1146284" target="_blank" rel="noopener noreferrer">聯邦議院 hib：Work-and-Stay-Agentur 尚在起步</a> · <a href="https://www.meindeutscherpass.de/en/ratgeber/einbuergerung-kosten/" target="_blank" rel="noopener noreferrer">入籍規費 2026</a></p>
+<p class="post-sources">📚 來源：<a href="https://www.gesetze-im-internet.de/aufenthg_2004/__18c.html" target="_blank" rel="noopener noreferrer">§ 18c AufenthG</a> · <a href="https://www.dgfp.de/uploads/documents/12-2023-01-2024-DGFP-Wissenswert-Deutsche-Einwanderungsreform-2023-2024.pdf" target="_blank" rel="noopener noreferrer">DGFP：2023／2024 移民法改革（永居部分 2024/3/1 生效）</a> · <a href="https://www.asyl.net/view/neue-anforderungen-beim-deutsch-test-fuer-zuwanderer" target="_blank" rel="noopener noreferrer">asyl.net：DTZ 新規定（2026/10/20）</a> · <a href="https://migrando.de/news/integration/deutsch-test-fuer-zuwanderer-wird-strenger-neue-regeln-fuer-b1-ab-november-2026/" target="_blank" rel="noopener noreferrer">Migrando：DTZ 11/1 起變嚴</a> · <a href="https://www.bundesanzeiger.de/pub/publication/REViP4bN6jVdpGxPaiQ/content/REViP4bN6jVdpGxPaiQ/BAnz%20AT%2018.12.2025%20B3.pdf" target="_blank" rel="noopener noreferrer">聯邦公報：2026 藍卡最低薪資公告</a> · <a href="https://www.make-it-in-germany.com/pdf-lebensunterhaltssicherung" target="_blank" rel="noopener noreferrer">Make it in Germany：2026 薪資門檻</a> · <a href="https://www.visaguard.berlin/post/blaue-karte-gehalt-für-2027-veröffentlicht" target="_blank" rel="noopener noreferrer">Visaguard：2027 藍卡門檻推算</a> · <a href="https://www.bal.com/immigration-news/germany-updated-eu-blue-card-salary-thresholds-effective-jan-1-2027/" target="_blank" rel="noopener noreferrer">BAL：2027 藍卡門檻 1/1 生效（2026/12/7）</a> · <a href="https://www.bundesregierung.de/breg-de/suche/digitalisierung-migrationsverwaltung-2399874" target="_blank" rel="noopener noreferrer">聯邦政府：移民管理數位化</a> · <a href="https://dserver.bundestag.de/brd/2026/0406-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院 406/26：MDWG</a> · <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1146284" target="_blank" rel="noopener noreferrer">聯邦議院 hib：Work-and-Stay-Agentur 尚在起步</a> · <a href="https://www.meindeutscherpass.de/en/ratgeber/einbuergerung-kosten/" target="_blank" rel="noopener noreferrer">入籍規費 2026</a></p>
 
 <hr>
 
@@ -596,7 +596,7 @@ const POSTS = [
   <li><strong>藍卡到期前就送件。</strong>永居還沒核准、藍卡快到期時，外事局通常會發臨時證明（Fiktionsbescheinigung），出國前記得確認能不能用它入出境。</li>
 </ol>
 
-<p><em>📖 延伸閱讀：居留三部曲 —— <a href="/posts/blue-card-visa-taiwan-experience.html">① 從台灣申請德國藍卡</a>、<a href="/posts/germany-naturalization-experience.html">③ 德國入籍（歸化）親身經驗</a>；德國永居和歐盟永居的差別，見〈<a href="/posts/permanent-residence-2026.html">2026 德國永居 vs 歐盟永居 懶人包</a>〉。</em></p>
+<p><em>📖 延伸閱讀：居留三部曲 —— <a href="/posts/blue-card-visa-taiwan-experience.html">① 從台灣申請德國藍卡</a>、<a href="/posts/germany-naturalization-experience.html">③ 德國入籍（歸化）親身經驗</a>；德國永居和歐盟永居的差別，見〈<a href="/posts/permanent-residence-2026.html">2027 德國永居 vs 歐盟永居 懶人包</a>〉。</em></p>
 
 <p class="post-callout"><strong>⚠️ 說明：</strong>本文是版主個人在巴登-符騰堡邦的申請經驗，加上截至 2026 年 11 月的公開資料整理，不是法律意見。各地外事局的要求與審件時間不同，請以你所在城市外事局的公告為準。</p>
 
@@ -807,6 +807,7 @@ const POSTS = [
     slug: 'schengen-ees-etias-easypass',
     title: '入境歐洲新制一次看懂：指紋登記、自動通關、旅行許可延期（在德台灣人版）',
     date: '2026-11-13',
+    updated: '2026-12-18',
     categories: ['德國生活', '旅行'],
     tags: ['EES', 'ETIAS', 'EasyPASS', '出入境', '自動通關', '居留卡', '申根', '旅行', '德國生活'],
     excerpt: '歐盟出入境系統 EES 從 2026 年 4 月 10 日起在所有申根邊境全面上路，護照不再蓋章，改成登記指紋與臉部影像；原訂 2026 年底上路的旅行許可 ETIAS 則又延期，官方已撤下日期。這三個新名詞對在德台灣人來說，規定依身分完全不同：持德國居留卡的人 EES 不用登記、ETIAS 不用申請，而且 12 歲以上可以直接走 EasyPASS 自動通關；來德國探親的台灣家人朋友，第一次入境要按指紋、拍臉，想用自動通關要先登記 EasyPASS-RTP。這篇整理三種身分的對照表、EES 的實際流程與排隊狀況、德國 8 座機場的 EasyPASS 登記處，以及 ETIAS 目前的進度與假網站陷阱。',
@@ -950,6 +951,7 @@ const POSTS = [
   <li>2026 年 7 月，《金融時報》報導負責建置系統的歐盟機構 <strong>eu-LISA</strong> 已承認年底前上路「不再可行」，主因是 EES 上路後的排隊問題，歐盟想先讓 EES 穩定下來。</li>
   <li>歐盟官方 ETIAS 網站隨後<strong>撤下「2026 年第四季」的時程</strong>，只寫系統尚未運作、不受理申請。</li>
   <li>截至 2026 年 11 月中，<strong>官方沒有公布新的上路日期</strong>；外媒普遍預估最快 2027 年。歐盟先前承諾，確定日期會提前數個月公告。</li>
+  <li><strong>2026/12 更新：</strong>eu-LISA 署長 12 月 3 日向歐盟各國內政部長報告各大系統進度，說法是 ETIAS 將在 <strong>2027 年</strong>上路，<strong>但前提是必要條件都已到位</strong>——仍然沒有具體日期，現在一樣不用申請。</li>
 </ul>
 
 <h3>上路後的規則（依目前公布的內容）</h3>
@@ -971,7 +973,7 @@ const POSTS = [
 <p>ETIAS 還沒上路，網路上卻早就有大量「代辦」網站。歐盟邊境管理局 <strong>Frontex</strong> 已發現<strong>上百個非官方 ETIAS 網站</strong>，有的宣稱已經可以申請、收取高額費用，還可能盜用個人資料。</p>
 <p class="post-callout"><strong>⚠️ 判斷原則：</strong>ETIAS <strong>目前不受理任何申請</strong>，現在要你填資料、付錢的網站都不是官方網站。正式上路後，官方入口只會在 <strong>europa.eu</strong> 網域底下（歐盟旅遊資訊網 travel-europe.europa.eu）。家裡長輩要來德國前，最好先提醒一聲。</p>
 
-<p class="post-sources">📚 來源：<a href="https://www.afar.com/magazine/europe-delays-etias-travel-authorization-until-2027" target="_blank" rel="noopener noreferrer">AFAR：Europe Delays ETIAS Travel Authorization Until 2027（2026/07/13）</a> · <a href="https://www.berliner-zeitung.de/article/nach-ees-warteschlangen-eu-verschiebt-etias-start-auf-2027-10173095" target="_blank" rel="noopener noreferrer">Berliner Zeitung：Nach EES-Warteschlangen: EU verschiebt ETIAS-Start auf 2027（2026/07/07）</a> · <a href="https://news.tourismus.com/etias-verschoben-eu-streicht-starttermin-2026-290820261/" target="_blank" rel="noopener noreferrer">tourismus.com：ETIAS verschoben: Kein Start 2026（2026/08/29）</a> · <a href="https://www.frontex.europa.eu/media-centre/news/news-release/beware-of-risks-posed-by-unofficial-etias-websites-eNZniu" target="_blank" rel="noopener noreferrer">Frontex：Beware of risks posed by unofficial ETIAS websites</a> · <a href="https://www.thelocal.de/20250718/etias-fee-for-european-travel-authorisation-set-to-increase-to-e20" target="_blank" rel="noopener noreferrer">The Local：ETIAS fee set to increase to €20</a></p>
+<p class="post-sources">📚 來源：<a href="https://www.afar.com/magazine/europe-delays-etias-travel-authorization-until-2027" target="_blank" rel="noopener noreferrer">AFAR：Europe Delays ETIAS Travel Authorization Until 2027（2026/07/13）</a> · <a href="https://www.berliner-zeitung.de/article/nach-ees-warteschlangen-eu-verschiebt-etias-start-auf-2027-10173095" target="_blank" rel="noopener noreferrer">Berliner Zeitung：Nach EES-Warteschlangen: EU verschiebt ETIAS-Start auf 2027（2026/07/07）</a> · <a href="https://news.tourismus.com/etias-verschoben-eu-streicht-starttermin-2026-290820261/" target="_blank" rel="noopener noreferrer">tourismus.com：ETIAS verschoben: Kein Start 2026（2026/08/29）</a> · <a href="https://www.frontex.europa.eu/media-centre/news/news-release/beware-of-risks-posed-by-unofficial-etias-websites-eNZniu" target="_blank" rel="noopener noreferrer">Frontex：Beware of risks posed by unofficial ETIAS websites</a> · <a href="https://www.thelocal.de/20250718/etias-fee-for-european-travel-authorisation-set-to-increase-to-e20" target="_blank" rel="noopener noreferrer">The Local：ETIAS fee set to increase to €20</a> · <a href="https://euagenda.eu/news/953562" target="_blank" rel="noopener noreferrer">eu-LISA：向歐盟內政部長報告系統進度（2026/12/3）</a></p>
 
 <hr>
 
@@ -1025,6 +1027,7 @@ const POSTS = [
     slug: 'eu261-flight-compensation',
     title: '班機延誤、取消能拿多少？EU261 歐盟航空乘客權利完整攻略（含 2027 新制）',
     date: '2026-10-30',
+    updated: '2026-12-18',
     categories: ['德國生活', '旅行'],
     tags: ['EU261', 'Fluggastrechte', '航空乘客權利', '班機延誤', '航班取消', '消費者權益', '旅行', '德國生活'],
     excerpt: '班機晚到 3 小時以上、起飛前不到 14 天才被取消、機位超賣被拒絕登機——依歐盟 261/2004 號規章（EU261），每位乘客可依飛行距離拿 250、400 或 €600 的補償金，而且這筆錢和退票、改搭是兩回事。這篇整理哪些航班適用（法蘭克福飛台北搭長榮、華航都算，反方向就不一定）、航空公司常說的「特殊情況」哪些站不住腳、在德國怎麼自己申請（免費調解機構成功率多年超過八成，2023 年的航班 2026 年底前都還能申請），以及 2027 年 10 月 23 日上路的修正版 EU261：3 小時門檻與金額守住了，但新航班的申請期限縮短成 9 個月。',
@@ -1191,6 +1194,7 @@ const POSTS = [
 <h3>要不要用求償網站？</h3>
 <p>Flightright、AirHelp 這類代辦網站很方便，但通常會<strong>抽成 20–50%</strong>，有些還有獨家委託或提前解約費。要拿到全額，自己寫信加上免費調解通常就夠了。注意：Ryanair 要求乘客先自己向它申請，代辦網站在這一步幫不上忙。</p>
 
+<img src="assets/images/2026/eu261/EU261_圖卡6_二〇二三航班年底到期.png" alt="2023 年延誤的班機 12 月 31 日前最後申請：德國 3 年時效從航班當年年底起算，依飛行距離每位乘客 250 到 600 歐元；只寫信給航空公司不會停止時效，來不及可向調解機構 söp 申請調解讓時效暫停計算">
 <h3>時效：德國是 3 年</h3>
 <p>現行 EU261 本身沒有規定申請期限，而是看各國法律。在德國適用一般的 <strong>3 年請求權時效</strong>，<strong>從航班當年的年底開始算</strong>：</p>
 <table>
@@ -1198,14 +1202,16 @@ const POSTS = [
     <tr><th>航班年份</th><th>最晚申請期限</th></tr>
   </thead>
   <tbody>
-    <tr><td>2023 年</td><td><strong>2026 年 12 月 31 日</strong>（今年底！）</td></tr>
+    <tr><td>2023 年</td><td><strong>2026 年 12 月 31 日</strong>（最後期限，過了就不能再請求）</td></tr>
     <tr><td>2024 年</td><td>2027 年 12 月 31 日</td></tr>
     <tr><td>2025 年</td><td>2028 年 12 月 31 日</td></tr>
+    <tr><td>2026 年</td><td>2029 年 12 月 31 日</td></tr>
   </tbody>
 </table>
-<p>翻翻 2023 年的旅行紀錄，如果有延誤超過 3 小時、卻從來沒申請過的航班，<strong>今年就是最後的機會</strong>。</p>
+<p>翻翻 2023 年的旅行紀錄，如果有延誤超過 3 小時、卻從來沒申請過的航班，<strong>2026 年 12 月 31 日就是最後的機會</strong>；2024 年的航班則是 2027 年底到期。</p>
+<p class="post-callout"><strong>⏰ 快到期時要注意（2026/12 補充）：</strong>只寫信給航空公司、對方遲遲不回，<strong>時效並不會因此停止計算</strong>；向聯邦航空局（LBA）投訴也一樣不會。期限前來不及等航空公司回覆的話，可以直接向調解機構 <strong>söp</strong> 線上申請調解——申請調解可以讓時效暫停計算，而且對乘客免費。調解不成，之後仍可以走法院程序。</p>
 
-<p class="post-sources">📚 來源：<a href="https://www.evz.de/reisen-verkehr/reiserecht/flugzeug/entschaedigung-nach-flugverspaetung-oder-flugausfall-wer-hilft-wirklich-wer-zockt-ab.html" target="_blank" rel="noopener noreferrer">EVZ Deutschland：Entschädigung nach Flugverspätung oder Flugausfall – wer hilft wirklich?</a> · <a href="https://www.schlichtung-reise-und-verkehr.de/wp-content/uploads/2026/07/Schlichtung_Reise_Verkehr_Halbjahresbilanz_2026.pdf" target="_blank" rel="noopener noreferrer">Schlichtungsstelle Reise &amp; Verkehr：Halbjahresbilanz 2026（PDF）</a></p>
+<p class="post-sources">📚 來源：<a href="https://www.evz.de/reisen-verkehr/reiserecht/flugzeug/entschaedigung-nach-flugverspaetung-oder-flugausfall-wer-hilft-wirklich-wer-zockt-ab.html" target="_blank" rel="noopener noreferrer">EVZ Deutschland：Entschädigung nach Flugverspätung oder Flugausfall – wer hilft wirklich?</a> · <a href="https://www.schlichtung-reise-und-verkehr.de/wp-content/uploads/2026/07/Schlichtung_Reise_Verkehr_Halbjahresbilanz_2026.pdf" target="_blank" rel="noopener noreferrer">Schlichtungsstelle Reise &amp; Verkehr：Halbjahresbilanz 2026（PDF）</a> · <a href="https://nexvyra.de/fakten/fluggastrechte-durchsetzen-schlichtung-verjaehrung-gerichtsstand.html" target="_blank" rel="noopener noreferrer">nexvyra：3 年時效從年底起算、LBA 投訴不中斷時效</a> · <a href="https://www.businesstraveller.com/mobil/fliegen/schlichtung-funktioniert-besser-als-fluggastrechtportale/" target="_blank" rel="noopener noreferrer">BusinessTraveller：調解可讓時效暫停計算</a></p>
 
 <hr>
 
@@ -1515,7 +1521,7 @@ const POSTS = [
     slug: 'bahncard-25-aktion-2026',
     title: 'BahnCard 25 九月半價 €29.99（2026 檔期已結束）：搭幾趟、花多少錢才回本？順便帶你認識 mydealz',
     date: '2026-09-12',
-    updated: '2026-10-29',
+    updated: '2026-12-18',
     categories: ['德國生活', '旅行'],
     tags: ['BahnCard', 'Deutsche Bahn', '德國鐵路', '火車', '省錢', 'mydealz', '德國生活', '交通'],
     excerpt: '（2026/10/29 更新：2026 年九月促銷已於 9/30 結束，回本公式與條款提醒仍適用。）德國鐵路（DB）一年一度的九月促銷：BahnCard 25 二等艙 €29.99（原 €62.90）、一等艙 €59.99（原 €125），9/1–9/30 買得到，最晚啟用日也是 9/30。回本公式只有一條——卡費 × 4：花 €29.99 買的卡，一年內買到原價合計約 €120 的長途車票就打平（換算成實付約 €90），一趟跨半個德國的來回大概就跨過門檻。本文算給你看要搭幾趟、多久回本，比較各版本價格（促銷價比青年版 €39.90、敬老版 €40.90 都便宜，6 到 18 歲目前免費），拆解自動續約、14 天撤回權、City-Ticket 不打折等五個小字陷阱，並介紹消息來源 mydealz——德國最大的省錢社群怎麼運作、怎麼用得聰明。',
@@ -1667,7 +1673,7 @@ const POSTS = [
 
 <h3>這些人可以跳過</h3>
 <ul>
-  <li><strong>只搭市內與區域交通的人</strong>——BahnCard 折的是長途（ICE、IC／EC）。每天通勤該比較的是 <strong>Deutschlandticket（2026 年每月 €63）</strong>，那是另一套邏輯，兩者不衝突也不互相取代。</li>
+  <li><strong>只搭市內與區域交通的人</strong>——BahnCard 折的是長途（ICE、IC／EC）。每天通勤該比較的是 <strong>Deutschlandticket（2026 年每月 €63，2027 年起 €66.80）</strong>，那是另一套邏輯，兩者不衝突也不互相取代。</li>
   <li><strong>幾乎不搭火車的人</strong>——一年跑不到 €120 原價票款就會虧，雖然只虧幾十歐元。</li>
   <li><strong>年底前會離開德國的人</strong>——12 個月的效期用不完，還得記得處理退訂（見下一段）。</li>
 </ul>
@@ -1740,7 +1746,7 @@ const POSTS = [
 <h2 id="verdict">一句話結論</h2>
 <p><strong>一年之內會出一次遠門，就買。</strong>€29.99 的回本線是原價票款 €120（實付 €90），一趟長途來回大概就跨過去了；家裡有 6 到 18 歲的孩子，那張免費的更是沒理由不領。真正要記在心上的只有一件事：<strong>買完立刻設好「到期前五週」的行事曆提醒</strong>，別讓明年的 €62.90 自動從帳戶跑掉。</p>
 
-<p class="post-callout"><strong>📖 延伸閱讀：這篇你可能會喜歡</strong><br>BahnCard 折的是長途，每天通勤要看的是另一張票——<a href="/posts/deutschland-ticket.html">2026 德國交通月票 Deutschland Ticket 訂閱與解約教學（現為 63 歐元）</a>：訂閱、付款與最容易被忽略的取消期限，一次講清楚。</p>
+<p class="post-callout"><strong>📖 延伸閱讀：這篇你可能會喜歡</strong><br>BahnCard 折的是長途，每天通勤要看的是另一張票——<a href="/posts/deutschland-ticket.html">德國交通月票 Deutschland Ticket 訂閱與解約教學（2027 年 1 月起 €66.80）</a>：訂閱、付款與最容易被忽略的取消期限，一次講清楚。</p>
 
 <h2 id="sources">資料來源</h2>
 <ul>
@@ -1873,7 +1879,7 @@ const POSTS = [
   <li><strong>先搶先贏</strong>：65 萬歐元總預算全體共用，預算用完活動提前結束。</li>
 </ul>
 
-<p>📖 <strong>延伸閱讀</strong>：還沒有德國帳戶或想多辦一張卡？看<a href="/posts/german-bank-recommendation.html">2026 推薦的免付費德國銀行</a>；更多開戶與服務的迎新回饋整理在<a href="/posts/referral-codes-2026.html">2026 分享碼／回饋金大匯集</a>。</p>
+<p>📖 <strong>延伸閱讀</strong>：還沒有德國帳戶或想多辦一張卡？看<a href="/posts/german-bank-recommendation.html">2027 推薦的免付費德國銀行</a>；更多開戶與服務的迎新回饋整理在<a href="/posts/referral-codes-2026.html">2026 分享碼／回饋金大匯集</a>。</p>
 
 <img src="assets/images/2026/visa/VisaBonus2026_圖卡1_海外刷卡回饋.png" alt="Visa Bonus 夏季海外檔（已結束）：德國以外消費 2%、單筆 €75 以內、每人上限 €15">
 <h2 id="overview">附錄：夏季海外檔條款（已於 9/1 結束）</h2>
@@ -2332,56 +2338,112 @@ const POSTS = [
   {
     slug: 'weekly-digest',
     title: '德國知識小種子週報精選',
-    date: '2026-12-13',
+    date: '2026-12-20',
     categories: ['德國時事'],
     tags: ['週報', '德國政策', '時事'],
-    excerpt: '本週頭條：AfD 首度拿下邦總理——薩克森-安哈特邦議會 12 月 8 日第二輪以 44 票選出 Ulrich Siegmund，AfD 僅 39 席，多出的票源成謎，CDU 對接任新政府次長的 Mohring 啟動開除黨籍程序，新政府百日計畫鎖定移民與退出公共廣播協約；退休改革延到明年，45 年資免扣減提早退休的存廢談不攏，折衷版擬從早 2 年改為早 1 年，69% 民眾反對取消；Audi 員工代表會 12 月 7 日公布資方擬在德再減最多 12,500 個職位、底薪最多降 20%，Audi 未證實；德鐵 12 月 13 日換新時刻表，長途票價與 BahnCard 不調漲，漢堡–慕尼黑新增每天 3 班 Sprinter；內閣 12 月 9 日通過行政程序法修正草案，申請案資料齊全後機關 3 個月未決定即視同核准，約 120 部法律整批排除、居留法也在其中。',
+    excerpt: '本週頭條：一月起新制——法定最低工資 1 月 1 日起調到每小時 €14.60，迷你工作上限從 €603 升到 €633，兒童金原定每月調到 €267、基本免稅額升到 €12,564，但稅改法案聯邦議院尚未表決，能否 1 月如期還不確定，藥品自付額調高到 €7.50–15；護理保險改革聯邦議院 12 月 11 日以 305 票三讀通過，無子女附加費從 0.6% 升到 0.9%，照護等級 1 新評定者不再有每月 €131，同樣要過參議院 12 月 18 日這關；福斯與 IG Metall 12 月 15 日第二輪協商破局，10 份廠內協約 12 月 31 日失效、和平義務結束，1 月起可能出現警告性罷工；賓士 IG Metall 會員 12 月 10 日投票同意每週工時從 35 延長到 37.5 小時、薪資不變，換取保留所有德國廠區與逾 70 億歐元投資；歐洲央行 12 月 14 日選定「河流與鳥類」主題的新版歐元鈔票設計，2030 年代初發行、舊鈔繼續有效；聯邦最高法院 12 月 15 日在疫情口罩採購官司中撤銷 4 件判政府付款的判決，約 23 億歐元貨款仍待重審。',
 
     emoji: '🌱',
     content: `
 <nav class="post-toc" aria-label="本篇目錄">
   <p class="post-toc__title">快速跳轉</p>
   <ul>
-    <li><a href="#dec7-13">12月7日–13日：AfD 首度拿下邦總理（薩克森-安哈特邦〔Sachsen-Anhalt〕議會 12/8 第二輪以 44 票選出 Ulrich Siegmund，過半門檻 42 票、AfD 僅 39 席，多出的票源成謎；CDU 對接任新政府次長的前圖林根邦〔Thüringen〕CDU 主席 Mohring 啟動開除黨籍程序）、圖解邦總理怎麼選（秘密投票、前兩輪須全體過半 42 票、第三輪得票最多者當選，第二高票為 CDU 的 Zieschang 25 票）、退休改革延到明年（原定耶誕前過內閣，45 年資免扣減提早退休的存廢談不攏，折衷版擬從早 2 年改為早 1 年）、Audi 傳在德再減 12,500 個職位（員工代表會 12/7 公布資方方案，另含底薪最多降 20%，Audi 未證實數字）、德鐵 12/13 換新時刻表（長途票價與 BahnCard 不調漲，柏林–漢堡恢復半小時一班、漢堡–慕尼黑新增 Sprinter）、機關 3 個月沒回覆就視同核准（內閣 12/9 通過行政程序法修正草案，約 120 部法律整批排除、含居留法）</a></li>
-    <li><a href="#nov30-dec6">11月30日–12月6日：油價 1 月起設上限（內閣 12/2 通過，加油站每公升毛利上限 E10 12.2 ct、柴油 16.1 ct，先試行到 2027 年 3 月底，燃油減稅 12/31 到期）、個人養老帳戶 1 月上路（取代 Riester，每年基本補助最高 €540、每名子女最高 €300，Riester 新約只收到 12/31）、Ford 關閉科隆車廠（12/1 宣布 2028 年 6 月停產，約 2,300 個職位受影響，德國車業一年少 4.23 萬個職位）、金屬業協約達成（2027/5 起加薪 2%、2028/4 起再加 2.3%，一次性給付 €150–450，新設不主動裁員的投資與就業協約）、11 月通膨降到 2.6%（能源年增 9.6%、核心通膨 2.2%）</a></li>
-    <li><a href="#nov23-29">11月23日–29日：冬季瓦斯費調漲（361 家基本供應業者 12 月至 2 月平均漲約 14%、約 190 萬戶受影響，電費 329 家平均漲 8%）、先買後付也算借貸（歐盟消費信貸新規 11/20 起適用，Klarna、PayPal 分期與 €200 以下小額貸款須先審信用）、金屬業 50 萬人罷工後第四輪協商（11/25 在 Mannheim 登場，工會要求 5%、資方提一次性給付加 1.3%）、家暴受害人數創新高（BKA 年度報告：2025 年 280,129 人、七成為女性）、2027 年聯邦預算 5,559 億歐元創新高（核心預算新增借款約 1,230 億歐元，聯邦議院 11/27 表決通過）</a></li>
-    <li><a href="#nov16-22">11月16日–22日：2027 年電力稅降到歐盟最低（11/18 聯合委員會拍板，所有家庭從 2.05 ct/kWh 降到 0.1 ct/kWh、先限一年，電費約少 6%、4,000 度家庭估省約 €93；油價上限 2027/1/1 起試行 3 個月）、無理由定期契約最長延到 4 年（內閣 11/18 通過勞動法套案，可續約 6 次、只適用 2030 年底前簽訂的契約，年薪逾約 18 萬歐元者解僱保護放寬）、年金 2027 年 7 月估漲 4.1%（退休保險報告過內閣，保費率 2027 年維持 18.6%、2028 年估升到 19.7–19.8%）、金屬業全天罷工開打而福斯 11/24 開談（ZF Koblenz 廠 11/19 夜班起停工，福斯 10 項企業協約 12/31 失效、涵蓋約 13 萬人）、政府要德鐵 2029 年準點率回到七成（DB InfraGO 履約協議草案，10 月長途準點率 56.2%、71 項指標與主管獎金掛鉤）</a></li>
-    <li><a href="#nov9-15">11月9日–15日：政府經濟顧問建議取消「63 歲退休」（經濟專家委員會年度報告，同時把 2026 年成長預測從 0.5% 上修至 1.3%、2027 年 1.0%，並建議撤回母親年金擴大）、瓦斯費 2027 年 10 月起多收儲備附加費（國家天然氣戰略儲備過內閣、目標 24 TWh，一般家庭每年估多付約 €4–7）、車廠同步縮手（賓士凍結在德投資並不排除關閉兩座廠、福斯喊停 Gamechanger 且累計減少職位逾 47,000 個、Audi 啟動壞天氣條款重談、BMW 二度下修財測）、IG Metall 決議發動 24 小時警告罷工（總部 11/12 全票通過、2018 年以來首次）、國防軍暗數研究（72% 女性軍人曾遭言語性騷擾、34 項行動計畫）</a></li>
-    <li><a href="#nov2-8">11月2日–8日：住址登記全面上網（內閣 11/4 通過行政命令、預計 12/1 生效，所有登記機關須開放線上遷入與遷居登記，已接入約 3,800 個機關、需 BundID 與線上身分功能）、Schaeffler 再減 2,660 個職位並關閉德國四處據點（歐洲共減 3,460 個職位、原則上不做經營性解僱、2030 年起每年省 3 億歐元、董事會自減 10% 薪資，汽車業就業 69.15 萬人創 2005 年來新低）、油價上限法草案（須連三週高於其他歐盟國家平均 5 個百分點以上才啟動、每次最長 3 個月，bft 與 DGB 都批評；燃油稅減免 12/31 到期）、駕照改革通過（平均約 €3,400，理論課可線上、特殊路況課不再規定 12 趟、親友可陪練，主要新規 2027/7/1 生效）、西巴爾幹工作名額減半（每年 5 萬降到 2.5 萬、2027 年起適用，營建業估少約 9,000 人）</a></li>
-    <li><a href="#oct26-nov1">10月26日–11月1日：十一月新制（11/1 起歐盟外小包裹在 €3 定額關稅之外每種商品再加收 €2 處理費、11/20 起「先買後付」與 €200 以下小額貸款須審查信用、德鐵家庭票常態化最多 5 人 IC／ICE 來回 €99.99、汽車保險換約解約信須 11/30 前送達）、金屬電機業 11/1 起可發動警告性罷工（約 370 萬名員工，資方 10/27 首度出價 2027 年一次性給付與 2028 年 7 月調薪 1.3%，IG Metall 要求 12 個月加薪 5%）、賓士下修財測（第三季中國銷量年減 31%、轎車利潤率目標從 3–5% 降到 2–3%，12 月起再以資遣方案縮減數千個行政職位）、德日聯合聲明重申台海和平穩定（Merz 10/26–30 訪新加坡、日本、南韓，與高市早苗簽署關鍵原物料意向書；Steinmeier 同週國事訪問中國、促習近平縮減貿易順差）、景氣回溫（十月通膨初值降到 2.8%、第三季 GDP 季增 0.2%、ifo 景氣指數連升第六個月到 90.2 點）、核廢料最終處置場候選範圍縮到國土 5% 以下（BGE 10/27 公布、5 個邦完全出局、2027 年底提出候選區域）</a></li>
-    <li><a href="#oct19-25">10月19日–25日：週日凌晨調回冬令時間（10/25 凌晨 3:00 撥回 2:00、台德時差變 7 小時，歐盟廢除案 2019 年起卡在理事會）、明年瓦斯費恐漲 10–20%（九月生產者物價年增 6.7% 為 2023 年 3 月以來最大、能源年增 14.9%，Verivox 預估 1 月起依方案調漲、年用 2 萬度家庭多付 €250–500，基本供應調價須 11/20 前通知）、柏林擬將大房東約 16 萬戶收歸公有（柏林邦〔Berlin〕SPD 與綠黨 10/19 同意與左翼黨組閣談判，持有逾 1 萬戶的企業超出部分依基本法第 15 條轉為公有、補償金上限 160 億歐元，Vonovia 稱違憲）、福斯傳凍薪到 2030 年（《南德日報》10/19 披露、IG Metall 證實，全球約 66 萬名員工，公司不評論；金屬電機業和平義務 10/31 到期）、Bosch 汽車事業拆成子公司（10/22 宣布 Mobility 與三個中央服務單位改組為 4 家全資子公司、約 6.25 萬名在德員工 2027/8/1 移轉，不另外裁員）、45 年免扣減退休的育兒與照護年資恐不再採計（聯盟黨構想、SPD 反對，退休改革恐延到 2027 年）、菸稅漲價法因條文疏失 10/21 提前生效（海關暫不執行、菸價暫不變；2030 年一包約 €11.78）、投資高峰會企業承諾約 2,300 億歐元（經濟部統計 2,286 億歐元、不少為舊案）</a></li>
-    <li><a href="#oct12-18">10月12日–18日：健保附加保費 2027 年預估維持 2.9%（健保估算小組 10/14 公布，但各健保公司實際平均已達約 3.13%，調漲時可行使特別終止權）、早鳥退休金 10/16 三讀通過（國家從孩子 6 歲起每月存 €10、合計 €1,440，2020 年出生者最先納入，仍待聯邦參議院）、含糖飲料稅 10/14 過內閣（每 100 毫升含糖 5 公克以上每公升 26 歐分、8 公克以上 32 歐分，2027 年 7 月 1 日上路、稅收用於穩定健保）、BMW 自願離職方案開跑（2027 年底前全球縮約 8,000 個職位、據報約 4 萬名德國員工可查看方案；賓士傳 12 月重啟第二輪、福斯終止十份團體協約）、北溪管線爆炸案 10/14 在漢堡開審（烏克蘭籍被告 Serhij K.，辯方主張職務豁免）、聯邦國防軍衛勤團 10 人涉毒品與性不當行為遭調查（薩克森-安哈特邦〔Sachsen-Anhalt〕Weißenfels 駐地）</a></li>
-    <li><a href="#oct5-11">10月5日–11日：Deutschland-Ticket 2027 年 1 月起每月 €66.80（比現行多 €3.80，首次依成本指數調價；學生票 €40.08，部分業者要求既有訂閱者主動同意）、保時捷（Porsche）10/7 公布 Sportwagenschmiede ’35 轉型計畫而中期人力再縮 25%（車型版本砍約兩成、損益平衡壓到年銷 20 萬輛以下；福斯軟體子公司 Cariad 傳裁約 1,000 個職位、Breyden 年底關閉梅克倫堡-佛波門邦（Mecklenburg-Vorpommern）Ueckermünde 鑄鐵廠約 320 人受影響）、2027 年輸電網費平均漲 24% 而每度從 2.86 升到 3.54 歐分（聯邦補貼降到 55.25 億歐元，Verivox 試算雙人家庭每年約多付 €7；暖氣費指標預估燒油暖氣年增 24%）、前聯邦情報局（BND）局長 Hanning 涉諜被捕羈押（前辦公室主任涉嫌 2010–2022 年有償提供情報，源自 Block 擄童案搜索）、AfD 首度拿下邦議會議長（薩克森-安哈特邦〔Sachsen-Anhalt〕Rausch 以 48 票當選而 AfD 與 BSW 僅 44 席，議長團三分之二為 AfD）、政府秋季預測上修今年成長到 1.3%（2028 年放緩到 0.6%）而八月工業訂單月減 10.6% 但扣除大單僅 -0.1%</a></li>
-    <li><a href="#sep28-oct4">9月28日–10月4日：九月通膨初估 3.3% 為 2023 年 12 月以來最高（能源年增 14.9%、食品 0.4%、核心通膨 2.4%，燃油稅調降可望讓十月回落）、護理保險改革 9/30 過內閣（一般費率 3.6% 不變、無子女附加費 2027 年起升到 0.9%、2028 年起依附配偶加收 0.52%、照護等級 1 每月 €131 補助取消，擋下 2027 年約 80 億歐元缺口）、柏林–漢諾威高鐵 10/2 起整修到 2027 年 12 月（今年 10–12 月 Berlin-Spandau 至 Fallersleben 全線封閉、ICE 經 Braunschweig／Magdeburg 繞道多 60–80 分鐘、阿姆斯特丹–柏林每 4 小時一班）、Bosch 紐倫堡廠 2029 年底前裁減約 900 個職位而等於全廠一半（IG Metall 警告關廠無法排除，汽車業上半年就業一年少 4.23 萬人，賓士 12 月起重啟自願離職方案）、九月失業 299.4 萬人與失業率 6.4% 但扣除季節因素增加 1.2 萬人、內閣通過加重攻擊列車長與醫護刑罰草案（警消救護最低刑由 3 個月升到 6 個月，導火線為 2 月列車長遭攻擊身亡）</a></li>
-    <li><a href="#sep21-27">9月21日–27日：燃油稅 10 月 1 日起每公升調降 14.04 分而含加值稅約 17 分（內閣 9/22 通過、9/25 聯邦議院記名表決 434 比 128 與聯邦參議院同日完成立法、只適用 10 月至 12 月、減稅約 25 億歐元由聯邦與各邦各半，但上一輪柴油 16.7 分裡只有 13.8 分真的傳導到消費者）、9/20 雙邦開票左翼黨（Die Linke）以 25.7% 首度拿下柏林邦而 CDU 在梅克倫堡-佛波門邦僅 4.9% 成為聯邦德國史上第一次掉出邦議會（AfD 38.2% 居首、SPD 35.5% 緊追、投票率升到 78.1%）、兩屆得票對照圖表看五年之間誰增誰減、2027 年法定健保與長照投保薪資上限自每月 €5,812.50 升到 €6,375 而漲幅 9.7% 約影響 630 萬名勞工且強制投保門檻 JAEG 同步升到 €84,150（十一月由聯邦參議院定案）、住房補貼 2027 年三刀齊下（單人戶暖氣費補助自每月 €96 砍到 €48、定期調整暫停、每月不足 €15 不再給付，全年省 14.76 億歐元但約 3.41 億歐元會以基礎保障形式回流，聯邦參議院 9/25 提意見卻未擋下；同場 BAföG 居住費定額自 €380 升到 €440）、IG Metall 9/21 全國行動日 17.5 萬人在約 280 個地點反對裁員並為 10/7 開桌的薪資談判造勢、內閣 9/23 通過社會給付濫用十點計畫（歐盟公民須合法居留滿 5 年才能領基礎保障、過渡給付自 1 個月縮為 2 週）</a></li>
-    <li><a href="#sep14-20">9月14日–20日：汽油創史上新高每公升 €2.273 而柴油 €2.404 逼近四月紀錄（沙烏地阿拉伯東西向輸油管遭無人機攻擊關閉、布蘭特原油站上 108 美元，加油站協會警告每公升 €3、ADAC 反駁）、儲氣設施填充率只有 55.93% 比去年同日少 19.47 個百分點而 11 月 1 日達 80% 的法定目標已不可能、9/20 柏林邦與梅克倫堡-佛波門邦同日改選（柏林邦 CDU 與左翼黨並列約 19.7% 而四黨差距在誤差內、梅克倫堡-佛波門邦 AfD 37% 僅領先 SPD 3 點且紅紅聯合已無過半）、福斯十萬個職位的來龍去脈（9/3 監事會通過未來計畫、四座德國廠列入檢討、內部人士稱實際裁減明顯低於 10 萬、德國汽車業從業人數創 2005 年以來新低）、聯邦統計局：380 萬人住在繳不出水電瓦斯帳單的家庭（佔人口 4.6%，租屋家庭 5.8% 接近自有住宅 3.3% 的兩倍，2025 年斷電近 25.4 萬件）、2025 年組織犯罪態勢報告 683 件案件與 7,988 名嫌疑人創 2017 年以來新高且集團上遊戲平台與通訊軟體吸收未成年人、內閣 9/16 通過反恐十點計畫（持刀重傷害最低刑期 1 年、擴大電子腳鐐與 IP 位址儲存）</a></li>
-    <li><a href="#sep7-13">9月7日–13日：德國月票 Deutschlandticket 2027 年票價最遲 9/30 揭曉並改由成本指數自動計價而試算落在 66.40 至 66.80 歐元、9/20 柏林邦與梅克倫堡-佛波門邦同日改選且柏林邦四黨民調咬在 13 至 20% 之間並在選前十一天搜索 SPD 首席候選人 Krach、歐洲央行今年二度升息三項政策利率各調 1 碼而存款利率升到 2.50%（9/16 生效、歐元區通膨仍達 3.3%）、PISA 學力調查德國閱讀 465 分數學 464 分科學 486 分三科同創 2000 年開辦以來新低而三分之一學生未達基礎線（同一份調查台灣數學與科學並列全球第 4、閱讀升上第 3 皆創歷屆最佳）、預算週 2027 年支出 5,554 億歐元國防增至 1,097 億歐元且新增舉債約 2,000 億歐元、阿聯總統首度國事訪問加碼投資 400 億歐元並規劃 1 GW 的 AI 資料中心</a></li>
-    <li><a href="#aug31-sep6">8月31日–9月6日：薩克森-安哈特邦變天（AfD 得票 44%、CDU 腰斬至 17.5%、投票率飆至約 77%，AfD 仍未過半而組閣難度極高）、內閣 9/2 通過所得稅改革草案（2028 年起全年減稅 100 億歐元、基本免稅額升至 €12,900、兒童津貼加到 €272，28 萬歐元以上另立 47% 新稅級）、租客協會《2026 租金報告》半數租客怕找不到房而全德缺 140 萬戶、八月通膨升到 2.9% 而能源獨漲 10.5%、電網連環破壞橫跨三邦致五個褐煤機組一度離線且 48 歲嫌犯全歐通緝、2025 年外國專業資格承認 86,600 件創新高但成長踩煞車，另附歷史對照：1932 年安哈特（Anhalt）誕生全德第一個納粹黨邦政府、AfD 黨代會與 1926 年納粹黨魏瑪黨代會同日的百年巧合，以及史學界對此類類比的但書</a></li>
-    <li><a href="#aug24-30">8月24日–30日：VW 撙節案點名四座工廠人力「不具競爭力」、逾 1 萬名員工在 Wolfsburg 以噓聲回應、柏林市府遭駭逾 5 萬戶住房補貼撥款卡關且參議院改口不排除個資外流、俄國七成加油站沒油而 CIA 局長密訪莫斯科（德國柴油同步跟漲）、九月新制（薪資稅務協會報稅門檻取消＋環保廣告 9/27 起要有憑據＋車站禁酒 9/1 分批上路）、內閣 Neuhardenberg 閉門會議談成長與工業 AI 而 ifo 景氣指數四連升至 88.8 點、Bitkom 與聯邦憲法保護局：87% 企業遇襲、可量化損失逾 2,110 億歐元</a></li>
-    <li><a href="#aug17-20">8月17日–20日：建照回升 15.1% 但新租約租金照漲 3.2%（缺口仍達百萬戶）、龍捲風掃過萊茵蘭-普法茲／黑森／布蘭登堡三邦造成 1 死多傷而氣象局事前未發警報、許特根森林大火燒掉 300 公頃為北萊茵-西發利亞邦有紀錄以來最大、第二季就業年減 21.2 萬服務業自疫情以來首次明顯下滑、高溫防護入基本法民調 65% 贊成聯盟黨踩煞車、全德太陽能提前兩年達標 128 GWp 但業界警告擴建轉折、ifo 提案把基本保障＋住房補貼＋兒童加給併成一種給付、斯圖加特高等邦法院宣判俄羅斯「拋棄式特務」貨運破壞案</a></li>
-    <li><a href="#aug10-14">8月10日–14日：柴油重回 €2.20（能源稅減免退場＋煉油廠遇襲＋萊茵河低水位，中午 12 點前加油最便宜）、早鳥退休金國家每月替 6–18 歲孩子存 €10（內閣 8/12 通過）、RKI 今夏高溫致死 1.25 萬人為 1992 年統計以來最致命、「陪同飲酒」走入歷史啤酒葡萄酒一律 16 歲起、乾旱燒掉收成穀物年減 5.6%、情報機關擴權草案逾 700 頁</a></li>
-    <li><a href="#aug3-9">8月3日–9日：萊比錫／哈勒機場尋獲掛爆裂物無人機（聯邦檢察總長接手、Dobrindt 稱「混合攻擊情境」）、熱浪與乾旱曬乾萊茵河（考布 19 公分破紀錄）、高溫的經濟帳每個高溫日 4.31 億歐元、九月三場邦選舉倒數一個月 AfD 東部領先、假「Merz 8/10 辭職」影片流竄《商報》出面打假、AI 內容標示義務 8/2 正式上路、六月工業訂單月增 3.1% 但扣除大單轉負</a></li>
-    <li><a href="#jul27-aug2">7月27日–8月2日：內閣改組 Frei 接掌黨團＋總理府/衛生/交通三部會換將、柏林 CSD 遇襲 1 死 31 傷安全政策急轉、Q2 GDP +0.2% 七月通膨回升 2.8%、失業重返 300 萬、八月新制（小一課後照顧入法＋AI 內容 8/2 強制標示）</a></li>
-    <li><a href="#jul20-26">7月20日–26日：聯盟黨團主席 Spahn 請辭、繼任 7/29 開跑（Frei 領跑），2025 全職月薪中位數 €4,217、德鐵 5,400 站全面禁酒、護理保險改革 PNOG 225 億歐元缺口、團體協約覆蓋率僅 49% 國家行動計畫</a></li>
-    <li><a href="#jul13-19">7月13日–19日：Merz 夏季記者會「還遠遠不夠」＋「混合戰爭」警告、德法部長理事會核威懾同桌、2027 預算案 5,554 億歐元舉債新高、移民數位化法續居留免再按指紋、聯邦警察法車站即時人臉辨識、世足決賽西班牙 vs 阿根廷 7/19 開踢</a></li>
-    <li><a href="#jul6-12">7月6日–12日：美伊停火破局荷姆茲戰火重燃（哈米尼國葬落幕、油價跳漲）、NATO 安卡拉峰會歐洲扛更多、兒童金免申請 7/9 三讀通過、健保 188 億歐元撙節案 7/10 表決通過、五月工業生產訂單雙報喜、車市半年盤點銷量增產量減</a></li>
-    <li><a href="#jun29-jul5">6月29日–7月5日：聯合委員會 34 項改革（病假新規＋所得稅減百億）、德國世足 PK 戰出局隊史首見、公民金改制新版基礎保障、油稅減免退場油價跳漲、EU 小包裹 €3 關稅、六月通膨 2.3% 失業 294 萬、七月新制懶人包</a></li>
-    <li><a href="#jun15-21">6月15日–28日：德國鐵路全國大停擺、歐洲熱浪上看 45°C、世足晉 32 強、EU 高峰會三大戰場、中東航線大停飛至 10/24、伊朗停火 6/19 簽署、ZEW 景氣預期 +10.5</a></li>
-    <li><a href="#jun8-14">6月8日–14日：世足首戰週日 19 點開踢、改革高峰會空手而回、對美出口年減 12.9%、通膨回落 2.6%、ECB 三年來首升息、薪資透明 6/8 啟動、六月新制懶人包</a></li>
-    <li><a href="#jun1-7">6月1日–7日：世足倒數 Neuer 回鍋、安理會競選史上首敗、退休金調漲 4.24%、破產潮 20 年新高</a></li>
-    <li><a href="#may18-31">5月18日–31日：2024 入籍破 29 萬、藍卡新門檻、機票稅調降、E-Auto 補助、GEAS 倒數、經濟回穩、AfD 反超 CDU、Merz 嗆川普</a></li>
-    <li><a href="#may11-17">5月11日–17日：Pistorius 訪基輔、紅場閱兵停火破局、世足噪音放寬、新生兒篩檢加項</a></li>
-    <li><a href="#apr27-may10">4月27日–5月10日：梅爾茨執政滿一年、稅收驟減178億、車關稅25%、紓困上路</a></li>
-    <li><a href="#apr20-26">4月20–26日：GDP腰斬、德國首份軍事戰略、Mercosur生效</a></li>
-    <li><a href="#apr13-19">4月13–19日：油稅減免、梅爾茨民調崩盤</a></li>
-    <li><a href="#apr6-12">4月6–12日：衰退警報、通膨新高、廢核大逆轉</a></li>
-    <li><a href="#mar30-apr5">3月30日–4月5日：油價新高、機場T3啟用</a></li>
-    <li><a href="#mar23-29">3月23–29日：罷工落幕、Bundestag三法通過</a></li>
-    <li><a href="#mar16-22">3月16–22日：RLP選舉CDU大勝、BER機場停擺</a></li>
+    <li><a href="#dec14-20">12/14–20：一月新制、護理保險改革</a></li>
+    <li><a href="#dec7-13">12/7–13：AfD 拿下邦總理</a></li>
+    <li><a href="#nov30-dec6">11/30–12/6：油價設上限、養老帳戶上路</a></li>
+    <li><a href="#nov23-29">11/23–29：瓦斯費調漲、先買後付審信用</a></li>
+    <li><a href="#nov16-22">11/16–22：電力稅大降、年金估漲</a></li>
+    <li><a href="#nov9-15">11/9–15：取消 63 歲退休之爭</a></li>
+    <li><a href="#nov2-8">11/2–8：住址登記上網、駕照改革</a></li>
+    <li><a href="#oct26-nov1">10/26–11/1：十一月新制、賓士下修財測</a></li>
+    <li><a href="#oct19-25">10/19–25：調回冬令時間、瓦斯費恐漲</a></li>
+    <li><a href="#oct12-18">10/12–18：健保附加保費、早鳥退休金</a></li>
+    <li><a href="#oct5-11">10/5–11：D-Ticket 漲價、Porsche 縮編</a></li>
+    <li><a href="#sep28-oct4">9/28–10/4：通膨 3.3%、護理保險改革</a></li>
+    <li><a href="#sep21-27">9/21–27：燃油稅調降、柏林選舉</a></li>
+    <li><a href="#sep14-20">9/14–20：汽油創新高、儲氣告急</a></li>
+    <li><a href="#sep7-13">9/7–13：歐洲央行升息、PISA 新低</a></li>
+    <li><a href="#aug31-sep6">8/31–9/6：AfD 大勝、所得稅改革</a></li>
+    <li><a href="#aug24-30">8/24–30：VW 撙節、柏林市府遭駭</a></li>
+    <li><a href="#aug17-20">8/17–20：租金照漲、龍捲風</a></li>
+    <li><a href="#aug10-14">8/10–14：柴油 €2.20、早鳥退休金</a></li>
+    <li><a href="#aug3-9">8/3–9：機場無人機、萊茵河乾涸</a></li>
+    <li><a href="#jul27-aug2">7/27–8/2：內閣改組、柏林 CSD 遇襲</a></li>
+    <li><a href="#jul20-26">7/20–26：Spahn 請辭、薪資中位數</a></li>
+    <li><a href="#jul13-19">7/13–19：Merz 記者會、2027 預算</a></li>
+    <li><a href="#jul6-12">7/6–12：美伊停火破局、NATO 峰會</a></li>
+    <li><a href="#jun29-jul5">6/29–7/5：34 項改革、世足出局</a></li>
+    <li><a href="#jun15-21">6/15–28：德鐵大停擺、歐洲熱浪</a></li>
+    <li><a href="#jun8-14">6/8–14：世足開踢、歐洲央行升息</a></li>
+    <li><a href="#jun1-7">6/1–7：安理會落選、退休金調漲</a></li>
+    <li><a href="#may18-31">5/18–31：入籍破 29 萬、藍卡新門檻</a></li>
+    <li><a href="#may11-17">5/11–17：國防部長訪基輔</a></li>
+    <li><a href="#apr27-may10">4/27–5/10：執政滿週年、車關稅 25%</a></li>
+    <li><a href="#apr20-26">4/20–26：成長腰斬、首份軍事戰略</a></li>
+    <li><a href="#apr13-19">4/13–19：油稅減免、民調崩盤</a></li>
+    <li><a href="#apr6-12">4/6–12：衰退警報、廢核大逆轉</a></li>
+    <li><a href="#mar30-apr5">3/30–4/5：油價新高、機場 T3 啟用</a></li>
+    <li><a href="#mar23-29">3/23–29：罷工落幕、三法通過</a></li>
+    <li><a href="#mar16-22">3/16–22：RLP 選舉、BER 停擺</a></li>
   </ul>
 </nav>
 
-<h2 id="dec7-13">12月7日–13日：AfD 首度拿下邦總理（薩克森-安哈特邦〔Sachsen-Anhalt〕議會 12/8 第二輪以 44 票選出 Ulrich Siegmund，過半門檻 42 票、AfD 僅 39 席，多出的票源成謎；CDU 對接任新政府次長的前圖林根邦〔Thüringen〕CDU 主席 Mohring 啟動開除黨籍程序）、圖解邦總理怎麼選（秘密投票、前兩輪須全體過半 42 票、第三輪得票最多者當選，第二高票為 CDU 的 Zieschang 25 票）、退休改革延到明年（原定耶誕前過內閣，45 年資免扣減提早退休的存廢談不攏，折衷版擬從早 2 年改為早 1 年）、Audi 傳在德再減 12,500 個職位（員工代表會 12/7 公布資方方案，另含底薪最多降 20%，Audi 未證實數字）、德鐵 12/13 換新時刻表（長途票價與 BahnCard 不調漲，柏林–漢堡恢復半小時一班、漢堡–慕尼黑新增 Sprinter）、機關 3 個月沒回覆就視同核准（內閣 12/9 通過行政程序法修正草案，約 120 部法律整批排除、含居留法）</h2>
+<h2 id="dec14-20">12月14日–20日：一月起新制、護理保險改革三讀、福斯勞資協商破局</h2>
+<p>年底最後一個完整工作週，焦點落在<strong>荷包</strong>：1 月 1 日起<strong>最低工資調到每小時 €14.60</strong>、迷你工作上限跟著調高；兒童金與基本免稅額原定同步調升，但稅改法案卡在聯盟黨與 SPD 的歧見，<strong>能否如期還不確定</strong>。<strong>聯邦參議院 12 月 18 日</strong>的年終大會則要審<strong>護理保險改革</strong>——聯邦議院 12 月 11 日已三讀通過，無子女者 1 月起多繳。汽車業方面，<strong>福斯與 IG Metall 的協商第二輪破局</strong>，和平義務年底結束，1 月起可能出現警告性罷工；<strong>賓士</strong>則走了另一條路，員工投票同意每週多工 2.5 小時、薪水不變，換取保留德國廠區。另外兩則：<strong>歐洲央行選定新版歐元鈔票設計</strong>，以及<strong>聯邦最高法院</strong>在疫情口罩採購的十億級官司中判聯邦政府階段勝訴。</p>
+
+<img src="assets/images/2026/weekly/W51_圖卡1_一月起最低工資十四點六.png" alt="2027年1月1日起德國新制 法定最低工資每小時14.60歐元 現行13.90歐元 迷你工作Minijob每月上限633歐元 現行603歐元 兒童金Kindergeld每名子女每月259歐元調到267歐元 基本免稅額12564歐元 稅改法案聯邦議院尚未表決 能否如期還不確定 健保費率穩定法藥品自付額從5到10歐元調高到7.50到15歐元 德國月票Deutschland-Ticket每月66.80歐元 迷你工作每月可工作時數約43小時">
+<h3>一月起新制：最低工資每小時 €14.60，兒童金 €267 能否如期還不確定</h3>
+<p><strong>最低工資與迷你工作：</strong>依最低工資委員會的建議與聯邦政府的調整命令，法定最低工資 <strong>2027 年 1 月 1 日起從每小時 €13.90 調到 €14.60</strong>。迷你工作（Minijob）的收入上限依法與最低工資連動（以每週 10 小時、最低工資計算），因此<strong>從每月 €603 調高到 €633</strong>，全年 €7,596。換算下來，領最低工資的迷你工作者每月仍約可工作 <strong>43 小時</strong>；時薪高於最低工資的人，可工作時數就相應減少。</p>
+<p><strong>兒童金與免稅額（能否如期還不確定）：</strong>內閣 9 月通過的所得稅改革草案，原定 <strong>2027 年 1 月起把兒童金（Kindergeld）每名子女每月從 €259 調到 €267</strong>（2028 年 €272），<strong>基本免稅額（Grundfreibetrag）從 €12,348 升到 €12,564</strong>，子女免稅額同步調高。但法案卡在聯盟黨（Union）與 SPD 對稅改其他部分的歧見，<strong>聯邦議院至今尚未表決</strong>；據 Berliner Zeitung 報導，財政部 12 月 4 日的信函顯示，連聯盟黨團高層也不再預期年內完成立法。聯邦參議院 12 月 18 日是今年最後一次會議，<strong>1 月能否如期調升還不確定</strong>，實際生效日要看最終通過的條文。</p>
+<p><strong>看病與交通：</strong>聯邦議院 7 月通過的《健保費率穩定法》（GKV-Beitragssatzstabilisierungsgesetz）1 月起生效，<strong>藥局的藥品自付額從每件 €5–10 調高到 €7.50–15</strong>，原本討論的「逐年自動調整」機制最後沒有入法。德國月票（Deutschland-Ticket）則 1 月起每月 <strong>€66.80</strong>，比現行多 €3.80（本站 <a href="#oct5-11">W41</a> 已報導）。</p>
+<p><strong>因應建議：</strong>做迷你工作的學生與配偶，1 月第一張薪資單可先核對時薪是否調到 €14.60 以上、每月總額是否仍在 €633 以內；超過上限就會變成須繳社會保險的一般兼職（Midijob）。各項月票、學生票與 Jobticket 的 2027 年新價格，整理在本站 <a href="/posts/deutschland-ticket.html">德國月票 Deutschland-Ticket 介紹</a>。</p>
+<p class="post-sources">📚 來源：<a href="https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010" target="_blank" rel="noopener noreferrer">聯邦政府：Mindestlohn steigt</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192" target="_blank" rel="noopener noreferrer">聯邦政府：Einkommensteuerreform 2027</a> · <a href="https://berliner-zeitung.de/article/steuerreform-sozialabgaben-koalitionsstreit-arbeitnehmer-10703351" target="_blank" rel="noopener noreferrer">Berliner Zeitung：稅改延宕、兒童金調升時程未定</a> · <a href="https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/neue-gesetze-2027-was-aendert-sich-fuer-verbraucherinnen-127791" target="_blank" rel="noopener noreferrer">消費者中心：Neue Gesetze 2027</a> · <a href="https://www.apotheken-umschau.de/gesundheitspolitik/bundestag-beschliesst-sparpaket-fuer-krankenkassen-1552543.html" target="_blank" rel="noopener noreferrer">Apotheken Umschau：Warkens Sparpaket beschlossen</a></p>
+
+<img src="assets/images/2026/weekly/W51_圖卡2_護理保險改革三讀.png" alt="德國護理保險改革Pflegeneuordnungsgesetz PNOG 聯邦議院2026年12月11日以305票贊成269票反對通過 聯邦參議院12月18日最後把關 一般費率維持3.6% 無子女附加費從0.6%升到0.9% 無子女受僱者總費率4.5% 現行4.2% 23歲起適用 照護等級1每月131歐元減輕負擔金已評定者保留到2028年中 2027年起新評定者不再享有 2028年起依附投保配偶加收附加費 照護金等級2到5每月調高9歐元 月薪4000歐元無子女者每月約多繳12歐元">
+<h3>護理保險改革三讀：無子女者 1 月起多繳，照護等級 1 新案不再給 €131</h3>
+<p><strong>表決結果：</strong>聯邦議院 <strong>12 月 11 日</strong>以 <strong>305 票贊成、269 票反對、1 票棄權</strong>通過《護理重整法》（Pflegeneuordnungsgesetz，PNOG），表決的是衛生委員會修正後的版本。本站 <a href="#sep28-oct4">W40</a> 報導過內閣 9 月 30 日通過的草案；這次三讀後，法案還要過<strong>聯邦參議院 12 月 18 日</strong>這一關，各邦可選擇放行或召集協調委員會（Vermittlungsausschuss）。主要條文預定 <strong>2027 年 1 月 1 日</strong>生效，部分延到 2028 年。</p>
+<p><strong>誰多繳：</strong>一般費率維持 <strong>3.6%</strong>，但<strong>無子女附加費從 0.6% 升到 0.9%</strong>，由受僱者自行負擔、23 歲起適用——無子女受僱者的總費率因此從 4.2% 變成 <strong>4.5%</strong>。以月薪 €4,000 試算，每月約多繳 €12。有子女者須向雇主或保險公司證明親子關係，否則會被加收。<strong>2028 年起</strong>，依附投保、原本完全免費的配偶與伴侶，改由投保人按其收入加收附加費（草案為 0.52%）；子女的免費共保不受影響。</p>
+<p><strong>給付面改了什麼：</strong>草案中最受抗議的照護等級 1 改革在委員會階段軟化：<strong>已評定為等級 1 的人，每月 €131 的減輕負擔金（Entlastungsbetrag）保留到 2028 年中</strong>，2027 年起新評定者則不再享有。草案原本要把各項給付併成「預算」的設計被刪除，喘息照護（Verhinderungspflege）改為分級而非取消。<strong>照護金（Pflegegeld）等級 2–5 要到 2028 年 1 月才各調高 €9</strong>。</p>
+<p><strong>各方觀點：</strong>社福總會 Paritätischer Wohlfahrtsverband 稱這是一部「有爭議的」法案，並指出經過各界抗議，部分重大刪減已撤回或減輕；法案由執政聯盟以多數通過，AfD 在表決前提出的修正案遭其他黨團一致否決。</p>
+<p><strong>影響評估：</strong>沒有子女、或子女證明還沒送給雇主的讀者，可趁年底確認薪資單上的護理保險費率；家中有長輩已申請照護等級 1 的，2026 年底前完成評定可保留每月 €131 到 2028 年中。</p>
+<p class="post-sources">📚 來源：<a href="https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/bundestag-beschliesst-pflegeneuordnungsgesetz" target="_blank" rel="noopener noreferrer">聯邦衛生部：Bundestag beschließt Pflegeneuordnungsgesetz</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/pflegeneuordnungsgesetz-2454862" target="_blank" rel="noopener noreferrer">聯邦政府：Im Bundestag beschlossen: Pflegeneuordnungsgesetz</a> · <a href="https://dserver.bundestag.de/brd/2026/0727-26.pdf" target="_blank" rel="noopener noreferrer">聯邦參議院議案 727/26：Gesetzesbeschluss des Deutschen Bundestages</a> · <a href="https://www.der-paritaetische.de/alle-meldungen/bundestag-beschliesst-am-11-dezember-2026-umstrittenes-pflegeneuordnungsgesetz" target="_blank" rel="noopener noreferrer">Der Paritätische：Bundestag beschließt umstrittenes Pflegeneuordnungsgesetz</a></p>
+
+<img src="assets/images/2026/weekly/W51_圖卡3_福斯勞資協商破局.png" alt="福斯Volkswagen與IG Metall廠內協約協商2026年12月15日在Zwickau第二輪談判無果 約12萬名員工適用 資方要求2027與2028年零加薪 取消部分津貼與輪班有薪休息 IG Metall要求加薪5% 福斯已終止10份廠內協約12月31日失效 和平義務結束 1月起可發動警告性罷工 Zwickau Emden 漢諾威Hannover被列為2030年代沒有後續車型 IG Metall協約委員會12月21日決定下一步 下一輪協商2027年1月7日漢諾威">
+<h3>福斯勞資協商破局：和平義務年底結束，1 月起可能罷工</h3>
+<p><strong>談判現況：</strong>福斯（Volkswagen）與 IG Metall 的廠內協約（Haustarif）協商，<strong>12 月 15 日</strong>在 Zwickau 進行第二輪，約三小時後無果而散。這份協約適用於 Wolfsburg、漢諾威（Hannover）、Braunschweig、Salzgitter、Kassel、Emden、Zwickau、Chemnitz、德勒斯登（Dresden）等廠區<strong>約 12 萬名員工</strong>。IG Metall 談判代表 Thorsten Gröger 表示，很難想像協約委員會下週除了建議警告性罷工之外還會有別的結論；委員會訂 <strong>12 月 21 日</strong>開會，下一輪協商排在 <strong>2027 年 1 月 7 日</strong>。</p>
+<p><strong>雙方差多遠：</strong>IG Metall 要求加薪 5%、為期 12 個月；資方則要求 <strong>2027、2028 年零加薪</strong>、取消部分津貼、取消輪班人員的部分有薪休息，並讓目前每週 35 小時的工時可依產能調整。員工代表會主席 Daniela Cavallo 表示，資方首度表示即將停產的廠區「有可能繼續運作」算是正面訊號，但仍有許多問題懸而未決，她同時要求集團董事會人事調整。</p>
+<p><strong>為什麼 1 月是關鍵：</strong>福斯 9 月底宣布終止 13 份廠內協約中的 10 份（含總體勞動條件協約 Manteltarifvertrag），<strong>12 月 31 日失效</strong>。協約存續期間工會負有「和平義務」（Friedenspflicht）、不得罷工；這項義務年底結束後，<strong>IG Metall 1 月起即可依法發動警告性罷工</strong>。據報導，2030 年前不做經營性解僱的就業保障不受協約終止影響。</p>
+<p><strong>廠區前景：</strong>福斯董事會目前認為 <strong>Zwickau（約 8,000 人）、Emden、漢諾威</strong>等廠區在 2030 年代沒有具競爭力的後續車型。談判當天 Zwickau 場外示威，警方估計高峰約 1,800 人、IG Metall 稱約 4,000 人。這也是延續本站 W43（凍薪傳聞）、W47（開談）的後續；德國汽車業過去一年已流失大量職位，福斯的協約結果將是整個產業薪資走向的風向球。</p>
+<p><strong>觀察重點：</strong>警告性罷工通常是數小時的短暫停工，對一般消費者影響有限，但可能延誤新車交車。福斯員工若收到合意解約（Aufhebungsvertrag）提議，簽字前先確認對失業給付等待期（Sperrzeit）的影響。</p>
+<p class="post-sources">📚 來源：<a href="https://www.handelsblatt.com/politik/deutschland/zweite-verhandlungsrunde-vw-tarifstreit-ig-metall-droht-mit-warnstreiks-ab-januar/100277775.html" target="_blank" rel="noopener noreferrer">Handelsblatt：VW-Tarifstreit: IG Metall droht mit Warnstreiks ab Januar</a> · <a href="https://www.heise.de/news/Tarifstreit-bei-VW-Werke-auf-dem-Tisch-Warnstreiks-in-Sicht-11562361.html" target="_blank" rel="noopener noreferrer">heise：Tarifstreit bei VW: Werke auf dem Tisch, Warnstreiks in Sicht</a> · <a href="https://www.boersen-zeitung.de/unternehmen-branchen/fronten-in-volkswagen-tarifrunde-verhaertet" target="_blank" rel="noopener noreferrer">Börsen-Zeitung：Im Volkswagen-Tarifstreit verhärten sich die Fronten</a> · <a href="https://www.autohaus.de/nachrichten/autohandel/vw-und-ig-metall-tarifverhandlungen-in-zwickau-gehen-weiter-3956561" target="_blank" rel="noopener noreferrer">autohaus.de：VW-Tarifstreit</a></p>
+
+<img src="assets/images/2026/weekly/W51_圖卡4_賓士員工同意多工不加薪.png" alt="賓士Mercedes-Benz IG Metall會員2026年12月10日投票通過未來方案Zukunftspaket 每週工時從35小時延長到37.5小時 薪資不變 最長實施到2031年底 換取保留所有德國生產據點 承諾投資德國廠區逾70億歐元 2027年起削減協約特別給付Sonderzahlungen 杜塞道夫Düsseldorf Sprinter廠多數反對仍須適用 時薪等於降約6.7% 資方原要求40小時">
+<h3>賓士員工同意每週多工 2.5 小時、不加薪：換取德國廠區全數保留</h3>
+<p><strong>投票結果：</strong>賓士（Mercedes-Benz）、員工代表會與 IG Metall 談成的「<strong>未來方案</strong>」（Zukunftspaket），<strong>12 月 10 日</strong>獲 IG Metall 會員以多數投票通過：每週工時從 <strong>35 小時延長到 37.5 小時、薪資不變</strong>，措施有時限、<strong>最長實施到 2031 年底</strong>；另外 <strong>2027 年起</strong>，協約約定的特別給付（Sonderzahlungen）也將削減。作為交換，賓士承諾<strong>保留所有德國生產據點</strong>，並在德國廠區投資<strong>逾 70 億歐元</strong>。</p>
+<p><strong>怎麼走到這一步：</strong>本站 <a href="#nov9-15">W46</a> 報導過，賓士 11 月中宣布凍結在德國的後續投資，並評估「哪些廠可以不要」——組裝廠中 Sindelfingen、Rastatt 與不來梅（Bremen）都被點名。資方當時要求工時延長到 <strong>40 小時</strong>、薪資不變，換算時薪約降 12.5%。最後談成的 37.5 小時，時薪等於降約 <strong>6.7%</strong>；資方仍稱這只是讓德國廠區獲得投資的「絕對最低限度」。</p>
+<p><strong>投票爭議：</strong>整體雖然多數同意，但<strong>杜塞道夫（Düsseldorf）的 Sprinter 廠多數投反對票</strong>；由於方案依全體結果生效，當地員工仍須適用，引發不滿。</p>
+<p><strong>數據解讀：</strong>與同週的福斯對照，兩家走的是不同路線：福斯是協約到期、可能罷工，賓士則是用工時換保留廠區。對德國汽車業來說，「多工不加薪」不再是禁忌，接下來其他車廠與供應商的協商可能也會跟進類似要求。</p>
+<p class="post-sources">📚 來源：<a href="https://www.handelsblatt.com/unternehmen/industrie/tarifeinigung-bei-mercedes-kommt-375-stunden-woche-ohne-lohnausgleich/100275302.html" target="_blank" rel="noopener noreferrer">Handelsblatt：Bei Mercedes kommt 37,5-Stunden-Woche ohne Lohnausgleich</a> · <a href="https://www.berliner-zeitung.de/article/mercedes-beschaeftigte-stimmen-zukunftspaket-zu-10686996" target="_blank" rel="noopener noreferrer">柏林日報：Mercedes-Beschäftigte stimmen Zukunftspaket zu</a> · <a href="https://antenne.nrw/politik/mercedes-beschaeftigte-in-duesseldorf-muessen-laenger-arbeiten-obwohl-sie-dagegen-gestimmt-haben/" target="_blank" rel="noopener noreferrer">Antenne NRW：Beschäftigte in Düsseldorf müssen länger arbeiten</a> · <a href="https://www.heise.de/news/Mercedes-stoppt-Investitionen-in-Deutschland-und-prueft-Werksschliessungen-11523770.html" target="_blank" rel="noopener noreferrer">heise：Mercedes stoppt Investitionen in Deutschland und prüft Werksschließungen</a></p>
+
+<img src="assets/images/2026/weekly/W51_圖卡5_歐元新鈔印鳥類.png" alt="歐洲央行EZB 2026年12月14日選定新版歐元鈔票設計 主題河流與鳥類 設計H Atelier Goppel-Toperngpong 從7月公布的10款決選設計中選出 近1000萬民眾參與線上意見調查 正面為歐洲河流景觀與鳥類 5歐元紅翅旋壁雀 10歐元翠鳥 20歐元蜂虎 背面為歐盟機構建築 2030年代初發行 現行鈔票繼續有效並行流通">
+<h3>歐元新鈔設計出爐：正面印鳥類，2030 年代初發行</h3>
+<p><strong>選了哪一款：</strong>歐洲中央銀行（EZB／ECB）理事會 <strong>12 月 14 日</strong>選定下一代歐元鈔票採用「<strong>河流與鳥類：多元成就力量</strong>」（Flüsse und Vögel）主題的設計 H，由 <strong>Atelier Goppel-Toperngpong</strong> 設計，從歐盟公開競圖後 7 月公布的 <strong>10 款</strong>決選方案中脫穎而出。歐洲央行此前舉辦線上意見調查，<strong>近 1,000 萬人</strong>參與；央行表示這款設計在整個歐元區、各年齡層都獲得最正面的回饋。</p>
+<p><strong>長什麼樣：</strong>依各家報導，鈔票一面是歐洲的河流景觀與代表鳥類——例如 <strong>€5 是紅翅旋壁雀</strong>（Mauerläufer）、<strong>€10 是翠鳥</strong>（Eisvogel），流通量最大的 <strong>€20 是蜂虎</strong>（Bienenfresser）；另一面是歐盟機構的建築，€20 印的就是歐洲央行。現行兩代鈔票印的是想像中的建築風格（窗戶、拱門、橋樑），新鈔首度改用自然主題。</p>
+<p><strong>什麼時候換：</strong>接下來還要研發新的防偽特徵、大規模印刷測試，再進入量產，<strong>第一批新鈔預計 2030 年代初</strong>才會發行。歐洲央行強調，現行鈔票<strong>保值且與新鈔並行流通</strong>，不需要急著兌換。這將是 2002 年歐元現鈔問世以來的第三代鈔票，新鈔也要求更環保。</p>
+<p><strong>數據解讀：</strong>歐洲央行同時在推動數位歐元，但官方定位是與現金並存；新鈔設計定案，等於宣示紙鈔在 2030 年代之後仍會是歐元區的支付工具。</p>
+<p class="post-sources">📚 來源：<a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.de.html" target="_blank" rel="noopener noreferrer">歐洲央行新聞稿：EZB wählt Design der neuen Euro-Banknoten aus</a> · <a href="https://www.bundesbank.de/de/aufgaben/themen/ezb-waehlt-design-der-neuen-euro-banknoten-aus-856300" target="_blank" rel="noopener noreferrer">德國聯邦銀行：EZB wählt Design der neuen Euro-Banknoten aus</a> · <a href="https://www.zdfheute.de/wirtschaft/euro-banknoten-design-voegel-fluesse-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：Neue Euro-Scheine zeigen bald Vögel und Institutionen</a> · <a href="https://orf.at/stories/3451041/" target="_blank" rel="noopener noreferrer">ORF：Flüsse und Vögel: Neue Euro-Banknoten enthüllt</a></p>
+
+<img src="assets/images/2026/weekly/W51_圖卡6_口罩官司政府階段勝訴.png" alt="疫情口罩採購訴訟 聯邦最高法院BGH 2026年12月15日撤銷科隆高等法院OLG Köln 4件判聯邦政府付款的判決 發回重審 合約屬相對定期行為 逾交期衛生部可直接解約不必先給寬限期 貨品有瑕疵也不必付款 衛生部尚未支付口罩貨款約23億歐元 同類訴訟約90件 2020年開放供應商以每片FFP2 4.50歐元登記供貨 700多家得標 約57億片中只發出17億片 加計利息業者請求總額據報約38億歐元">
+<h3>疫情口罩官司：聯邦最高法院判政府階段勝訴，約 23 億歐元仍未定案</h3>
+<p><strong>判決內容：</strong><strong>聯邦最高法院</strong>（Bundesgerichtshof，BGH）<strong>12 月 15 日</strong>就 4 件指標案宣判，撤銷科隆高等法院（OLG Köln）先前判聯邦政府須付款的判決，發回重審。最高法院認定，這些口罩合約屬於「<strong>相對定期行為</strong>」（relatives Fixgeschäft）：既然雙方約定了交貨日，供應商逾期時，衛生部<strong>可以直接解約、不必先給寬限期</strong>；若貨品有瑕疵，政府也沒有付款義務。案號為 VIII ZR 131/24、152/24、36/25、313/25。</p>
+<p><strong>來龍去脈：</strong>2020 年疫情初期，時任衛生部長 Jens Spahn（CDU）主導以「開放採購」（Open-House-Verfahren）方式，讓業者以政府訂定的價格登記供貨——<strong>FFP2 口罩每片淨價 €4.50、醫用口罩 €0.60</strong>，沒有設定採購上限，<strong>700 多家供應商</strong>得標。審計人員指出，訂購的約 57 億片口罩中只發出 17 億片；衛生部以逾期或品質不符為由拒付的貨款約 <strong>23 億歐元</strong>，衛生部統計同類訴訟約 <strong>90 件</strong>、爭議金額約 26 億歐元，加計利息後業者請求總額據報約 38 億歐元。</p>
+<p><strong>還沒結束：</strong>科隆高等法院現在必須逐案重新審查解約是否有效、貨品是否確有瑕疵；若供應商仍有請求權，價格仍以原約定的 €4.50 計算。報導也提醒，政府或其委託人與個別業者之間的私下約定，可能已改變原本的合約條件，因此這次判決並不代表政府全面免責。據報衛生部至今已為這批官司支付約 1.1 億歐元的法律顧問費。</p>
+<p><strong>政策觀察：</strong>對納稅人來說，最壞情況是本金加利息逾 30 億歐元由聯邦預算支付；本次判決讓政府在其餘約 90 件同類案件中取得較有利的法律立場，但最終金額要等各案重審才會確定。</p>
+<p class="post-sources">📚 來源：<a href="https://www.zdfheute.de/politik/deutschland/corona-masken-haendler-bund-urteil-bgh-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：Corona-Masken: Erfolg für Bund vor dem Bundesgerichtshof</a> · <a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bund-erringt-etappensieg-beim-bgh-2026-12-15" target="_blank" rel="noopener noreferrer">beck-aktuell：Bund erringt Etappensieg beim BGH</a> · <a href="https://de.euronews.com/2026/12/15/bgh-entscheidet-heute-jens-spahns-milliardenschwere-maskenkaufe" target="_blank" rel="noopener noreferrer">euronews：BGH gibt Bund im Streit um Spahns Maskenkäufe vorerst recht</a> · <a href="https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101577840/corona-masken-gericht-faellt-urteil-im-milliardenstreit.html" target="_blank" rel="noopener noreferrer">t-online：Milliardenstreit um Corona-Masken</a></p>
+
+<hr>
+
+<h2 id="dec7-13">12月7日–13日：AfD 首度拿下邦總理、退休改革延到明年、Audi 再傳裁員</h2>
 <p>這週的頭條是政治史上的第一次：<strong>AfD 在薩克森-安哈特邦拿下邦總理</strong>，這是聯邦德國成立以來首位 AfD 籍的邦政府首長，「防火牆」（Brandmauer）之爭也隨之延燒到柏林。同一時間，聯邦執政聯盟內部的<strong>退休改革</strong>談判破局，原本總理 Merz 承諾耶誕節前送內閣的方案確定延到明年。汽車業方面，<strong>Audi</strong> 員工代表會披露資方要在德國再減最多 12,500 個職位並調降底薪；民生面則有<strong>德鐵 12 月 13 日換新時刻表</strong>，今年長途票價罕見不調漲。最後是一項影響所有申請案的行政改革：聯邦內閣通過草案，<strong>機關 3 個月未回覆就視同核准</strong>。</p>
 
 <img src="assets/images/2026/weekly/W50_圖卡1_AfD首度拿下邦總理.png" alt="2026年12月8日薩克森-安哈特邦Sachsen-Anhalt邦議會第二輪投票 AfD的Ulrich Siegmund以83席中的44票當選邦總理 過半門檻42票 AfD僅39席 第一輪41票差1票 BSW稱依原定立場棄權 多出的票是否來自CDU成為焦點 8名部長全為男性 該邦AfD被邦憲法保衛局列為確定右翼極端 百日計畫擬擴大遣返拘留 要求庇護申請者勞動 退出公共廣播邦際協約 Merz稱深刻的轉折仍書面祝賀 Söder懷疑CDU議員倒戈 CDU否認 Siegmund稱防火牆是幻想">
@@ -2438,7 +2500,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="nov30-dec6">11月30日–12月6日：油價 1 月起設上限（內閣 12/2 通過法案與行政命令，加油站每公升毛利上限 E10 12.2 ct、E5 15.3 ct、柴油 16.1 ct，先試行到 2027 年 3 月底，燃油減稅 12/31 到期）、個人養老帳戶 1 月上路（取代 Riester，國家每年基本補助最高 €540、每名子女最高 €300，Riester 新約只收到 12/31）、Ford 關閉科隆車廠（12/1 宣布 Niehl 廠 2028 年 6 月停產、約 2,300 個職位受影響，停產後 Ford 在德國不再生產轎車）、金屬業協約達成（11/26 Mannheim 試點協約：2027 年 5 月起加薪 2%、2028 年 4 月起再加 2.3%，一次性給付 €150–450，新設投資與就業協約、適用企業不得主動裁員）、11 月通膨降到 2.6%（聯邦統計局 11/30 初估，能源年增 9.6%、核心通膨 2.2%）</h2>
+<h2 id="nov30-dec6">11月30日–12月6日：油價 1 月起設上限、個人養老帳戶上路、Ford 關閉科隆車廠</h2>
 <p>這週的主軸是<strong>年底前後的荷包新制</strong>。燃油減稅 12 月 31 日到期，聯邦內閣 12 月 2 日接著通過<strong>油價上限</strong>的法案與行政命令，加油站每公升的毛利從 1 月起設有上限；同一天 1 月 1 日上路的還有取代 Riester 的<strong>個人養老帳戶</strong>，國家補助大幅提高，想簽舊制 Riester 的人只剩這個月。<strong>汽車與金屬業</strong>方面，Ford 12 月 1 日宣布 <strong>2028 年關閉科隆整車廠</strong>，德國從此再無 Ford 轎車生產線；IG Metall 與雇主則在上週四深夜達成試點協約，加薪 4.3% 換來「不主動裁員」的新型協約，本週一各區陸續跟進。最後是物價，聯邦統計局初估 <strong>11 月通膨降到 2.6%</strong>。</p>
 
 <img src="assets/images/2026/weekly/W49_圖卡1_油價一月起設上限.png" alt="聯邦內閣2026年12月2日通過油價上限法案Kraftstoffhöchstpreisgesetz與行政命令 2027年1月起加油站每公升毛利上限E10 12.2 ct E5 15.3 ct 柴油16.1 ct 草案原為15至20 ct 聯邦卡特爾署市場透明單位每個工作日以批發價加固定毛利加加值稅計算最高價 首批預計1月4日公布 先試行到2027年3月底 高速公路加油站不再豁免但依ZDF報導上限高35 ct 經濟研究所RWI估一般駕駛人每年只省10至15歐元 燃油減稅12月31日到期">
@@ -2486,7 +2548,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="nov23-29">11月23日–29日：冬季瓦斯費調漲（Verivox 11/21 統計 361 家基本供應業者 12 月至 2 月平均漲約 14%、約 190 萬個瓦斯取暖家庭受影響，電費也有 329 家平均漲 8%）、先買後付也算借貸（歐盟消費信貸新規 11/20 起適用，Klarna、PayPal 等分期與 €200 以下小額貸款須先審信用）、金屬業 50 萬人罷工後第四輪協商（11/25 起在 Mannheim 登場，工會要求 5%、資方提一次性給付加 1.3%，截稿時尚無結果）、家暴受害人數創新高（BKA 11/24 年度報告：2025 年 280,129 人、七成為女性，209 名女性與女孩死於家暴）、2027 年聯邦預算 5,559 億歐元創新高（Merz 11/25 總辯論辯護、核心預算新增借款約 1,230 億歐元，聯邦議院 11/27 表決通過）</h2>
+<h2 id="nov23-29">11月23日–29日：冬季瓦斯費調漲、先買後付要審信用、聯邦預算創新高</h2>
 <p>這週先看荷包：<strong>冬季的能源帳單</strong>開始落地。比價平台 Verivox 統計，全德已有 <strong>361 家瓦斯基本供應業者</strong>宣布 12 月至 2 月調漲、平均約 <strong>14%</strong>，本站 <a href="#oct19-25">W43</a> 報導過的漲價預估正式成真；同時，<strong>歐盟消費信貸新規</strong>在 11 月 20 日上路，「先買後付」（Buy now, pay later）等分期付款從此也要先審信用，剛好趕在 Black Friday 前生效。<strong>汽車與金屬業</strong>方面，IG Metall 三天全天罷工動員約 <strong>50 萬人</strong>後，勞資雙方 11 月 25 日在 Mannheim 展開第四輪協商。社會面，聯邦刑事警察局（BKA）在國際消除對婦女暴力日前夕公布，<strong>2025 年家暴受害人數再創新高</strong>。最後，聯邦議院本週進入預算週，<strong>2027 年聯邦預算</strong>以 5,609 億歐元創下紀錄，預定 11 月 27 日最終表決。</p>
 
 <img src="assets/images/2026/weekly/W48_圖卡1_冬季瓦斯費平均漲一成四.png" alt="比價平台Verivox 2026年11月21日統計 德國361家瓦斯基本供應業者Grundversorger宣布2026年12月至2027年2月調漲瓦斯費 平均漲幅約14% 約190萬個瓦斯取暖家庭受影響 電費329家基本供應業者平均漲8% 約370萬戶仍在電力基本供應 Verivox能源專家Thorsten Storck表示2026年3月伊朗戰爭後批發價飆漲現在才轉嫁 儲氣量偏低後續恐再漲 2027年電力稅降到0.1 ct/kWh每度約省2.3 ct 漲價時可行使特別解約權Sonderkündigungsrecht 基本供應可提前兩週解約">
@@ -2533,7 +2595,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="nov16-22">11月16日–22日：2027 年電力稅降到歐盟最低（執政聯盟 11/18 聯合委員會拍板，所有家庭與企業從 2.05 ct/kWh 降到 0.1 ct/kWh、先限 2027 年一年，以平均電價估算電費約少 6%、年用 4,000 度家庭估省約 €93，54 億歐元缺口由 EEG 帳戶支應；油價上限同步定在 2027 年 1 月 1 日起試行 3 個月）、無理由定期契約最長延到 4 年（內閣 11/18 通過勞動法套案，期限內可續約 6 次、只適用 2030 年底前簽訂的契約，年薪逾約 18 萬歐元者解僱保護放寬）、年金 2027 年 7 月估漲 4.1%（2026 年退休保險報告 11/18 過內閣，保費率 2027 年維持 18.6%、2028 年估升到 19.7–19.8%）、金屬業全天罷工開打而福斯 11/24 開談（ZF Koblenz 廠 11/19 夜班起停工 24 小時，福斯終止的 10 項企業協約 12/31 失效、涵蓋約 13 萬名員工）、政府要德鐵 2029 年準點率回到七成（交通部長 Bilger 11/18 提出路網公司 DB InfraGO 履約協議草案，10 月長途列車準點率僅 56.2%、主管獎金掛鉤 71 項指標）</h2>
+<h2 id="nov16-22">11月16日–22日：電力稅降到歐盟最低、定期契約最長延到 4 年、年金估漲 4.1%</h2>
 <p><em>編按：本期原訂 11 月 21 日發布，因技術性問題延至本週推出，造成不便敬請見諒。第四題的福斯與金屬業勞資協商已補上截至 11 月 25 日的最新進度。</em></p>
 <p>這週的焦點集中在 <strong>11 月 18 日</strong>這一天：執政的聯盟黨（CDU/CSU）與 SPD 高層在<strong>聯合委員會（Koalitionsausschuss）</strong>徹夜協商八小時以上，決定 2027 年把<strong>電力稅降到歐盟最低標準</strong>、所有家庭都適用，並敲定油價上限的上路日期；同一天上午，聯邦內閣也通過<strong>勞動法套案</strong>（無理由定期契約最長延到 4 年）與<strong>2026 年退休保險報告</strong>（年金明年 7 月估漲 4.1%）。<strong>汽車與金屬業</strong>方面，IG Metall 的 24 小時警告罷工從 11 月 19 日晚間正式開打，福斯（Volkswagen）企業協約的首輪談判則在 11 月 24 日登場（結果見第四題更新）。最後，交通部提出與德鐵路網公司的<strong>履約協議草案</strong>，要求 2029 年長途列車準點率回到七成。</p>
 
@@ -2583,7 +2645,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="nov9-15">11月9日–15日：政府經濟顧問建議取消「63 歲退休」（經濟專家委員會年度報告，同時把 2026 年成長預測從 0.5% 上修至 1.3%、2027 年 1.0%，並建議撤回母親年金擴大）、瓦斯費 2027 年 10 月起多收儲備附加費（國家天然氣戰略儲備 11/11 過內閣、儲備目標 24 TWh，一般家庭每年估多付約 €4–7）、車廠同步縮手（賓士 11/12 凍結所有在德新投資、不排除關閉兩座廠；福斯喊停 Wolfsburg「Gamechanger」計畫，10/23 再減 12,000 個職位、累計逾 47,000 個；Audi 啟動壞天氣條款重談未來協議；BMW 二度下修財測、自願離職方案提前關閉）、IG Metall 決議發動 24 小時警告罷工（總部 11/12 全票通過、2018 年以來首次，選定工廠 11/13 起投票）、國防軍性騷擾暗數研究（72% 女性軍人曾遭言語性騷擾、暗數為通報數 3–6 倍，國防部提出 34 項行動計畫）</h2>
+<h2 id="nov9-15">11月9日–15日：經濟顧問建議取消「63 歲退休」、瓦斯儲備附加費、車廠同步縮手</h2>
 <p>這週的重頭戲是聯邦政府的經濟顧問機構<strong>經濟專家委員會（Sachverständigenrat）</strong>11 月 11 日交給總理 Merz 的年度報告：經濟成長預測大幅上修，但委員會同時警告財政缺口，並把矛頭指向<strong>退休制度</strong>——建議取消「63 歲退休」、撤回母親年金擴大。<strong>荷包方面</strong>，內閣同一天通過<strong>國家天然氣戰略儲備</strong>的草案，2027 年 10 月起將向瓦斯用戶加收一筆小額附加費。<strong>汽車與金屬業</strong>則多線告急：賓士（Mercedes-Benz）宣布<strong>凍結所有在德新投資</strong>、不排除關廠，福斯（Volkswagen）喊停 Wolfsburg 總廠的現代化計畫，Audi 與 BMW 也同步撙節；金屬業工會 IG Metall 總部則在 11 月 12 日決議發動<strong>全天警告罷工</strong>，是 2018 年以來第一次。最後，國防部公布首份大規模<strong>暗數研究</strong>，國防軍內部性騷擾的規模遠超過通報數字。</p>
 
 <img src="assets/images/2026/weekly/W46_圖卡1_經濟顧問建議取消63歲退休.png" alt="德國經濟專家委員會Sachverständigenrat俗稱五賢人Wirtschaftsweise 2026年11月11日年度報告Jahresgutachten 2026/27 2026年經濟成長預測從0.5%上修至1.3% 2027年1.0%原0.8% 成長動能為出口與基礎建設氣候保護國防支出 建議取消63歲退休abschlagsfreie Rente für besonders langjährig Versicherte 撤回母親年金擴大Mütterrente III 聯邦與社會保險支出成長快於收入 總理Merz接受報告">
@@ -2631,7 +2693,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="nov2-8">11月2日–8日：住址登記全面上網（內閣 11/4 通過行政命令、預計 12/1 生效，所有登記機關須開放線上遷入與遷居登記，已接入約 3,800 個機關）、Schaeffler 再減 2,660 個職位並關閉德國四處據點（歐洲共減 3,460 個職位、原則上不做經營性解僱、2030 年起每年省 3 億歐元，董事會自減 10% 薪資）、油價上限法草案出爐（須連續三週高於其他歐盟國家平均 5 個百分點以上才啟動、每次最長 3 個月，DGB 與加油站業者同聲批評）、駕照改革通過（平均花費約 €3,400，理論課可線上、特殊路況課不再規定 12 趟、親友可陪練）、西巴爾幹工作名額減半（每年 5 萬降到 2.5 萬、2027 年起適用，營建業估少約 9,000 人）</h2>
+<h2 id="nov2-8">11月2日–8日：住址登記全面上網、Schaeffler 再裁員、駕照改革</h2>
 <p>這週有兩件和<strong>日常生活</strong>直接相關的行政改革：內閣 11 月 4 日通過命令，要求全國所有登記機關從 12 月起都得提供<strong>線上住址登記（Anmeldung）</strong>；聯邦議院則在 11 月 5 日通過<strong>駕照改革</strong>，目標是把平均約 €3,400 的考照費用壓下來。<strong>汽車產業</strong>再傳裁員：供應商 Schaeffler 11 月 3 日宣布在德國再減 2,660 個職位、關閉四處據點，而聯邦統計局數據顯示，汽車業就業已降到 2005 年有統計以來最低。<strong>荷包方面</strong>，經濟部的《燃料最高價格法》草案曝光，但啟動門檻之高讓工會與業者都質疑它「幾乎不會生效」；眼前更有感的反而是燃油稅減免 12 月底到期。最後，內閣也不顧經濟界、聯邦勞動署與七個邦反對，把西巴爾幹國家的工作名額砍半。</p>
 
 <img src="assets/images/2026/weekly/W45_圖卡1_住址登記全面上網.png" alt="德國住址登記全面上網 Elektronische Wohnsitzanmeldung 聯邦內閣2026年11月4日通過IT元件命令IT-Komponentenverordnung 預計12月1日生效 所有登記機關Meldebehörde須透過wohnsitzanmeldung.gov.de提供線上遷入與遷居登記 已接入約3800個登記機關 可服務約7420萬人 需BundID帳號與線上身分功能Online-Ausweis 系統由漢堡邦Hamburg開發 電子居留卡eAT 入住證明Wohnungsgeberbestätigung">
@@ -2674,7 +2736,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="oct26-nov1">10月26日–11月1日：十一月新制（11/1 起境外包裹每種商品加收 €2 處理費、11/20 起「先買後付」須審查信用、德鐵家庭票 €99.99 常態化、汽車保險 11/30 前送達解約）、金屬電機業 11/1 起可發動警告性罷工（資方首度出價 2028 年 7 月才調薪 1.3%、工會要求 5%）、賓士下修財測（第三季中國銷量年減 31%、轎車利潤率目標降到 2–3%）、德日聯合聲明重申台海和平穩定（Merz 訪新加坡、日本、南韓，Steinmeier 同週訪中）、景氣回溫（十月通膨降到 2.8%、第三季 GDP 季增 0.2%、ifo 景氣指數六連升到 90.2 點）、核廢料最終處置場候選範圍縮到國土 5% 以下（5 個邦完全出局）</h2>
+<h2 id="oct26-nov1">10月26日–11月1日：十一月新制、金屬業可發動警告罷工、賓士下修財測</h2>
 <p>這週先從<strong>荷包</strong>看起：11 月 1 日起，從歐盟以外寄來的小包裹在 €3 定額關稅之外，再加收一筆處理費；11 月 20 日起，Klarna、PayPal 這類「先買後付」也要先審查信用。<strong>汽車業</strong>同時有兩件事：金屬電機業的和平義務 10 月 31 日午夜到期，資方第一次出價被工會打回票，IG Metall 宣布 11 月 1 日凌晨起在全國各區發動警告性罷工；賓士則因中國銷量崩跌，下修全年財測。<strong>外交面</strong>，總理 Merz 本週出訪新加坡、日本與南韓，與日相高市早苗的聯合聲明寫進了台灣海峽的和平穩定；聯邦總統 Steinmeier 同一週在中國進行國事訪問，當面敦促習近平縮減對德貿易順差。<strong>經濟數據</strong>同步轉好：十月通膨初值降到 2.8%、第三季 GDP 季增 0.2%，ifo 企業景氣指數也連升第六個月。最後一則是核廢料最終處置場的候選範圍縮到國土 5% 以下。</p>
 
 <img src="assets/images/2026/weekly/W44_圖卡1_十一月新制包裹處理費.png" alt="德國2026年11月新制 11月1日起歐盟以外小包裹在3歐元定額關稅之外加收處理費Bearbeitungsgebühr約2歐元 由平台與進口商繳納 Temu Shein AliExpress 從台灣網購直寄德國同樣適用 11月20日起先買後付Buy now pay later Klarna PayPal與200歐元以下小額貸款納入消費信貸法須審查信用Kreditwürdigkeitsprüfung 德鐵DB家庭票Familienticket 11月1日起常態化 最多5人IC ICE來回含座位預訂99.99歐元 單程59.99歐元 汽車保險Kfz-Versicherung換約解約信須11月30日前送達">
@@ -2731,7 +2793,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="oct19-25">10月19日–25日：週日凌晨調回冬令時間（10/25 凌晨 3:00 撥回 2:00、台德時差變 7 小時）、明年瓦斯費恐漲 10–20%（九月生產者物價年增 6.7% 為 2023 年 3 月以來最大、能源年增 14.9%）、柏林擬將大房東約 16 萬戶住宅收歸公有（SPD、綠黨 10/19 同意與左翼黨組閣談判，補償金上限 160 億歐元）、福斯傳凍薪到 2030 年（《南德日報》披露、工會證實、公司不評論）、Bosch 汽車事業拆成子公司（約 6.25 萬名在德員工移轉、不另外裁員）、45 年免扣減退休的育兒照護年資恐不再採計（聯盟黨構想、SPD 反對）、菸稅漲價法因財政部疏失 10/21 提前生效、投資高峰會企業承諾約 2,300 億歐元</h2>
+<h2 id="oct19-25">10月19日–25日：調回冬令時間、明年瓦斯費恐漲、柏林擬將大房東住宅收歸公有</h2>
 <p>週末先提醒：<strong>本週日（10/25）凌晨 3:00 時鐘撥回 2:00</strong>，回到冬令時間，台德時差變成 7 小時。再來看帳單。<strong>能源面</strong>，聯邦統計局 10 月 20 日公布九月生產者物價年增 6.7%，能源成本仍在往下游轉嫁，比價平台 Verivox 預估明年 1 月起瓦斯費依方案上漲一到兩成。<strong>住房面</strong>，柏林邦的 SPD 與綠黨週一同意和左翼黨展開組閣談判，三黨的試探性會談文件寫進了把大型住宅企業約 16 萬戶收歸公有的計畫。<strong>汽車業</strong>，福斯被披露董事會要求全球凍薪到 2030 年，Bosch 宣布把德國的汽車事業拆成子公司、約 6.25 萬人移轉，金屬電機業的薪資談判也即將進入可罷工階段。<strong>退休面</strong>，「63 歲退休」的存廢出現新的妥協構想：制度保留，但育兒與照護期間可能不再算進 45 年。另外兩則：菸稅調漲法因條文疏失意外提前生效，以及總理 Merz 在柏林舉辦的投資高峰會。</p>
 
 <img src="assets/images/2026/weekly/W43_圖卡1_週日調回冬令時間.png" alt="德國2026年10月25日週日凌晨3點撥回2點 結束夏令時間Sommerzeit 恢復冬令時間標準時間MEZ 多睡一小時 台德時差從6小時變7小時 手機電腦自動調整 烤箱車用時鐘舊式鬧鐘手動撥慢 德國1916年一戰首度實施 1950至1979年停用 1980年石油危機與東德同步恢復 歐盟1996年統一日期 2018年歐盟意見調查460萬份回覆84%贊成廢除 歐洲議會2019年通過 成員國理事會至今無共識 台灣日光節約時間最後一次1979年">
@@ -2801,7 +2863,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="oct12-18">10月12日–18日：健保附加保費 2027 年預估維持 2.9%（健保估算小組 10/14 公布，但各公司實際平均已達 3.13%）、早鳥退休金 10/16 三讀通過（每月替孩子存 €10）、含糖飲料稅 10/14 過內閣（每公升 26／32 歐分、2027 年 7 月 1 日上路、稅收用於穩定健保）、BMW 自願離職方案開跑（2027 年底前全球縮約 8,000 個職位，賓士傳 12 月重啟第二輪、福斯終止十份團體協約）、北溪管線爆炸案 10/14 在漢堡開審、聯邦國防軍衛勤團 10 人涉毒品與性不當行為遭調查</h2>
+<h2 id="oct12-18">10月12日–18日：健保附加保費預估持平、早鳥退休金三讀、含糖飲料稅定案</h2>
 <p>這一週從荷包與家庭開始。<strong>健保面</strong>，負責預估法定健保收支的估算小組 10 月 14 日公布：2027 年平均附加保費可望維持 2.9%——但這只是計算值，各健保公司實際收的平均早已超過 3%。<strong>家庭面</strong>，國家每月替孩子存 €10 的早鳥退休金週五在聯邦議院三讀通過。<strong>物價面</strong>，內閣通過含糖飲料稅草案，稅收正是要拿來穩定健保保費；菸稅調漲也在同週過關。<strong>汽車業</strong>，BMW 的自願離職方案正式開跑，大批員工同時登入查看條件，內部系統一度塞爆；賓士與福斯也各有動作，德法則聯手要放寬 2035 年燃油車禁售。<strong>司法面</strong>，全球第一宗北溪管線破壞案在漢堡開審。最後是<strong>國防</strong>：聯邦國防軍一支衛勤部隊傳出毒品與性不當行為指控，國防部長 Pistorius 承諾徹查。</p>
 
 <img src="assets/images/2026/weekly/W42_圖卡1_健保附加保費持平.png" alt="德國法定健保GKV 2027年平均附加保費Zusatzbeitrag預估維持2.9% 健保估算小組Schätzerkreis 2026年10月14日公布 聯邦衛生部11月1日前正式公告 健康基金收入預估增2.7% 支出增2.2% 衛生部長Linnemann 保費穩定法最多減輕150億歐元 各健保公司實際平均3.13% vdek會長Elsner 特別終止權Sonderkündigungsrecht">
@@ -2859,7 +2921,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="oct5-11">10月5日–11日：D-Ticket 2027 年起每月 €66.80而既有訂閱可能需主動同意、Porsche 10/7 公布轉型計畫而中期人力再縮 25%（Cariad 傳裁約 1,000 個職位、Breyden 年底關閉梅克倫堡-佛波門邦（Mecklenburg-Vorpommern）鑄鐵廠）、2027 年輸電網費平均漲 24% 但雙人家庭每年約多付 €7、前聯邦情報局長 Hanning 涉諜被捕羈押、AfD 首度拿下邦議會議長（薩克森-安哈特邦〔Sachsen-Anhalt〕Rausch 48 票）、政府秋季預測上修今年成長到 1.3% 而八月工業訂單月減 10.6%</h2>
+<h2 id="oct5-11">10月5日–11日：D-Ticket 漲到 €66.80、Porsche 再縮編、電網費回升</h2>
 <p>這一週從荷包開始，最後落在政治與景氣。<strong>交通月票</strong>：各邦交通部長會議 9 月 30 日拍板，Deutschland-Ticket 明年起每月 €66.80，既有訂閱者還得留意業者寄來的同意信。<strong>汽車業再傳壞消息</strong>：保時捷（Porsche）10 月 7 日公布新策略，中期人力要再縮四分之一；福斯軟體子公司 Cariad 與一家東德鑄鐵廠也接連傳出裁員、關廠。<strong>帳單面</strong>，四家輸電網營運商公布 2027 年暫定網路費，平均漲 24%，但換算到家庭電費每年只多幾歐元；真正痛的是燒油暖氣。<strong>國安面</strong>，前聯邦情報局（BND）局長 August Hanning 涉嫌間諜罪被捕，震撼柏林政壇。<strong>政治面</strong>，AfD 在薩克森-安哈特邦首度拿下邦議會議長，而且靠的是其他黨團的票。最後是<strong>景氣</strong>：政府正式公布的秋季預測上修成長，但八月工業訂單一個月掉了一成。</p>
 
 <img src="assets/images/2026/weekly/W41_圖卡1_D-Ticket2027漲價.png" alt="Deutschland-Ticket德國交通月票 2027年1月1日起每月66.80歐元 現行63歐元 每月多3.80歐元 各邦交通部長會議VMK 2026年9月30日拍板 首次依成本指數調價 人事成本55% 能源20% 其他25% Jobticket 63.46歐元 學生票Deutschland-Semesterticket 40.08歐元 現行37.80歐元 柏林S-Bahn既有訂閱需主動同意 不回覆自動終止 每月10日前取消">
@@ -2912,7 +2974,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="sep28-oct4">9月28日–10月4日：九月通膨初估 3.3% 創 2023 年底以來新高（能源年增 14.9%）、護理保險改革 9/30 過內閣而無子女附加費升到 0.9%、柏林–漢諾威高鐵 10/2 起整修 14 個月而 ICE 多繞 60–80 分鐘、Bosch 紐倫堡廠 2029 年底前裁減約 900 個職位（全廠一半）、九月失業 299.4 萬人而秋季回溫乏力、內閣通過加重攻擊列車長與醫護人員刑罰草案</h2>
+<h2 id="sep28-oct4">9月28日–10月4日：九月通膨 3.3%、護理保險改革過內閣、柏林–漢諾威高鐵整修</h2>
 <p>這一週的主軸是「錢從哪裡來、又流到哪裡去」。<strong>9 月 30 日同一天，聯邦統計局公布九月通膨初估升到 3.3%</strong>，是 2023 年 12 月以來最高，推手幾乎全是能源；<strong>同一天內閣通過護理保險改革（PNOG）</strong>，一般費率不動，但無子女者與依附投保的配偶要多付、照護等級 1 的給付被刪。交通面，<strong>柏林–漢諾威高鐵 10 月 2 日起整修 14 個月</strong>，年底前 ICE 繞道、每趟多 60–80 分鐘。產業面，<strong>Bosch 9 月 28 日宣布紐倫堡廠 2029 年底前裁減約 900 個職位</strong>，等於全廠一半；勞動市場則交出「數字跌破 300 萬、但扣除季節因素其實變差」的成績單。最後是治安與法制：內閣通過加重攻擊列車長、醫護與救援人員刑罰的草案，導火線是今年 2 月一名列車長遭攻擊身亡。</p>
 
 <img src="assets/images/2026/weekly/W40_圖卡1_九月通膨三點三.png" alt="德國2026年9月通膨率初估3.3% 為2023年12月以來最高 聯邦統計局Destatis 9月30日公布 八月為2.9% 能源價格年增14.9% 七月8.3%八月10.5% 食品僅漲0.4% 核心通膨2.4%與七八月持平 物價月增0.6% 燃油稅10月1日起每公升調降約17分 經濟學家預估十月可能回到3%以下 Commerzbank首席經濟學家Krämer警告通膨正在固著">
@@ -2967,7 +3029,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="sep21-27">9月21日–27日：燃油稅 9/25 完成立法而 10/1 起每公升調降 14.04 分（含加值稅約 17 分、只到年底）、9/20 雙邦開票左翼黨首度拿下柏林而 CDU 史上第一次掉出邦議會、2027 年健保投保上限每月調高 €562.50、住房補貼 2027 年暖氣費補助砍半而各邦有意見卻未擋下、IG Metall 全國行動日 17.5 萬人上街反對裁員、內閣通過社會給付濫用十點計畫</h2>
+<h2 id="sep21-27">9月21日–27日：燃油稅調降、柏林選舉左翼黨勝出、健保投保上限調高</h2>
 <p>這一週有兩條主線。第一條在加油站：<strong>聯邦與各邦 9 月 18 日談定、內閣 9 月 22 日通過，9 月 25 日聯邦議院與聯邦參議院同日完成立法：汽油與柴油的能源稅每公升調降 14.04 分</strong>，加上連動的加值稅，理論上每公升便宜約 17 分，<strong>適用期間只有 10 月 1 日到 12 月 31 日</strong>——這是今年第二次，五、六月才剛做過一輪。第二條在開票所：<strong>9 月 20 日柏林邦（Berlin）與梅克倫堡-佛波門邦（Mecklenburg-Vorpommern）同日改選</strong>，結果比上一期的民調更劇烈——<strong>左翼黨（Die Linke）以 25.7% 首度在柏林拿下第一大黨</strong>，而<strong>CDU 在梅克倫堡-佛波門邦只得到 4.9%，成為聯邦德國史上第一次有 CDU 進不了邦議會的邦</strong>。荷包上還有一件事要先知道：<strong>聯邦勞動部 9 月 21 日提出的 2027 年社會保險計算基準草案，把法定健保與長照的投保薪資上限一口氣調高 9.7%</strong>，月薪跨過門檻的人明年會多繳。同一天的聯邦參議院還處理了另一件攸關家計的事：<strong>住房補貼（Wohngeld）改革草案要把單人家庭的暖氣費補助自每月 €96 砍到 €48</strong>，各邦提出意見書批評卻沒有擋下。產業面，<strong>IG Metall 9 月 21 日發動全國行動日，約 17.5 萬名汽車業員工在全德約 280 個地點上街</strong>，這是十月薪資談判的前哨戰。最後是制度面：<strong>內閣 9 月 23 日通過打擊社會給付濫用的十點計畫</strong>，其中「歐盟公民須合法居留滿 5 年才能領基礎保障」一條，已經引來福利團體的質疑。</p>
 
 <img src="assets/images/2026/weekly/W39_圖卡1_燃油稅調降十七分.png" alt="德國燃油稅2026年10月1日起每公升調降14分 內閣9月22日通過草案 含加值稅約降17分 適用10月1日至12月31日 減稅規模約25億歐元 聯邦與各邦各半 聯邦參議院Bundesrat預定9月25日表決 加滿50公升最多省8.50歐元 聯邦卡特爾署統計上次減稅柴油16.7分中只有13.8分82.6%到消費者身上">
@@ -3039,7 +3101,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="sep14-20">9月14日–20日：汽油創史上新高而柴油逼近紀錄、儲氣量只有五成五供暖季就要到、9/20 雙邦改選柏林四黨難分高下、福斯十萬個職位的來龍去脈、380 萬人繳不出水電瓦斯帳單、組織犯罪上遊戲平台吸收未成年人、內閣通過反恐十點計畫</h2>
+<h2 id="sep14-20">9月14日–20日：汽油創史上新高、儲氣量只有五成五、9/20 兩場邦選舉</h2>
 <p>這一週的德國，多數大事都連到同一條線上：<strong>能源價格</strong>。週一 ADAC 公布的全國日均價顯示，<strong>Super E10 每公升 €2.273，寫下史上最高紀錄；柴油 €2.404，距離四月的紀錄只差 4.3 分</strong>——推手是 9 月 11 日沙烏地阿拉伯橫貫東西的輸油管遭無人機攻擊後關閉。同一週，<strong>德國儲氣設施的填充率只有 55.93%，比去年同一天少了 19.47 個百分點</strong>，聯邦網路管理局承認 11 月 1 日達 80% 的法定目標已經不可能達成。政治行事曆上，<strong>9 月 20 日柏林邦與梅克倫堡-佛波門邦同日改選議會</strong>，柏林邦四黨的差距落在民調誤差範圍內。產業面補上一則上一期未及處理的大事：<strong>福斯（Volkswagen）監事會 9 月 3 日通過「未來計畫」，到 2030 年底前全集團減少約 10 萬個職位</strong>——這個數字怎麼來的、實際會裁多少，本期完整拆解。價格壓力落到家計上是什麼樣子，聯邦統計局 9 月 14 日的數字給了答案：<strong>380 萬人住在未能如期繳清水電瓦斯帳單的家庭裡</strong>。另外兩則與治安、法制有關：<strong>9 月 15 日公布的 2025 年組織犯罪態勢報告</strong>指出犯罪集團正透過遊戲平台與通訊軟體吸收未成年人；<strong>9 月 16 日內閣通過反恐十點計畫</strong>，把持刀重傷害的最低刑期訂在 1 年，並擴大電子腳鐐與連線資料的使用。</p>
 
 <img src="assets/images/2026/weekly/W38_圖卡1_汽油創史上新高.png" alt="德國汽油價格2026年9月創史上新高 ADAC全國日均價Super E10每公升2.273歐元 柴油2.404歐元距四月紀錄4.3分 沙烏地阿拉伯東西向輸油管9月11日遭無人機攻擊關閉 布蘭特原油9月15日收108.75美元 加油站利益協會TIV警告每公升3歐元 綠黨Grüne要求超額利潤稅與250歐元能源補貼 Thorsten Frei CDU主張降加值稅">
@@ -3122,7 +3184,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="sep7-13">9月7日–13日：德國月票 2027 年票價 9 月底揭曉試算落在 66 至 67 歐元、9/20 柏林邦與梅克倫堡-佛波門邦同日改選且柏林邦 SPD 首席候選人選前遭搜索、歐洲央行今年二度升息存款利率升到 2.50%、PISA 學力調查德國三科同創新低而台灣三科前四、預算週 2027 年支出 5,554 億歐元、阿聯首度國事訪問加碼投資 400 億歐元</h2>
+<h2 id="sep7-13">9月7日–13日：D-Ticket 2027 票價將揭曉、歐洲央行再升息、PISA 德國創新低</h2>
 <p>這一週最貼身的兩件事，一件在通勤卡上，一件在房貸和存摺上。<strong>Deutschlandticket（德國全境交通月票）2027 年的價格最遲要在 9 月 30 日公布</strong>——2027 年起票價不再由政治協商拍板，改依成本指數自動計算，外界試算落在 <strong>66.40 至 66.80 歐元</strong>之間。而在 9 月 10 日，<strong>歐洲央行（EZB）宣布今年第二次升息，三項政策利率各調高 1 碼，存款機制利率自 2.25% 升到 2.50%，9 月 16 日生效</strong>，理由是歐元區通膨率仍高達 3.3%。政治行事曆則進入倒數：<strong>9 月 20 日柏林邦（Berlin）與梅克倫堡-佛波門邦（Mecklenburg-Vorpommern）同日改選議會</strong>，柏林邦四黨民調咬在 13 到 20 個百分點之間難分高下，而<strong>選前十一天，檢調搜索了柏林邦 SPD 首席候選人 Steffen Krach 的住處與黨部</strong>。教育面，<strong>9 月 8 日 OECD 公布 PISA 2025 調查結果，德國 15 歲學生在閱讀、數學、科學三個領域同時寫下 2000 年開辦以來的最低分</strong>；同一份調查裡，<strong>台灣的數學與科學並列全球第 4、閱讀升到第 3，且皆為歷屆最佳</strong>。聯邦議院這一週是預算週：<strong>9 月 8 日財政部長 Klingbeil 提出 2027 年聯邦預算案，支出 5,554 億歐元，國防核心預算增至 1,097 億歐元、比今年多三分之一</strong>。外交上有一場罕見的高規格接待：<strong>9 月 10 日，阿拉伯聯合大公國總統 Mohammed bin Zayed 首度對德國進行國事訪問，宣布在既有基礎上加碼投資 400 億歐元</strong>，核心是規劃中總容量約 1 GW 的 AI 資料中心。</p>
 
 <img src="assets/images/2026/weekly/W37_圖卡1_德國月票2027漲價.png" alt="Deutschlandticket德國交通月票2027年價格9月30日前公布 現行63歐元 成本指數人事55%能源20%其他25% 德國環境救助協會DUH試算66.40歐元 WDR試算66.80歐元年漲6.1% VCD與VdK要求29歐元社會票">
@@ -3186,7 +3248,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="aug31-sep6">8月31日–9月6日：薩克森-安哈特邦變天 AfD 得票 44% 而 CDU 腰斬至 17.5%、內閣通過所得稅改革一年減稅百億歐元、租金報告全德缺 140 萬戶、八月通膨 2.9% 能源獨漲一成、電網連環破壞三邦遇襲嫌犯在逃、外國專業資格承認創新高</h2>
+<h2 id="aug31-sep6">8月31日–9月6日：薩克森-安哈特邦 AfD 大勝、所得稅改革過內閣、全德缺 140 萬戶住宅</h2>
 <p>這一週以一場改寫東部政治版圖的邦選舉作結。<strong>9 月 6 日，薩克森-安哈特邦（Sachsen-Anhalt）改選邦議會，開票夜推估值為 AfD 約 44%、執政的 CDU 崩跌至 17.5%，投票率自上屆的 60.3% 飆升到約 77%</strong>——AfD 較 2021 年增加逾 23 個百分點，但仍未取得絕對多數，組閣前景高度不確定。政策面最重的一件事在內閣會議桌上：<strong>9 月 2 日，聯邦內閣通過《2027 所得稅改革法》草案，2027 與 2028 分兩階段生效，到 2028 年全年減稅規模約 100 億歐元</strong>，基本免稅額與兒童津貼同步調高，而 28 萬歐元以上的高所得則新增一級 47% 稅率。租屋市場則收到一份警訊：<strong>德國租客協會 9 月 1 日發表《2026 租金報告》，每兩名租客就有一人擔心一旦得搬家便找不到負擔得起的房，全德住宅短缺約 140 萬戶</strong>。物價方面，<strong>聯邦統計局 8 月 29 日速報，8 月消費者物價年增 2.9%，其中能源獨漲 10.5%，食品幾乎持平</strong>。另一條線索則在一週之內完全改變了定性：<strong>9 月 1 日起，布蘭登堡邦（Brandenburg）、北萊茵-西發利亞邦（Nordrhein-Westfalen）與薩克森邦（Sachsen）的電網設施接連遇襲，一度使五個褐煤發電機組離線；認犯信經查為真，聯邦內政部長 Dobrindt 將其定性為單一行為人的「氣候恐怖主義」，48 歲嫌犯迄今在逃</strong>。本週另附一則歷史對照：<strong>全德第一個納粹黨主政的邦政府，1932 年正誕生在今薩克森-安哈特邦境內的安哈特（Anhalt）</strong>——本文一併整理當年的來龍去脈、今年 7 月 4 日那個「剛好一百年」的黨代會巧合，以及史學界對這類類比的但書。與在德工作的外國人最直接相關的是一份統計：<strong>2025 年共 86,600 件外國專業資格獲得承認、創下新高，但成長率已從前兩年的兩成以上降到一成</strong>。</p>
 
 <img src="assets/images/2026/weekly/W36_圖卡1_薩克森安哈特邦選舉結果.png" alt="薩克森-安哈特邦2026年9月6日邦議會選舉結果 AfD 44% CDU 17.5% 投票率77% Ulrich Siegmund Sven Schulze Chrupalla Weidel 不相容決議">
@@ -3275,7 +3337,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="aug24-30">8月24日–30日：VW 撙節案點名四廠、柏林市府遭駭 5 萬戶住房補貼卡關、俄國七成加油站沒油而 CIA 密訪莫斯科、九月新制報稅諮詢門檻取消、內閣閉門會議談成長而 ifo 指數四連升、87% 企業遇襲損失逾 2,110 億歐元</h2>
+<h2 id="aug24-30">8月24日–30日：VW 撙節點名四廠、柏林市府遭駭、九月新制</h2>
 <p>這一週德國的主軸是「工作與錢」。最重的一記落在 Wolfsburg：<strong>8 月 25 日，福斯汽車（Volkswagen，VW）集團執行長 Oliver Blume 在總廠的特別廠務會議上，點名 Emden、Zwickau、Hannover 三座 VW 廠與 Audi 的 Neckarsulm 廠「在 2030 年代沒有具競爭力的人力配置」</strong>，逾 1 萬名員工以噓聲、標語與布條回應，職工代表會與 IG Metall 當場表態反對。第二件事發生在柏林：<strong>8 月 14 日起遭駭而被迫與邦網路隔離的兩個邦級部門，讓逾 5 萬戶的住房補貼（Wohngeld）撥款陷入不確定</strong>，而參議院對「有沒有個資外流」的說法在一週內出現轉折。第三件事在德國以外，但每次加油都會碰到：<strong>烏克蘭以無人機持續重擊俄羅斯煉油廠，8 月中俄國僅剩 28.1% 的加油站買得到汽柴油，同一週美國中央情報局局長 John Ratcliffe 未經預告飛抵莫斯科會談</strong>，精煉產品吃緊也把德國的柴油價格一路推高。此外還有下個月的規則變動：<strong>9 月 1 日起薪資稅務協會（Lohnsteuerhilfeverein）替有租賃收入的會員報稅不再受收入上限限制</strong>，9 月 27 日起歐盟的環保廣告新規上路，車站禁酒也開始分批生效。政策場與數據場則是這一週少見的好消息：<strong>內閣 8 月 25 至 26 日在布蘭登堡邦（Brandenburg）Neuhardenberg 宮開閉門會議談競爭力與工業 AI，同一天 ifo 景氣指數自 86.7 升至 88.8 點、連續第四個月上升</strong>。最後是一份把風險量化的報告：<strong>Bitkom 與聯邦憲法保護局 8 月 26 日公布《經濟保護報告 2026》，87% 的受訪企業在過去 12 個月遭竊取、間諜或破壞，可量化損失介於 2,110 億至 2,708 億歐元</strong>。</p>
 
 <img src="assets/images/2026/weekly/W35_圖卡1_VW撙節案四廠被點名.png" alt="福斯汽車VW撙節案 2026年8月25日 Wolfsburg特別廠務會議 逾1萬名員工噓聲 Emden Zwickau Hannover Neckarsulm四廠人力不具競爭力 Blume Cavallo IG Metall">
@@ -3332,7 +3394,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="aug17-20">8月17日–20日：建照回升 15.1% 租金卻照漲 3.2%、龍捲風掃過三邦 1 死多傷而氣象局沒發警報、許特根森林大火燒掉 300 公頃創該邦紀錄、第二季就業年減 21.2 萬服務業首見明顯下滑、高溫防護入基本法民調 65% 贊成、太陽能提前兩年達標 128 GWp、三種社會給付併成一種的 ifo 方案、俄羅斯「拋棄式特務」貨運破壞案宣判</h2>
+<h2 id="aug17-20">8月17日–20日：建照回升但租金照漲、龍捲風掃過三邦、許特根森林大火</h2>
 <p>這一週德國的新聞被兩股力量拉扯：一邊是打在荷包上的統計數字，另一邊是這個夏天持續加碼的極端天氣。<strong>聯邦統計局 8 月 18 日一口氣公布兩組關鍵數據</strong>：住宅建照核發連月回升、上半年累計 <strong>12.63 萬戶、年增 15.1%</strong>，看似住房荒要鬆動了，但同一週的租金統計顯示<strong>第二季新租約租金仍年增 3.2%</strong>——核准與完工之間差著好幾年，租屋族短期內不會有感。第二組數字是就業：<strong>第二季就業人數 4,570 萬人、較去年同季少 21.2 萬人</strong>，其中<strong>服務業出現新冠疫情以來首次明顯下降</strong>，這是德國勞動市場一個值得警覺的轉折。天氣則在週三給了最直接的一擊：<strong>8 月 19 日下午起，強雷暴與至少兩處經確認的龍捲風掃過萊茵蘭-普法茲、黑森與布蘭登堡三個邦，造成 1 死多人受傷</strong>，而德國氣象局事前並未發布警報；隔天，<strong>燒了一週、過火約 300 公頃的許特根森林大火宣布撲滅</strong>，那是北萊茵-西發利亞邦有統計以來最大的一場森林火災。政策場同樣圍著氣候打轉——<strong>高溫防護要不要寫進基本法</strong>成為本週的政治攻防焦點，民調顯示 65% 民眾贊成、但聯盟黨明確踩煞車；能源端則傳來難得的好消息，<strong>全德光電裝置容量突破 128 GWp，比法定目標提前兩年達標</strong>，只是業界同時警告下一階段的擴建可能轉折向下。此外還有 ifo 經濟研究所受託提出的社會給付整併方案，以及週一斯圖加特高等邦法院就俄羅斯情報機關在德國貨運鏈布局的破壞案作出的判決。</p>
 
 <img src="assets/images/2026/weekly/W34_圖卡1_建照回升與租金.png" alt="德國住宅建照 2026年6月 核准21600戶 年增13.8% 上半年12.63萬戶 新租約租金年增3.2% 住房缺口">
@@ -3402,7 +3464,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="aug10-14">8月10日–14日：柴油重回 €2.20 三股推力齊發、國家替孩子每月存 €10 的早鳥退休金、RKI 今夏高溫致死 1.25 萬人創 1992 年以來新高、「陪同飲酒」走入歷史一律 16 歲起、乾旱燒掉收成穀物年減 5.6%、情報機關擴權草案逾 700 頁</h2>
+<h2 id="aug10-14">8月10日–14日：柴油重回 €2.20、早鳥退休金、今夏高溫致死 1.25 萬人</h2>
 <p>本週最有感的一則不在議會，而在加油站：<strong>柴油全國均價 8 月 11 日回到 €2.20</strong>，五、六月的能源稅減免退場、煉油廠遇襲推升原油、萊茵河低水位墊高運費，三股推力同時發力。接著才是政策場——<strong>國家要開始替每個孩子存退休金</strong>——聯邦內閣 8 月 12 日通過「早鳥退休金」草案，孩子滿 6 歲起每月入帳 €10。接著是這個夏天開出的兩張帳單：<strong>羅伯特科赫研究所把今夏的高溫死亡人數上修到 1.25 萬人</strong>，創 1992 年開始統計以來最致命的紀錄；而上週我們報導過的乾旱（萊茵河水位跌破歷史低點），這週交出了農業版的數字——<strong>全年穀物產量年減 5.6%</strong>。另外兩則是規則的改變：<strong>青少年在餐廳喝啤酒的年齡下限拉回 16 歲</strong>，以及<strong>情報機關拿到史上最大幅度的擴權</strong>。後面這三案（早鳥退休金、青少年保護、情報機關法）其實同出於 <strong>8 月 12 日的第 55 次內閣會議</strong>——一天之內送出三個方向完全不同、卻都打到一般家庭生活的法案；三案的共同點是，內閣通過只是起點，全都還要送<strong>聯邦議院（Bundestag）</strong>審議，秋季會期才是真正的攻防場。</p>
 
 <img src="assets/images/2026/weekly/W33_圖卡1_油價上漲原因.png" alt="德國油價 2026年8月 柴油重回2.20歐元 能源稅減免退場 原油逼近90美元 萊茵河低水位 12點規則">
@@ -3442,7 +3504,7 @@ const POSTS = [
 <h3>情報機關擴權法案闖關內閣：逾 700 頁草案要把 BND 變成「真正的情報機關」</h3>
 <p>同一場內閣會議通過的另一個重量級法案，來自內政部長 <strong>Alexander Dobrindt（CSU）</strong>：一份<strong>篇幅超過 700 頁</strong>的<strong>情報機關法（Nachrichtendienstrecht）改革包裹</strong>，被主管機關明白定調為要讓<strong>聯邦情報局（BND）與聯邦憲法保衛局（Bundesamt für Verfassungsschutz）成為「真正的情報機關」</strong>。<strong>最大的斷點：從「看」變成「做」</strong>。現行體制下，德國情報機關的工作原則上止於<strong>蒐集、儲存與分析</strong>；新草案<strong>首度允許它們「主動作為」（operativ tätig werden）</strong>——最具體的例子是，<strong>BND 可以在對方進行中的網路攻擊或所謂假訊息行動期間，直接操控境外的資訊系統</strong>加以反制。這等於把「情報蒐集機關」往「網路防衛行動者」的角色推。<strong>其他新增手段</strong>：更全面的資料蒐集、儲存與<strong>自動化評估</strong>；<strong>擴大線上搜索（Online-Durchsuchung）</strong>；<strong>生物特徵比對</strong>；<strong>運用人工智慧分析</strong>；<strong>在終端裝置上直接攔截加密通訊</strong>（即所謂來源端通訊監察，能繞過端對端加密）。爭議最大的一項是：<strong>憲法保衛局人員在例外情況下可以進入住宅</strong>，以排除據稱具危險性的物品。<strong>為什麼德國對這件事特別敏感</strong>：德國在納粹蓋世太保與東德國家安全部（Stasi）兩段歷史之後，長期奉行<strong>警察與情報機關分立原則（Trennungsgebot）</strong>——情報機關可以蒐集情報，但不能像警察一樣執行強制處分。這份草案正是朝著鬆動這條界線的方向走，也因此引爆了跨黨派的憲政爭論。<strong>各方反應</strong>：<strong>FDP 主席 Wolfgang Kubicki</strong> 火力最猛，指控 Dobrindt 犯下<strong>「歷史性的破戒」（historischer Tabubruch）</strong>，並說<strong>「我不希望德國有秘密警察」</strong>。<strong>綠黨</strong>的立場較細緻：聯邦議院議員 <strong>Konstantin von Notz</strong> 認為情報機關法的改革<strong>「急迫且必要」</strong>，但<strong>政府這次走得太遠</strong>，尤其反對強化<strong>國內</strong>情報機關的權限，強調任何擴權<strong>「必須以基本法為依據」</strong>、<strong>不會給 Dobrindt 開空白支票</strong>。<strong>左翼黨</strong>同樣強烈反對。批評者的核心論點是：情報機關的行動<strong>不像警察那樣受到透明、可司法審查的程序拘束</strong>，一旦允許它們對境內公民採取實體行動，救濟管道將形同虛設。<strong>Dobrindt 則公開駁回這些批評</strong>，主張面對混合威脅，現行法制早已跟不上實際的威脅樣態——本站上週報導的萊比錫／哈勒機場掛爆裂物無人機事件，正是他所稱「混合攻擊情境」的例證。<strong>下一步</strong>：草案送聯邦議院審議，<strong>進入住宅與線上搜索是否必須經法官保留（Richtervorbehalt）</strong>、以及國會情報監督機制要不要同步加強，預料會是最主要的角力點；本案未來也極可能一路打到聯邦憲法法院（Bundesverfassungsgericht）。<strong>對在德居民的意義</strong>：情報機關的權限不分國籍地適用於境內所有人，通訊加密與住宅不可侵犯的保障範圍如何劃定，值得持續追蹤。</p>
 <p class="post-sources">📚 來源：<a href="https://www.zdfheute.de/politik/bundesregierung-entwurf-geheimdienstreform-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：情報機關改革，權限將擴大到什麼程度</a>｜<a href="https://www.zdfheute.de/politik/deutschland/geheimdienstreform-bnd-warken-fdp-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：內閣要給情報機關更多權力，左翼黨批評</a>｜<a href="https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/bundesregierung-gesetzreform-nachrichtendienste-bnd-verfassungsschutz-aktive-befugnisse-2026-08-12" target="_blank" rel="noopener noreferrer">beck-aktuell：政府要讓情報機關成為「真正的情報機關」（2026/08/12）</a>｜<a href="https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101385102/geheimdienst-reform-innenminister-dobrindt-weist-kritik-zurueck.html" target="_blank" rel="noopener noreferrer">t-online：Dobrindt 駁回批評</a></p>
-<h2 id="aug3-9">8月3日–9日：機場掛爆裂物無人機、熱浪曬乾萊茵河、高溫的經濟帳、九月三場邦選舉倒數、假「Merz 辭職」影片流竄、AI 標示義務上路、六月工業訂單月增 3.1%</h2>
+<h2 id="aug3-9">8月3日–9日：機場尋獲爆裂物無人機、萊茵河水位新低、高溫的經濟帳</h2>
 <p>本週德國同時被三種「壓力」夾擊：<strong>安全上的</strong>——萊比錫／哈勒機場出現掛載爆裂裝置的無人機，聯邦檢察總長以恐攻等級接手；<strong>自然條件上的</strong>——萊茵河水位跌到有紀錄以來最低，內河航運近乎癱瘓、化工業首當其衝；<strong>政治上的</strong>——九月三場邦議會選舉剩一個月，AfD 在東部兩邦民調大幅領先。本週我們把熱浪單獨拉出來算一筆帳——它不只曬乾了河，也在壓低整個國家的生產力。另外三則分屬資訊安全、數位法規與經濟數據：一支偽造《商報》報導的「Merz 辭職」影片在網路流竄、EU AI 法的內容標示義務 8/2 正式上路，以及六月工業訂單交出漂亮的表面數字、拆開看卻另有故事。</p>
 
 <img src="assets/images/2026/weekly/W32_圖卡1_機場無人機炸彈.png" alt="萊比錫哈勒機場 8/5 凌晨尋獲掛載爆裂裝置無人機 南跑道 聯邦檢察總長接手 BKA 偵辦 Dobrindt 混合攻擊情境">
@@ -3482,7 +3544,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jul27-aug2">7月27日–8月2日：內閣改組 Frei 接掌黨團＋總理府/衛生/交通三部會換將、柏林 CSD 遇襲 1 死 31 傷安全政策急轉、Q2 GDP +0.2% 七月通膨回升 2.8%、失業重返 300 萬、八月新制（小一課後照顧入法＋AI 內容 8/2 強制標示）</h2>
+<h2 id="jul27-aug2">7月27日–8月2日：內閣改組、柏林 CSD 遇襲、第二季 GDP 微增</h2>
 <p>上週的兩顆震撼彈，本週接連引爆後續。<strong>聯盟黨團 7/29 補選出新主席 Thorsten Frei</strong>，連動內閣三部會換將，過程卻演成一場「溝通災難」；<strong>柏林 CSD 7/25 遇襲釀 1 死 31 傷</strong>，安全政策辯論急轉直上。數據面同樣重磅：<strong>Q2 GDP 意外優於預期</strong>、通膨卻同步回升；<strong>七月失業人數重返 300 萬</strong>。月初照例整理<strong>八月新制</strong>——小一課後照顧入法、AI 內容強制標示上路。以下逐題深入。</p>
 
 <img src="assets/images/2026/weekly/W31_圖卡1_內閣改組.png" alt="內閣改組 Frei 7/29 當選聯盟黨團主席 91.9% Warken 總理府 Linnemann 衛生部 Bilger 交通部 Schnieder 去職">
@@ -3512,7 +3574,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jul20-26">7月20日–26日：聯盟黨團主席 Spahn 請辭、繼任 7/29 開跑（Frei 領跑），2025 全職月薪中位數 €4,217、德鐵 5,400 站全面禁酒、護理保險改革 PNOG 225 億歐元缺口、團體協約覆蓋率僅 49% 國家行動計畫</h2>
+<h2 id="jul20-26">7月20日–26日：Spahn 請辭聯盟黨團主席、月薪中位數 €4,217、德鐵車站禁酒</h2>
 <p>國會夏休，政治能量卻沒閒著。<strong>聯盟黨（CDU/CSU）聯邦議院黨團主席 Jens Spahn 7/18 請辭</strong>，在夏休期投下震撼彈，黨團訂 7/29 改選、總理府部長 Thorsten Frei 領跑接班。同一週，三則與荷包、日常高度相關的消息接連登場——<strong>聯邦勞工局 7/20 公布 2025 年薪資地圖</strong>，全職月薪中位數站上 €4,217；<strong>德國鐵路 7/21 宣布全德 5,400 座車站分階段禁酒</strong>；<strong>護理保險改革草案</strong>要補 225 億歐元的年度大洞；<strong>內閣 7/22 通過促進團體協商的國家行動計畫</strong>，直指德國團體協約覆蓋率只剩 49%。以下逐題深入。</p>
 
 <img src="assets/images/2026/weekly/W30_圖卡1_聯盟黨團主席請辭.png" alt="聯盟黨團主席 Spahn 7/18 請辭 家庭模式爭議 代孕 7/29 改選 Frei 領跑 Warken Dobrindt 內閣改組">
@@ -3542,7 +3604,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jul13-19">7月13日–19日：Merz 夏季記者會「還遠遠不夠」＋「混合戰爭」警告、德法部長理事會核威懾同桌、2027 預算案 5,554 億歐元舉債新高、移民數位化法續居留免再按指紋、聯邦警察法車站即時人臉辨識、世足決賽西班牙 vs 阿根廷 7/19 開踢</h2>
+<h2 id="jul13-19">7月13日–19日：Merz 夏季記者會、德法部長理事會、2027 預算案拍板</h2>
 <p>國會進入夏休，政治重心移到記者會與外交舞台。<strong>Merz 7/15 舉行上任後第二場夏季記者會</strong>，90 分鐘問答明顯轉趨謹慎，自評改革「完成很多、但還遠遠不夠」，並罕見以「<strong>混合戰爭</strong>」定性俄羅斯對德國的破壞、刺探與網路攻擊；<strong>7/16–17 第 26 屆德法部長理事會</strong>在北威邦（Nordrhein-Westfalen／NRW）登場，法國核保護傘與瀕臨破局的 FCAS 戰機案首次正面同桌。錢的部分，<strong>2027 預算案 7/6 由內閣拍板</strong>——支出 5,554 億歐元史上新高、核心預算舉債 1,187 億歐元、國防暴增三分之一，「安全優先、舉債買單」的輪廓完全成形。國會夏休前還留下兩部與日常高度相關的新法：<strong>移民管理數位化法（MDWG）7/9 通過</strong>，續居留有望免再跑外事局按指紋；<strong>聯邦警察法改革 7/10 通過</strong>，車站與機場的即時人臉辨識正式入法、爭議直奔憲法法院。綠茵場上則是四年一度的壓軸：<strong>西班牙與阿根廷會師 7/19 決賽</strong>，德國時間週日 21:00、ZDF 免費直播。以下逐題深入。</p>
 
 <img src="assets/images/2026/weekly/W29_圖卡1_Merz夏季記者會.png" alt="Merz 夏季記者會 7/15 柏林 90 分鐘 改革還遠遠不夠 混合戰爭警告 9 月州選 AfD 過半">
@@ -3577,7 +3639,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jul6-12">7月6日–12日：美伊停火破局荷姆茲戰火重燃（哈米尼國葬落幕、油價跳漲）、NATO 安卡拉峰會歐洲扛更多、兒童金免申請 7/9 三讀通過、健保 188 億歐元撙節案 7/10 表決通過、五月工業生產訂單雙報喜、車市半年盤點銷量增產量減</h2>
+<h2 id="jul6-12">7月6日–12日：美伊停火破局、NATO 安卡拉峰會、兒童金免申請</h2>
 <p>這一週的關鍵字是「破局」與「表決」。國際上最壞的消息成真：<strong>簽署未滿三週的美伊停火備忘錄告吹</strong>——伊朗攻擊荷姆茲海峽（Straße von Hormus）商船、美軍兩晚打擊 90 個軍事目標，川普宣布「停火已經結束」，<strong>Brent 油價 7/8 單日漲逾 5%、重回 78 美元上方</strong>，德國夏季的能源與物價前景再蒙陰影；幾乎同一時間，<strong>NATO 峰會 7/7–8 在土耳其安卡拉舉行</strong>，德國倡議下各國承諾 2026、2027 每年 700 億歐元援烏，並確立 2035 前國防與安全支出達 GDP 5% 的路線圖。國內則是立法大週：<strong>兒童金免申請 7/9 三讀通過</strong>，2027 年起新生兒的兒童金將自動發放；<strong>法定健保（GKV）188 億歐元撙節案 7/10 記名表決以 319 票對 286 票驚險通過</strong>，配偶免費共保 2028 起限縮是最大爭點。數據面難得報喜：<strong>五月工業生產 +0.9%、新訂單 +1.9% 雙雙優於預期</strong>，軍工與航太大單成為新支柱；<strong>KBA 與 VDA 的車市半年報</strong>同步出爐——新車登記 +5.8%、國內產量卻 −3%，「內熱外冷」與純電佔比破四分之一是兩大看點。以下逐題深入。</p>
 
 <img src="assets/images/2026/weekly/W28_圖卡1_美伊停火破局.png" alt="美伊停火破局 荷姆茲海峽戰火重燃 美軍打擊 90 個伊朗軍事目標 Brent 油價單日漲 5% 破 78 美元 哈米尼國葬">
@@ -3617,7 +3679,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jun29-jul5">6月29日–7月5日：聯合委員會 34 項改革（病假新規＋所得稅減百億）、德國世足 PK 戰出局隊史首見、公民金改制新版基礎保障、油稅減免退場油價跳漲、EU 小包裹 €3 關稅、六月通膨 2.3% 失業 294 萬、七月新制懶人包</h2>
+<h2 id="jun29-jul5">6月29日–7月5日：執政聯盟 34 項改革、德國世足 PK 出局、公民金走入歷史</h2>
 <p>這一週的德國，政策、錢包與綠茵場同時開演。先說對上班族影響最大的：<strong>黑紅聯合委員會（Koalitionsausschuss）7/2 拍板 34 項改革方案「振興與就業方案」</strong>——病假擬自第一天起就要證明、廢除電話開病假單、2027 起所得稅年減稅 100 億歐元——均為政治協議、需立法後才生效，勞資反應兩極。綠茵場上則是心碎一夜：<strong>6/29 德國在波士頓的世足 32 強戰 120 分鐘 1:1 戰平巴拉圭，十二碼 3:4 落敗出局</strong>——隊史世足首度 PK 戰吞敗，Nagelsmann 去留成為全國話題。回到民生面，<strong>7/1 是新制大日</strong>：公民金（Bürgergeld）走入歷史、改制為制裁更嚴的<strong>新版基礎保障（Grundsicherungsgeld）</strong>；實施兩個月的<strong>油稅減免 6/30 到期</strong>，油價應聲跳漲；EU 對 <strong>€150 以下第三國小包裹開徵每類商品 €3 的關稅</strong>，Temu、Shein、AliExpress 到台灣直送包裹全數適用；此外退休金調漲 4.24% 正式入帳、短程航空稅調降。數據面則傳來難得的好消息：<strong>六月通膨降至 2.3%、優於市場預期</strong>，但失業人數 293.6 萬、比去年多 2.2 萬，勞動市場依舊欲振乏力。以下逐題深入。</p>
 
 <img src="assets/images/2026/weekly/W27_圖卡1_政府改革包.png" alt="聯合委員會 7/1 拍板 34 項改革 病假第一天起要證明 廢電話病假單 2027 所得稅減稅 100 億歐元富人稅門檻降至 25 萬">
@@ -3663,7 +3725,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jun15-21">6月15日–28日：德國鐵路全國大停擺、歐洲熱浪上看 45°C、世足晉 32 強、EU 高峰會三大戰場、中東航線大停飛、伊朗停火 6/19 簽署、ZEW 景氣預期 +10.5</h2>
+<h2 id="jun15-21">6月15日–28日：德鐵全國大停擺、歐洲熱浪上看 45°C、德國晉級世足 32 強</h2>
 <p>本週德國從鐵軌、天氣到綠茵場，民生大小事接連登場。截稿前的最大意外在鐵軌上：<strong>6/23–24 德國鐵路因數位列車無線電（GSM-R）系統故障一度全國停駛</strong>，數千旅客滯留。天氣上，<strong>El Niño 助長的「歷史性熱浪」席捲歐洲</strong>——西葡上看 45°C、法國 58 省拉警戒、德國西南恐達 40°C，連帶衝擊核電、用水與世足公播。綠茵場則傳捷報：<strong>德國世足兩戰全勝、提前晉 32 強</strong>（6/20 靠 Undav 補時絕殺 2:1 逆轉象牙海岸、坐穩 E 組第 1）。此外，<strong>6/18–19 EU 高峰會</strong>聚焦烏克蘭、對俄第 21 輪制裁與 2028–34 多年期財政框架（MFR）；伊朗戰火仍讓<strong>漢莎中東航點停飛至 10/24</strong>；而<strong>美伊停火備忘錄已於 6/19 正式簽署</strong>、解除荷姆茲海峽封鎖並啟動 60 天核談判；市場提前反映，<strong>6/16 ZEW 景氣預期重返正值 +10.5</strong>。以下逐題深入。</p>
 
 <img src="assets/images/2026/weekly/W25-26_圖卡1_鐵路大停擺.png" alt="德國鐵路 6/23-24 全國大停擺 數位列車無線電 GSM-R 系統故障 數千旅客滯留">
@@ -3708,7 +3770,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jun8-14">6月8日–14日：世足首戰週日 19 點開踢、改革高峰會空手而回、對美出口年減 12.9%、通膨回落 2.6%、ECB 三年來首升息、薪資透明 6/8 啟動、六月新制懶人包</h2>
+<h2 id="jun8-14">6月8日–14日：世足首戰、改革高峰會空手而回、歐洲央行升息</h2>
 <p>本週的關鍵字是「改革」與「帳單」。最大事件：<strong>6/10 梅爾茨在總理府邀工會與雇主協會高層夜談三小時的「改革高峰會」（Reformgipfel）空手而回</strong>——年金、所得稅、社會保險、工時規定全無共識，DGB 主席 Fahimi 批政府改革議程「只剩省錢與刪減」，NZZ 評會後「結果令人清醒」。同週 Destatis 兩份數據一好一壞：<strong>4 月對美出口年減 12.9%</strong>、Q1 對美順差縮水 30.5%，川普 15% 關稅效應全面顯現；<strong>5 月通膨則自兩年高點回落至 2.6%</strong>，能源漲幅從 +10.1% 收斂到 +6.6%；不過歐元區整體通膨仍達 3.2%，<strong>ECB 6/11 宣布升息一碼至 2.25%</strong>——2023 年以來首次，回應伊朗戰事推升的能源價格。對在德工作者最實用的一條：德國錯過 EU 薪資透明指令 6/7 轉化期限，<strong>6/8 起公部門直接適用</strong>、法院須依指令解釋現行法——求職可要求薪資範圍、雇主不得追問薪資史。最後附上六月新制懶人包：6/12 GEAS 上路、6/14 早餐指令、6/19 一鍵退訂按鈕，以及 6/11 聯盟黨團拍板——<strong>油價減免（Tankrabatt）6/30 確定到期、不再延長</strong>，7 月起每公升回升約 17 歐分。世足方面，6/11 開幕戰墨西哥對南非開踢，<strong>德國隊 6/14（週日）德國時間 19:00 在休士頓首戰古拉索</strong>——時間、轉播、公播注意事項看第一張卡。</p>
 
 <img src="assets/images/2026/weekly/W24_圖卡1_世足首戰提醒.png" alt="德國隊世足首戰古拉索 6/14 週日德國時間 19 點 ARD 免費直播 公播資訊">
@@ -3748,7 +3810,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="jun1-7">6月1日–7日：世足倒數 Neuer 回鍋、安理會競選史上首敗、退休金調漲 4.24%、破產潮 20 年新高</h2>
+<h2 id="jun1-7">6月1日–7日：德國隊出征世足、競選安理會落選、退休金漲 4.24%</h2>
 <p>本週德國從綠茵場到聯合國、再到企業財報，迎來一場「信心測驗」。最大事件：<strong>6/3 聯合國大會改選安理會非常任理事國，德國 104 票墊底落選</strong>——這是兩德統一以來德國首度在安理會改選失利，外長 Wadephul 形容為「苦澀的挫敗」。6/11 美加墨世足開踢倒數，Nagelsmann 端出 26 人名單，40 歲 Neuer 退休兩年後回鍋當第一門將、球迷民調分裂；勞動部公布 7/1 退休金調漲 4.24%，逾 2,100 萬人受惠，但世代正義辯論同步升溫；IWH Halle 公布 Q1 企業破產 4,573 家寫下 2005 年第 3 季以來新高，「去工業化從預測變成現實」。</p>
 
 <img src="assets/images/2026/weekly/W23_圖卡1_德國隊出征世足.png" alt="德國隊出征 2026 美加墨世足 Nagelsmann 26 人名單 Neuer 回鍋">
@@ -3778,7 +3840,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="may18-31">5月18日–31日：2024 入籍破 29 萬、藍卡新門檻、機票稅調降、E-Auto 補助、GEAS 倒數、經濟回穩、AfD 反超 CDU、Merz 嗆川普</h2>
+<h2 id="may18-31">5月18日–31日：入籍破 29 萬、藍卡新門檻、機票稅調降</h2>
 <p>本期合併 W21 + W22 兩週重點，依在德台灣讀者關注度排序。最熱：5/24 BAMF 公布 2024 入籍突破 29 萬創紀錄、CDU/CSU Throm 趁勢喊話延回 8 年（SPD 擋下）；藍卡與機會卡 2026 新門檻；機票稅 7/1 起調降（飛台灣每張省 €11）；E-Auto 購車補助 5/19 重啟最高 €6,000。再來：6/12 共同歐盟庇護新制（GEAS）全面上路倒數；5/22 ifo 5 月升到 84.9 連 2 月走高、5/23 Q1 GDP +0.3% 由出口帶動、5/26-27 Telekom 第四輪談判同步全國警告罷工；AfD 27% 民調反超 CDU 22%；Merz 在埃爾福特對川普開嗆「不建議子女赴美」、跨大西洋關係 Merz 任內新低。</p>
 
 <img src="assets/images/2026/weekly/W21-22_圖卡1_Throm524BAMF入籍紀錄.png" alt="2024 入籍突破 29 萬 CDU Throm 5/24 趁勢喊話延回 8 年">
@@ -3815,7 +3877,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="may11-17">5月11日–17日：Pistorius 訪基輔、紅場閱兵停火破局、世足噪音放寬、新生兒篩檢加項</h2>
+<h2 id="may11-17">5月11日–17日：國防部長訪基輔、紅場閱兵縮水、世足轉播噪音放寬</h2>
 <p>本週德國目光大多落在烏克蘭與紅場之間：國防部長 Pistorius 5/11 突訪基輔，與烏克蘭簽下「Brave Germany」聯合國防創新計畫；川普牽線的三日停火於 5/11 期滿即破，Merz 同步公開警告親赴莫斯科的斯洛伐克總理 Fico。國內這邊，Bundesrat 5/8 通過為 6/11 世足量身打造的 Public Viewing 噪音特例，5/15 起新生兒擴大篩檢更加進 B12 缺乏症等 4 項代謝病。</p>
 
 <img src="assets/images/2026/weekly/W20_圖卡1_皮斯托留斯訪基輔.png" alt="德國國防部長突訪基輔簽下Brave Germany聯合研發協議">
@@ -3836,7 +3898,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="apr27-may10">4月27日–5月10日：梅爾茨執政滿一年、稅收驟減 178 億、車關稅 25%、紓困上路</h2>
+<h2 id="apr27-may10">4月27日–5月10日：梅爾茨執政滿一年、稅收驟減 178 億、車關稅 25%</h2>
 <p>5/6 是梅爾茨黑紅內閣執政滿一週年。這兩週把整個任期的問題一次攤開來：民調寫戰後新低、財政部突傳稅收短少 178 億、川普對歐車關稅由 15% 拉至 25%、雙 B 利潤恐遭兩位數重擊；同一時間，5/1 起多項聯邦紓困上路、電費全面下修、Telekom 12 萬人警告罷工。</p>
 
 <img src="assets/images/2026/weekly/W18-19_圖卡1_梅爾茨執政滿一年.png" alt="梅爾茨執政滿一年深陷三重風暴">
@@ -3857,7 +3919,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="apr20-26">4月20–26日：GDP腰斬、德國首份軍事戰略、Mercosur生效</h2>
+<h2 id="apr20-26">4月20日–26日：成長預測腰斬、德國首份軍事戰略、Mercosur 生效</h2>
 <p>本週德國經濟、政治、外交三線同時出大事：六大研究機構把2026 GDP預測再砍一半，國防部長 Pistorius 公布建國以來第一份正式軍事戰略，EU-Mercosur 自貿協定 5/1 暫時生效；同時退休金、Bürgergeld、通勤津貼、儲氣費補貼、電商退款按鈕等多項民生新制陸續上路。</p>
 
 <img src="assets/images/2026/weekly/W17_圖卡1_經濟預測腰斬.png" alt="德國經濟成長預測腰斬">
@@ -3890,7 +3952,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="apr13-19">4月13–19日：油稅減免、梅爾茨民調崩盤</h2>
+<h2 id="apr13-19">4月13日–19日：油稅減免、梅爾茨民調崩盤</h2>
 <p>這週黑紅聯盟一連推出兩大民生紓困包、國防部長上演戲劇性政策大逆轉、漢莎再爆勞資衝突，油價與通膨同步失守，Merz 民調更跌到歷史谷底——以下是一週完整回顧。</p>
 
 <img src="assets/images/2026/weekly/W16_圖卡1_油稅減免.png" alt="德國油稅減免方案">
@@ -3919,7 +3981,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="apr6-12">4月6–12日：衰退警報、通膨新高、廢核大逆轉</h2>
+<h2 id="apr6-12">4月6日–12日：衰退警報、通膨新高、廢核大逆轉</h2>
 <p>這一週的德國，充滿了「危」與「轉」的氣氛。經濟數據令人擔憂、物價讓人頭痛、能源政策又在大翻轉。</p>
 
 <img src="assets/images/2026/weekly/W15_圖卡1_經濟衰退.png" alt="德國經濟衰退警報">
@@ -3936,7 +3998,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="mar30-apr5">3月30日–4月5日：油價新高、機場T3啟用</h2>
+<h2 id="mar30-apr5">3月30日–4月5日：油價新高、法蘭克福機場 T3 啟用</h2>
 
 <img src="assets/images/2026/weekly/W14_圖卡1_油價飆升.png" alt="德國油價飆升創歷史新高">
 <h3>油價飆升創歷史新高</h3>
@@ -3959,7 +4021,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="mar23-29">3月23–29日：罷工落幕、Bundestag三法通過</h2>
+<h2 id="mar23-29">3月23日–29日：罷工落幕、聯邦議院三法通過</h2>
 
 <img src="assets/images/2026/weekly/W13_圖卡1_油價飛漲.png" alt="德國油價飛漲Diesel創近年新高">
 <h3>油價警報：Diesel 創近年新高 2.31 EUR</h3>
@@ -3983,7 +4045,7 @@ const POSTS = [
 
 <hr>
 
-<h2 id="mar16-22">3月16–22日：RLP選舉CDU大勝、BER機場停擺</h2>
+<h2 id="mar16-22">3月16日–22日：RLP 選舉 CDU 大勝、BER 機場停擺</h2>
 
 <img src="assets/images/2026/weekly/W12_圖卡1_RLP選舉.png" alt="萊茵蘭-普法茲邦議會選舉CDU大勝">
 <h3>萊茵蘭-普法茲邦（Rheinland-Pfalz）選舉結果</h3>
@@ -4000,12 +4062,12 @@ const POSTS = [
   },
   {
     slug: 'german-tax-guide-2026',
-    title: '2026 德國報稅攻略',
+    title: '2027 德國報稅攻略（2026 課稅年度）',
     date: '2026-03-29',
-    updated: '2026-12-11',
+    updated: '2026-12-18',
     categories: ["來德生活必辦事項"],
     tags: [],
-    excerpt: '2025 課稅年度的一般申報期限已於 2026 年 7 月 31 日屆滿——有義務者要盡快補交（逾期金每月至少 €25），委託稅務師者則延到 2027 年 3 月 1 日；沒有申報義務、純想退稅的人不受限制，可回溯 4 年。誰有義務申報、能扣什麼、2025 年度有哪些新規定，一次看懂。',
+    excerpt: '2027 年要報的是 2026 課稅年度：自行申報期限因 7/31 適逢週六順延到 2027 年 8 月 2 日，委託稅務師者到 2028 年 2 月 29 日。這一年度基本免稅額升到 €12,348、通勤扣除額改成從第一公里起每公里 €0.38、工會會費可以另外扣。誰有義務申報、能扣什麼、還沒補報 2025 年度的人要注意什麼，一次看懂。',
     emoji: '🧾',
     content: `<!-- wp:heading -->
 <h2 class="wp-block-heading">為何報稅</h2>
@@ -4067,47 +4129,36 @@ const POSTS = [
 <h2 class="wp-block-heading">何時該報稅</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
-<p class=""><strong>自行申報稅務的納稅人</strong>：（有請稅務師幫忙提交的期限較長）</p>
-<!-- /wp:paragraph -->
+<p class="post-callout"><strong>📌 2027 年要報的是 2026 課稅年度（2026/12 更新）：</strong>1 月拿到雇主的年度薪資稅證明（Lohnsteuerbescheinigung）就可以開始報。自行申報的法定期限本來是 2027 年 7 月 31 日，但這天是<strong>星期六</strong>，依《租稅通則》期限順延到下一個工作日——<strong>2027 年 8 月 2 日（週一）</strong>。委託稅務師（Steuerberater）或薪資稅協助協會（Lohnsteuerhilfeverein）申報者，期限是 <strong>2028 年 2 月 29 日</strong>。</p>
 
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li class=""><strong>2022 課稅年度</strong>的稅務申報必須在 2023 年 10 月 2 日前提交給稅務局。繳交期限延後了兩個月，原本是 2023 年 9 月 30 日。但因為這天是星期六，期限順延至 <strong>2023 年 10 月 2 日</strong>星期一。</li>
-<!-- /wp:list-item -->
+<table>
+  <thead>
+    <tr><th>課稅年度</th><th>自行申報期限</th><th>委託稅務師／協會</th><th>沒有申報義務、自願退稅</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>2026（2027 年報）</strong></td><td><strong>2027 年 8 月 2 日</strong>（7/31 週六順延）</td><td>2028 年 2 月 29 日</td><td>2030 年 12 月 31 日前</td></tr>
+    <tr><td>2025（已過期限）</td><td>2026 年 7 月 31 日——已屆滿</td><td>2027 年 3 月 1 日（還來得及）</td><td>2029 年 12 月 31 日前</td></tr>
+    <tr><td>2024</td><td>2025 年 7 月 31 日——已屆滿</td><td>2026 年 4 月 30 日——已屆滿</td><td>2028 年 12 月 31 日前</td></tr>
+  </tbody>
+</table>
 
-<!-- wp:list-item -->
-<li class=""><strong>2023 課稅年度</strong>的稅務申報必須在 2024 年 9 月 2 日前提交給稅務局。繳交期限延後了一個月，原本是 2024 年 8 月 31 日。但因為這天是星期六，期限順延至 <strong>2024 年 9 月 2</strong> <strong>日</strong>星期一。</li>
-<!-- /wp:list-item -->
+<ul class="wp-block-list">
+<li class=""><strong>還沒補報 2025 年度、又有申報義務的人</strong>：一般期限已在 2026 年 7 月 31 日屆滿，現在要做的是<strong>盡快補交</strong>。如果改找稅務師或薪資稅協助協會，可以用到 <strong>2027 年 3 月 1 日</strong>的延長期限。</li>
+<li class=""><strong>逾期罰則（Verspätungszuschlag）</strong>：有申報義務者逾期，每逾一個月加收<strong>應納稅額的 0.25%、且每月至少 €25</strong>；依《租稅通則》§152 AO，課稅年度結束後 <strong>14 個月</strong>仍未申報原則上自動開罰，稅務局並可處以怠金（Zwangsgeld）或逕行估稅。</li>
+<li class=""><strong>沒有申報義務、純自願申報（Antragsveranlagung）</strong>的人不受上面期限限制，可以回溯 <strong>4 年</strong>：2026 年 12 月 31 日前還能補報 <strong>2022 課稅年度</strong>，跨年後最早只能報到 2023 年度。</li>
+</ul>
 
-<!-- wp:list-item -->
-<li class=""><strong>2024 課稅年度</strong>起，將恢復正常的繳交期限。因此，2024 年的稅務申報最遲必須在 <strong>2025 年 7 月 31 日</strong>前提交給稅務局。</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class=""><strong>2025 課稅年度</strong>的稅務申報截止日為 <strong>2026 年 7 月 31 日</strong>。委託稅務師（Steuerberater）或薪資稅協助協會（Lohnsteuerhilfeverein）申報者，截止日延至 <strong>2027 年 3 月 1 日</strong>。</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
-
-<!-- wp:paragraph -->
-<p class=""><strong>（2026/08 更新）2025 課稅年度的一般申報期限，已於 2026 年 7 月 31 日屆滿。</strong>有申報義務卻還沒交的人，現在要做的是<strong>盡快補交</strong>——逾期金按月累計，拖越久越貴；沒有申報義務、單純想把被多扣的稅拿回來的人則完全不受這個日子限制（見下方第三點）。以下是今年申報的期限重點：</p>
-<!-- /wp:paragraph -->
+<details>
+<summary>🗂️ 2025 課稅年度的期限圖卡與新規（還在補報 2025 年度的人參考）</summary>
 
 <img src="assets/images/2026/tax/Steuerfrist2026_圖卡_報稅期限提醒.png" alt="2025 課稅年度報稅期限 2026年7月31日 委託稅務師延至 2027年3月1日 逾期每月至少 25 歐元罰款">
 
-<!-- wp:list -->
-<ul class="wp-block-list"><!-- wp:list-item -->
-<li class=""><strong>2025 課稅年度（今年申報）截止日：2026 年 7 月 31 日（週五）——已屆滿</strong>；但委託稅務師（Steuerberater）或薪資稅協助協會（Lohnsteuerhilfeverein）者自動延長至 <strong>2027 年 3 月 1 日</strong>（原 2027/2/28 適逢週日順延），這條路現在都還來得及。</li>
-<!-- /wp:list-item -->
+<img src="assets/images/2026/tax/Steuerfrist2026_圖卡2_新規對照.png" alt="2025 vs 2024 報稅新規對照 托育費抵扣 80% 上限 4800 歐元基本免稅額 12096 歐元扶養費只認銀行轉帳">
 
-<!-- wp:list-item -->
-<li class=""><strong>逾期罰則（Verspätungszuschlag）——已逾期者請看這條</strong>：有申報義務者逾期，每逾一個月加收<strong>應納稅額的 0.25%、且每月至少 €25</strong>；依《租稅通則》§152 AO，課稅年度結束後 <strong>14 個月</strong>仍未申報原則上自動開罰，稅務局並可處以怠金（Zwangsgeld）或逕行估稅。</li>
-<!-- /wp:list-item -->
+<p class="">2025 課稅年度的主要數字：基本免稅額 €12,096（夫妻合併 €24,192）、子女免稅額每位 €9,600、Kindergeld 每月 €255、42% 高稅率從應稅所得 €68,481 起、通勤扣除額前 20 公里每公里 €0.30、第 21 公里起 €0.38。托育費 80%／每名子女上限 €4,800、扶養費只認銀行轉帳，這兩條從 2025 年度開始，2026 年度沿用。</p>
+</details>
 
-<!-- wp:list-item -->
-<li class="">沒有申報義務、純自願申報（Antragsveranlagung）者不受 7/31 限制：可回溯 <strong>4 年</strong>——2025 年度最晚可於 <strong>2029 年 12 月 31 日</strong>前提交，退稅照領。</li>
-<!-- /wp:list-item --></ul>
-<!-- /wp:list -->
+<p class="post-sources">📚 來源：<a href="https://www.vlh.de/wissen-service/steuer-nachrichten/steuererklaerung-2026-fristen-tipps-hilfe.html" target="_blank" rel="noopener noreferrer">VLH｜2026 課稅年度申報期限與新規（2026/11/30）</a> · <a href="https://assets.kpmg.com/content/dam/kpmgsites/de/pdf/newsletter/global-mobility-services-news/gms-nl-januar-2026-lohnsteuer.pdf" target="_blank" rel="noopener noreferrer">KPMG｜2025 與 2026 對照表（PDF）</a> · <a href="https://taxfix.de/abgabefristen-steuererklaerung/" target="_blank" rel="noopener noreferrer">Taxfix｜期限與逾期罰則</a></p>
 
 <!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">誰有報稅義務？（Wer muss eine Steuererklärung abgeben?）</h3>
@@ -4178,56 +4229,39 @@ const POSTS = [
 <!-- /wp:list -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">今年報稅（2025 課稅年度）與去年有何不同？</h2>
+<h2 class="wp-block-heading">2027 年報稅（2026 課稅年度）有什麼不同？</h2>
 <!-- /wp:heading -->
 
-<!-- wp:paragraph -->
-<p class="">（2026/07 查核更新）今年填的是 <strong>2025 課稅年度</strong>的申報，以下是與去年（2024 年度）申報相比、經查證的主要變化：</p>
-<!-- /wp:paragraph -->
+<p class="">（2026/12 查核更新）2027 年填的是 <strong>2026 課稅年度</strong>，以下是跟 2025 年度相比、經查證的主要變化。對多數上班族最有感的是前兩項：<strong>免稅額提高</strong>，以及<strong>通勤扣除額從第一公里就算 €0.38</strong>。</p>
 
-<img src="assets/images/2026/tax/Steuerfrist2026_圖卡2_新規對照.png" alt="2025 vs 2024 報稅新規對照 托育費抵扣 80% 上限 4800 歐元基本免稅額 12096 歐元扶養費只認銀行轉帳">
+<table>
+  <thead>
+    <tr><th>項目</th><th>2025 課稅年度</th><th>2026 課稅年度（2027 年報）</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>個人基本免稅額（Grundfreibetrag）</td><td>€12,096（夫妻合併 €24,192）</td><td><strong>€12,348（夫妻合併 €24,696）</strong></td></tr>
+    <tr><td>通勤扣除額（Entfernungspauschale）</td><td>前 20 公里每公里 €0.30，第 21 公里起 €0.38</td><td><strong>從第一公里起每公里 €0.38</strong>，而且改為永久規定</td></tr>
+    <tr><td>子女免稅額（Kinderfreibetrag，含照護教育額度）</td><td>每位子女 €9,600</td><td><strong>每位子女 €9,756</strong></td></tr>
+    <tr><td>子女津貼（Kindergeld）</td><td>每月 €255</td><td><strong>每月 €259</strong></td></tr>
+    <tr><td>扶養親屬費用可扣上限（Unterhaltshöchstbetrag）</td><td>€12,096</td><td><strong>€12,348</strong></td></tr>
+    <tr><td>42% 高稅率起點（Spitzensteuersatz，應稅所得）</td><td>€68,481</td><td><strong>€69,879</strong></td></tr>
+    <tr><td>團結稅免徵額（應納所得稅，單身）</td><td>€19,950</td><td><strong>€20,350</strong></td></tr>
+    <tr><td>工會會費（Gewerkschaftsbeiträge）</td><td>算在工作支出定額 €1,230 裡</td><td><strong>可在 €1,230 之外另外扣</strong></td></tr>
+    <tr><td>擔任教練、指導等兼職的免稅額（Übungsleiterpauschale）／志工免稅額（Ehrenamtspauschale）</td><td>€3,000／€840</td><td><strong>€3,300／€960</strong></td></tr>
+  </tbody>
+</table>
 
 <!-- wp:list {"ordered":true} -->
-<ol class="wp-block-list"><!-- wp:list-item -->
-<li class="">個人基本免稅額（Grundfreibetrag）：調升 €312 至<strong>€12,096（單身）／€24,192（已婚合併申報）</strong>（2024 年度為 €11,784 ／ €23,568）</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">🆕 <strong>托育費用（Kinderbetreuungskosten）大幅放寬</strong>：2025 年度起可列為特別支出的比例由 2/3 提高到 <strong>80%</strong>、每名子女上限由 €4,000 提高到 <strong>€4,800</strong>——有送 Kita／課後班／保母的家庭，今年記得把收據找齊，這是本次最有感的變化</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">子女免稅額（Kinderfreibetrag）：每位子女 <strong>€9,600</strong>（含照護教育額度 BEA；2024 年度為 €9,540）</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">子女津貼（Kindergeld）：<strong>2025 年每月 €255</strong>（2024 年為 €250）——今年申報適用 €255；2026 年起已再調升至 €259（申報 2026 年度時才適用）</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">🆕 <strong>扶養費（Unterhaltszahlungen）改規定</strong>：2025 年度起給付親屬的扶養費<strong>只有銀行轉帳才能抵稅</strong>，現金交付一律不再承認——匯款證明務必保留</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">團結稅（Solidaritätszuschlag）免徵額：調升至<strong>應納所得稅 €39,900</strong>（2024 年度為 €36,260），受 Soli 影響的人更少了</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">42% 高稅率門檻（Spitzensteuersatz）：調整至 <strong>€68,481</strong>（2024 年度為 €66,761）</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">資本利得免稅額（Sparerpauschbetrag）：維持 <strong>€1,000</strong>（銀行利息也算——延伸閱讀：<a href="/posts/german-bank-recommendation.html">德國高利息活存銀行推薦</a>，別忘了勾 Freistellungsauftrag）</li>
-<!-- /wp:list-item -->
-
-<!-- wp:list-item -->
-<li class="">維持不變的常用項目：上班族工作支出定額（Arbeitnehmer-Pauschbetrag）<strong>€1,230</strong>、在家工作扣除額（Homeoffice-Pauschale）<strong>每天 €6、每年最多 210 天、上限 €1,260</strong></li>
-<!-- /wp:list-item --></ol>
+<ol class="wp-block-list">
+<li class="">🆕 <strong>通勤扣除額最有感</strong>：以前離公司不到 20 公里的人，每公里只能算 €0.30；2026 年度起<strong>從第一公里就是 €0.38</strong>。單程 15 公里、一年上班 200 天，可列的通勤費從 €900 變成 €1,140——光這一項就超過工作支出定額 €1,230 的話，記得逐項申報。通勤費依單程距離計算，不論開車、騎車或搭大眾運輸。</li>
+<li class="">🆕 <strong>工會會費另外扣</strong>：IG Metall、ver.di 等工會的會費，以前要逐項申報工作支出才有用；2026 年度起可以<strong>在 €1,230 定額之外另外扣</strong>，就算你沒有其他工作支出也一樣。</li>
+<li class="">🆕 <strong>稅單自動電子化</strong>：用 ELSTER 或報稅軟體線上申報的人，稅務局原則上會直接把核定通知書（Steuerbescheid）放進 ELSTER 帳戶，不必另外申請；記得定期登入查看。</li>
+<li class=""><strong>2025 年度起的兩條規定繼續適用</strong>：托育費用（Kinderbetreuungskosten）可列 <strong>80%、每名子女上限 €4,800</strong>；給親屬的扶養費<strong>只有銀行轉帳才能抵稅</strong>，現金一律不承認——要匯錢回台灣孝親、又想列扶養費的人，匯款證明務必保留。</li>
+<li class="">維持不變的常用項目：上班族工作支出定額（Arbeitnehmer-Pauschbetrag）<strong>€1,230</strong>、在家工作扣除額（Homeoffice-Pauschale）<strong>每天 €6、每年最多 210 天、上限 €1,260</strong>、資本利得免稅額（Sparerpauschbetrag）<strong>€1,000</strong>（銀行利息也算——延伸閱讀：<a href="/posts/german-bank-recommendation.html">德國高利息活存銀行推薦</a>，別忘了勾 Freistellungsauftrag）。</li>
+</ol>
 <!-- /wp:list -->
 
-<!-- wp:paragraph -->
-<p class="post-sources">📚 來源：<a href="https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/das-aendert-sich-2025.html" target="_blank" rel="noopener noreferrer">BMF｜2025 年稅務變動總覽</a> · <a href="https://www.finanztip.de/steuererklaerung/steuererklaerung-frist/" target="_blank" rel="noopener noreferrer">Finanztip｜2025 年度申報期限</a> · <a href="https://www.lohnsteuer-kompakt.de/steuerwissen/kinderbetreuungskosten-hoeherer-sonderausgabenabzug-2025/" target="_blank" rel="noopener noreferrer">Lohnsteuer kompakt｜托育費 80%／€4,800</a> · <a href="https://taxfix.de/abgabefristen-steuererklaerung/" target="_blank" rel="noopener noreferrer">Taxfix｜期限與逾期罰則</a></p>
-<!-- /wp:paragraph -->
+<p class="post-sources">📚 來源：<a href="https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/das-aendert-sich-2026.html" target="_blank" rel="noopener noreferrer">BMF｜2026 年稅務變動總覽</a> · <a href="https://www.berlin.de/sen/finanzen/presse/pressemitteilungen/pressemitteilung.1628327.php" target="_blank" rel="noopener noreferrer">柏林邦財政廳｜基本免稅額 €12,348、通勤每公里 €0.38</a> · <a href="https://www.ihk.de/hannover/hauptnavigation/recht/aktuell3/steuerliche-aenderungen-zum-jahreswechsel-6927132" target="_blank" rel="noopener noreferrer">IHK Hannover｜通勤扣除額改為永久、子女免稅額</a> · <a href="https://wundertax.de/ratgeber-steuern/steueraenderungen-2026/" target="_blank" rel="noopener noreferrer">wundertax｜2025 與 2026 數字對照</a> · <a href="https://www.lto.de/recht/hintergruende/h/steuerrecht-aenderungen-steuererklaerung-2026-grundfreibetrag-ehrenamtspauschale" target="_blank" rel="noopener noreferrer">LTO｜高稅率起點與團結稅免徵額</a> · <a href="https://www.roedl.com/insights/steuerrechtliche-aenderungen-zum-1-januar-2026-uebersicht/" target="_blank" rel="noopener noreferrer">Rödl &amp; Partner｜工會會費另計</a> · <a href="https://www.steuertipps.de/steuern-finanzen-news/steuererklaerung-finanzamt/steueraenderungsgesetz-2025-steueraenderungen-2026" target="_blank" rel="noopener noreferrer">Steuertipps｜扶養費上限 €12,348</a> · <a href="https://medienservice.sachsen.de/medien/news/1093651/download_pdf" target="_blank" rel="noopener noreferrer">薩克森邦政府｜線上申報者稅單自動電子化</a> · <a href="https://www.lohnsteuer-kompakt.de/steuerwissen/kinderbetreuungskosten-hoeherer-sonderausgabenabzug-2025/" target="_blank" rel="noopener noreferrer">Lohnsteuer kompakt｜托育費 80%／€4,800</a></p>
 
 <!-- wp:heading -->
 <h2 class="wp-block-heading">延伸閱讀</h2>
@@ -4411,7 +4445,7 @@ const POSTS = [
   },
   {
     slug: 'referral-codes-2026',
-    title: '2026 歐洲德國 分享碼 回饋金 推薦碼 優惠碼 大匯集 Referral Link Promo Code',
+    title: '2027 歐洲德國 分享碼 回饋金 推薦碼 優惠碼 大匯集 Referral Link Promo Code',
     date: '2026-03-29',
     updated: '2026-12-05',
     categories: ["來德生活必辦事項", "德國生活"],
@@ -4872,26 +4906,26 @@ const POSTS = [
   },
   {
     slug: 'deutschland-ticket',
-    title: '2026 德國交通月票 Deutschland Ticket 訂閱 取消訂閱 解約教學（現為63歐元，2027年起66.80歐元）',
+    title: '2027 德國交通月票 Deutschland Ticket 訂閱 取消訂閱 解約教學（2027年1月起66.80歐元）',
     date: '2026-03-29',
-    updated: '2026-10-06',
+    updated: '2026-12-18',
     categories: ["來德生活必辦事項", "德國生活", "旅行"],
     tags: ["交通票", "取消", "德國", "德國交通", "旅遊", "自助", "解約"],
     excerpt: 'Deutschland Ticket（D-Ticket）是一種適用於德國全境的公共交通月票。自2023年5月推出以來，價格從49歐元→2025年漲至58歐元→2026年1月起調漲為63歐元，2027年1月起再漲至66.80歐元。本文介紹如何訂閱、付款、以及最重要的：如何在到期前取消…',
     emoji: '🚆',
     content: `<!-- wp:paragraph -->
-<p class=""><strong>⚠️ 2026年最新更新（2026年10月）：</strong>各邦交通部長會議（Verkehrsministerkonferenz, VMK）已於 <strong>2026年9月30日</strong>拍板：Deutschland Ticket 自 <strong>2027年1月1日起調漲為 66.80 歐元／月</strong>，比現行 63 歐元多 3.80 歐元。2026 年底前仍是 63 歐元（2025年為58歐元、2023–2024年原始價格為49歐元）。<strong>聯邦與各邦已確保 Deutschland Ticket 的財政補貼延續至2030年</strong>，票種不會消失。學生優惠價目前為 <strong>37.80 歐元／月</strong>。訂閱與取消流程詳見下方，仍然有效。</p>
+<p class=""><strong>⚠️ 最新更新（2026年12月）：</strong>各邦交通部長會議（Verkehrsministerkonferenz, VMK）已於 <strong>2026年9月30日</strong>拍板：Deutschland Ticket 自 <strong>2027年1月1日起調漲為 66.80 歐元／月</strong>，比 2026 年的 63 歐元多 3.80 歐元，全年 12 個月合計 801.60 歐元。2026 年底前仍是 63 歐元（2025年為58歐元、2023–2024年原始價格為49歐元）。<strong>聯邦與各邦已確保 Deutschland Ticket 的財政補貼延續至2030年</strong>，票種不會消失。學生票（Deutschland-Semesterticket）2026 年為 <strong>37.80 歐元／月</strong>，2027 年起 <strong>40.08 歐元</strong>。訂閱與取消流程詳見下方，仍然有效。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p class=""><strong>📌 2027 年新價格與各票種（2026/10 更新）：</strong>這是票價首次改用<strong>成本指數</strong>計算（VMK 於 2026 年 3 月一致通過，權重：人事成本 55%、能源 20%、其他 25%），不再每年政治協商。2027 年各票種月費如下：</p>
+<p class=""><strong>📌 2027 年新價格與各票種（2026/10 公布、2026/12 再確認）：</strong>這是票價首次改用<strong>成本指數</strong>計算（VMK 於 2026 年 3 月一致通過，權重：人事成本 55%、能源 20%、其他 25%），不再每年政治協商。2027 年各票種月費如下：</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:list -->
 <ul class="wp-block-list">
-<li class="">一般 Deutschland Ticket：<strong>66.80 歐元</strong>（現行 63 歐元）</li>
+<li class="">一般 Deutschland Ticket：<strong>66.80 歐元</strong>（2026 年為 63 歐元）</li>
 <li class="">Jobticket（雇主補貼版，享 5% 折扣）：<strong>63.46 歐元</strong>；雇主至少補貼 25% 時，員工自付<strong>最多 46.76 歐元</strong>，實際金額依公司補貼而定</li>
-<li class="">Deutschland-Semesterticket（學生票）：<strong>40.08 歐元</strong>（現行 37.80 歐元）。學生票隨學期收費，哪一個學期開始適用新價，以學校／學生會通知為準</li>
+<li class="">Deutschland-Semesterticket（學生票）：<strong>40.08 歐元</strong>（2026 年為 37.80 歐元）。學生票隨學期收費，哪一個學期開始適用新價，以學校／學生會通知為準</li>
 </ul>
 <!-- /wp:list -->
 
@@ -5309,7 +5343,7 @@ const POSTS = [
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p class=""><strong>最後更新：2026年10月6日</strong>（新增 2027 年票價 66.80 歐元、Jobticket／學生票新價、既有訂閱需主動同意的提醒）<br>前次更新：2026年3月29日<br>原文發布：2023年6月24日</p>
+<p class=""><strong>最後更新：2026年12月18日</strong>（2027 年票價 66.80 歐元再確認、改寫成跨年後仍正確的說法、補全年費用 801.60 歐元）<br>前次更新：2026年10月6日（新增 2027 年票價、Jobticket／學生票新價、既有訂閱需主動同意的提醒）<br>原文發布：2023年6月24日</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -5323,6 +5357,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li class=""><a href="https://www.adac.de/news/deutschlandticket/" target="_blank" rel="noreferrer noopener">ADAC — Deutschlandticket 2026 漲至63歐元</a></li>
+<li class=""><a href="https://www.zdfheute.de/politik/deutschland/deutschlandticket-preis-2027-regionalverkehr-nahverkehr-100.html" target="_blank" rel="noopener noreferrer">ZDFheute — Deutschlandticket kostet ab Januar 2027 66,80 Euro（含 Jobticket、學生票新價）</a></li>
 <!-- /wp:list-item -->
 <!-- wp:list-item -->
 <li class=""><a href="https://hessen.de/presse/ab-2027-kostet-das-deutschlandticket-6680-euro" target="_blank" rel="noreferrer noopener">黑森邦（Hessen）政府新聞稿 — 2027 年起 66.80 歐元、Jobticket 與學生票價格</a></li>
@@ -5517,9 +5552,9 @@ const POSTS = [
   },
   {
     slug: 'german-bank-recommendation',
-    title: '2026 推薦的免付費德國銀行',
+    title: '2027 推薦的免付費德國銀行',
     date: '2026-07-10',
-    updated: '2026-12-05',
+    updated: '2026-12-16',
     categories: ["來德生活必辦事項", "德國生活"],
     tags: ["免費", "德國", "折扣碼", "推薦", "銀行"],
     excerpt: '在德國生活的這些年來，用過不少間銀行，Deutsche Bank德意志銀行、Sparkasse、Comdirekt、Revolut、N26還有Commerzbank德國商業銀行。這篇會來介紹四間我推薦的銀行（含最新加入的 BBVA 高 Cashback 首選），以及分析其優缺點。至於為什麼不介…',
@@ -5549,7 +5584,7 @@ const POSTS = [
 <!-- /wp:group -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size" style="color:#888;">最後更新：2026 年 12 月 5 日（Revolut 補上新戶活存優惠 4.25% 的完整條件；更正「沒有貸款」為德國已開放私人貸款、信用卡仍未開放；移除已結束的 Visa 秋季回饋活動）。2026 年 11 月 29 日（Commerzbank 新戶開戶獎金官方確認 €100、前 3 個月免月費、交易條件新增「3 個月合計 15 筆」、條件翻譯更正為活期帳戶 Girokonto、補上臨櫃每筆 €3.90）。2026 年 11 月 13 日（BBVA 優惠期後的長期利率 10/1 起調高為 2.50%／符合條件 3.00%；推薦開戶獎勵補註「註冊後 90 天內首刷」；圖卡改為 11 月新版）。2026 年 10 月 29 日：BBVA 9/15 起新開戶條件調高為利率與回饋皆 3.75%；BBVA 信用卡首發優惠 9/30 已結束；N26 免費版每月免費提款改為 2 次；Commerzbank 開戶獎金活動日期更新）</p>
+<p class="has-small-font-size" style="color:#888;">最後更新：2026 年 12 月 16 日（BBVA 12/15 起新戶條件改為前 4 個月活存利率與刷卡回饋皆 4.25%、高利只算 €10 萬以內、每月回饋計算上限改為 €353、回饋合計最高 €60；圖卡改為 12 月新版；Revolut 與 BBVA 的比較同步更新）。2026 年 12 月 5 日（Revolut 補上新戶活存優惠 4.25% 的完整條件；更正「沒有貸款」為德國已開放私人貸款、信用卡仍未開放；移除已結束的 Visa 秋季回饋活動）。2026 年 11 月 29 日（Commerzbank 新戶開戶獎金官方確認 €100、前 3 個月免月費、交易條件新增「3 個月合計 15 筆」、條件翻譯更正為活期帳戶 Girokonto、補上臨櫃每筆 €3.90）。2026 年 11 月 13 日（BBVA 優惠期後的長期利率 10/1 起調高為 2.50%／符合條件 3.00%；推薦開戶獎勵補註「註冊後 90 天內首刷」；圖卡改為 11 月新版）。2026 年 10 月 29 日：BBVA 9/15 起新開戶條件調高為利率與回饋皆 3.75%；BBVA 信用卡首發優惠 9/30 已結束；N26 免費版每月免費提款改為 2 次；Commerzbank 開戶獎金活動日期更新）</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -5577,8 +5612,12 @@ const POSTS = [
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202611_圖卡1_封面.png" alt="BBVA 永久免費帳戶，前 6 個月活存利率與刷卡回饋皆 3.75%，用推薦碼開戶並首刷送 40 歐元（2026/11 條件）"/><figcaption class="wp-element-caption">BBVA：永久免費帳戶 × 前 6 個月 3.75% 活存 × 3.75% 刷卡回饋（2026/11 條件）</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202612_圖卡1_封面.png" alt="BBVA 永久免費帳戶，12/15 起開戶前 4 個月活存利率與刷卡回饋皆 4.25%，用推薦碼開戶並首刷送 40 歐元（2026/12 條件）"/><figcaption class="wp-element-caption">BBVA：永久免費帳戶 × 前 4 個月 4.25% 活存 × 4.25% 刷卡回饋（2026/12/15 起新戶條件）</figcaption></figure>
 <!-- /wp:image -->
+
+<!-- wp:paragraph -->
+<p class=""><strong>📌 2026/12/15 起新戶條件有變：</strong>利率與刷卡回饋都從 3.75% 調高到 <strong>4.25%</strong>，但優惠期從 6 個月<strong>縮短為 4 個月</strong>，高利只算 <strong>€10 萬以內</strong>，回饋合計上限也從 €90 降為 <strong>€60</strong>。換算下來，存 €10,000 的人半年利息跟舊條件只差幾歐元，主要差在回饋少拿 €30。以下內容已全部改為新條件。</p>
+<!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">優點：</h3>
@@ -5590,15 +5629,15 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class=""><strong>3.75% 年利率，前 6 個月高利活存！</strong>（2026/09/15 起首次開戶適用）開戶後前六個月享有 <strong>3.75% p.a.</strong> 活期帳戶利率（餘額 ≤ €200,000 部分；€200,000–€500,000 部分為 <strong>2.5%</strong>，逾 €500,000 不計息），利息依每日結餘計算、每月直接入帳，完全不需要任何條件。六個月後轉為長期變動利率 <strong>2.50%</strong>（若有<strong>薪資或退休金入帳</strong>，或每月以 BBVA 金融卡與信用卡<strong>合計支付超過 €1,500</strong>，則為 <strong>3.00%</strong>；BBVA 每月自動檢查是否符合）。這是 <strong>2026/10/1 起調高</strong>後的利率，原本為 2.25%／2.75%，部分比價網站尚未更新。變動利率每季檢視、可能調整，但保證不低於歐洲央行存款機制利率的 25%，實際以開戶時 BBVA 官網公告為準。資金隨時可以動用，不是定存！</li>
+<li class=""><strong>4.25% 年利率，前 4 個月高利活存！</strong>（2026/12/15 起首次開戶適用）開戶後前四個月享有 <strong>4.25% p.a.</strong> 活期帳戶利率（餘額 ≤ €100,000 部分；€100,000–€500,000 部分為 <strong>2.5%</strong>，逾 €500,000 不計息），利息依每日結餘計算、每月直接入帳，完全不需要任何條件。以存 €10,000 試算，前 4 個月稅前約 <strong>€142</strong> 利息。四個月後轉為長期變動利率 <strong>2.50%</strong>（若有<strong>薪資或退休金入帳</strong>，或每月以 BBVA 金融卡與信用卡<strong>合計支付超過 €1,500</strong>，則為 <strong>3.00%</strong>；BBVA 每月自動檢查是否符合）。這是 <strong>2026/10/1 起調高</strong>後的利率，原本為 2.25%／2.75%，部分比價網站尚未更新。變動利率每季檢視、可能調整，但保證不低於歐洲央行存款機制利率的 25%，實際以開戶時 BBVA 官網公告為準。資金隨時可以動用，不是定存！</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class=""><strong>💰 3.75% 消費現金回饋，真金白銀自動入帳！</strong>（2026/09/15 起首次開戶適用）使用 BBVA Debit 卡消費享 <strong>3.75% Cashback</strong>，每月消費計算上限 €400（每月最高回饋 €15），Cashback 自動回饋到帳戶、不需要手動申請，前 6 個月合計最高 <strong>€90</strong>。（9/15 前開戶的舊條件為 3.5%、每月上限 €350、半年最高約 €73。）</li>
+<li class=""><strong>💰 4.25% 消費現金回饋，真金白銀自動入帳！</strong>（2026/12/15 起首次開戶適用）使用 BBVA Debit 卡消費享 <strong>4.25% Cashback</strong>，每月消費計算上限 €353（每月最高回饋 €15），<strong>從第一筆刷卡起算 4 個月</strong>，合計最高 <strong>€60</strong>；Cashback 自動回饋到帳戶、不需要手動申請。提領現金、加密貨幣、博弈投注、催收款項，以及付給銀行與金融機構的費用不計回饋。（12/15 前的條件為 3.75%、每月上限 €400、6 個月最高 €90。）</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class=""><strong>🎁 使用我的推薦碼開戶：完成首刷再送 40 歐元！</strong>用推薦碼 <strong>1E4C0020FB1A6A</strong> 開戶，並在<strong>註冊後 90 天內</strong>用 BBVA Debit 卡（虛擬卡或實體卡皆可）完成一筆消費（無最低消費），即可獲得 <strong>40 歐元</strong>開戶獎勵金，加上前 6 個月 Cashback，真的是開戶就賺！⚠️ 推薦碼要在開戶時填入。</li>
+<li class=""><strong>🎁 使用我的推薦碼開戶：完成首刷再送 40 歐元！</strong>用推薦碼 <strong>1E4C0020FB1A6A</strong> 開戶，並在<strong>註冊後 90 天內</strong>用 BBVA Debit 卡（虛擬卡或實體卡皆可）完成一筆消費（無最低消費），即可獲得 <strong>40 歐元</strong>開戶獎勵金，同一筆首刷也會啟動 4 個月的 Cashback，真的是開戶就賺！⚠️ 推薦碼要在開戶時填入。</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -5611,11 +5650,11 @@ const POSTS = [
 <!-- /wp:list -->
 
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202611_圖卡2_活存利率.png" alt="BBVA 活存利率：前 6 個月 3.75%（20 萬歐元以內），優惠期後 2.50%，有薪轉或每月刷卡滿 1,500 歐元為 3.00%"/><figcaption class="wp-element-caption">活存利率分層：前 6 個月 3.75%（餘額 ≤ €200,000），優惠期後 2.50%（符合條件 3.00%）</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202612_圖卡2_活存利率.png" alt="BBVA 活存利率：前 4 個月 4.25%（10 萬歐元以內），優惠期後 2.50%，有薪轉或每月刷卡滿 1,500 歐元為 3.00%"/><figcaption class="wp-element-caption">活存利率分層：前 4 個月 4.25%（餘額 ≤ €100,000），優惠期後 2.50%（符合條件 3.00%）</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202611_圖卡3_刷卡回饋.png" alt="BBVA 刷卡回饋 3.75%，每月消費計算上限 400 歐元、每月回饋上限 15 歐元，半年最高 90 歐元"/><figcaption class="wp-element-caption">刷卡回饋：3.75%、每月計算上限 €400（月回饋最高 €15）、前 6 個月最高 €90</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202612_圖卡3_刷卡回饋.png" alt="BBVA 刷卡回饋 4.25%，每月消費計算上限 353 歐元、每月回饋上限 15 歐元，4 個月最高 60 歐元"/><figcaption class="wp-element-caption">刷卡回饋：4.25%、每月計算上限 €353（月回饋最高 €15）、從首刷起算 4 個月最高 €60</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -5628,7 +5667,7 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">3.75% 高利率僅前 6 個月：之後轉為長期變動利率（基本 2.50%；有薪資或退休金入帳，或兩張卡每月合計支付超過 €1,500 則為 3.00%），雖然仍有保證，但不如前 6 個月高。適合開戶後積極利用前半年的高利優惠。</li>
+<li class="">4.25% 高利率僅前 4 個月（比舊條件少 2 個月）：之後轉為長期變動利率（基本 2.50%；有薪資或退休金入帳，或兩張卡每月合計支付超過 €1,500 則為 3.00%），雖然仍有保證，但不如前 4 個月高。適合開戶後積極利用前 4 個月的高利優惠。</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -5636,16 +5675,16 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">存款保障看西班牙：BBVA 德國是西班牙 BBVA 的分行，存款由<strong>西班牙存款保險</strong>保障，每人上限 <strong>10 萬歐元</strong>（與德國銀行的法定保障額度相同）。前 6 個月的 3.75% 雖然算到 20 萬歐元，但超過 10 萬歐元的部分不在存款保險範圍內。</li>
+<li class="">存款保障看西班牙：BBVA 德國是西班牙 BBVA 的分行，存款由<strong>西班牙存款保險</strong>保障，每人上限 <strong>10 萬歐元</strong>（與德國銀行的法定保障額度相同）。新條件的 4.25% 剛好只算到 €10 萬，跟存款保險上限一致；超過 €10 萬的部分只有 2.5%，也不在存款保險範圍內。</li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list -->
 
 <!-- wp:image {"sizeSlug":"large","linkDestination":"none"} -->
-<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202611_圖卡4_開戶40歐.png" alt="BBVA 開戶三步驟與推薦碼 1E4C0020FB1A6A，註冊後 90 天內完成首刷送 40 歐元"/><figcaption class="wp-element-caption">開戶三步驟：用推薦碼 1E4C0020FB1A6A 線上開戶 → 90 天內完成一筆首刷 → €40 入帳</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202612_圖卡4_開戶40歐.png" alt="BBVA 開戶三步驟與推薦碼 1E4C0020FB1A6A，註冊後 90 天內完成首刷送 40 歐元"/><figcaption class="wp-element-caption">開戶三步驟：用推薦碼 1E4C0020FB1A6A 線上開戶 → 90 天內完成一筆首刷 → €40 入帳</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:image -->
-<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202611_圖卡5_開戶前須知.png" alt="BBVA 開戶前須知：存款由西班牙存款保險保障每人 10 萬歐元、3.75% 只有前半年、純數位銀行 App 僅德英文"/><figcaption class="wp-element-caption">開戶前須知：存款保障看西班牙（每人 10 萬歐元）、高利率只有前半年、全靠 App</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="assets/images/bbva/promo/BBVA_202612_圖卡5_開戶前須知.png" alt="BBVA 開戶前須知：存款由西班牙存款保險保障每人 10 萬歐元、4.25% 只有前 4 個月、純數位銀行 App 僅德英文"/><figcaption class="wp-element-caption">開戶前須知：存款保障看西班牙（每人 €10 萬）、高利率只有前 4 個月、全靠 App</figcaption></figure>
 <!-- /wp:image -->
 
 <!-- wp:heading {"level":3} -->
@@ -5653,11 +5692,11 @@ const POSTS = [
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p class="">BBVA 是目前回饋最多、最高的免費德國銀行，集合了<strong>永久免費帳戶、活期高利率（前 6 個月 3.75%）、Debit 卡消費現金回饋</strong>三大優點於一身，在德國的銀行裡真的很少見。開戶零成本，用推薦碼完成首刷還可以額外拿 40 歐元獎勵金。如果你還沒有德國銀行帳戶，或是想換一間真的對你有實際利益的銀行，BBVA 會是很值得考慮的選擇！</p>
+<p class="">BBVA 是目前回饋最多、最高的免費德國銀行，集合了<strong>永久免費帳戶、活期高利率（前 4 個月 4.25%）、Debit 卡消費現金回饋</strong>三大優點於一身，在德國的銀行裡真的很少見。開戶零成本，用推薦碼完成首刷還可以額外拿 40 歐元獎勵金。如果你還沒有德國銀行帳戶，或是想換一間真的對你有實際利益的銀行，BBVA 會是很值得考慮的選擇！</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p class=""><em>🎁 使用以下連結開戶並輸入推薦碼 <strong>1E4C0020FB1A6A</strong>，註冊後 90 天內完成一筆 BBVA 卡消費（無最低消費）即可獲得 <strong>40 歐元</strong>開戶獎勵金，加上前 6 個月享 <strong>3.75% Cashback</strong>（9/15 起新開戶）！也是給我繼續維持此網站的小小贊助，感謝！</em></p>
+<p class=""><em>🎁 使用以下連結開戶並輸入推薦碼 <strong>1E4C0020FB1A6A</strong>，註冊後 90 天內完成一筆 BBVA 卡消費（無最低消費）即可獲得 <strong>40 歐元</strong>開戶獎勵金，加上前 4 個月享 <strong>4.25% Cashback</strong>（12/15 起新開戶）！也是給我繼續維持此網站的小小贊助，感謝！</em></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -5667,7 +5706,7 @@ const POSTS = [
 <!-- /wp:buttons -->
 
 <!-- wp:paragraph -->
-<p class="post-sources">📚 來源（2026/11/13 查核）：<a href="https://www.bbva.de/privat/services/gehaltskonto-und-zinsvorteile.html" target="_blank" rel="noopener noreferrer">BBVA 官網｜薪轉帳戶與利率優惠</a> · <a href="https://www.bbva.de/privat/aktionen/freunde-werben.html" target="_blank" rel="noopener noreferrer">BBVA 官網｜推薦好友活動</a> · <a href="https://www.biallo.de/konten-karten/news/bbva-hebt-auf-3-75-prozent-an-wann-das-girokonto-das-tagesgeld-schlaegt/" target="_blank" rel="noopener noreferrer">biallo：BBVA 調高至 3.75%</a> · <a href="https://www.capitalo.de/anbieter/bbva/news/bbva-tagesgeld-zinsen" target="_blank" rel="noopener noreferrer">capitalo：BBVA 優惠期後利率 10/1 起調高</a> · <a href="https://travel-dealz.de/blog/bbva-girokonto/" target="_blank" rel="noopener noreferrer">travel-dealz：BBVA 帳戶優缺點</a></p>
+<p class="post-sources">📚 來源（2026/12/16 查核）：<a href="https://www.bbva.de/privat/services/gehaltskonto-und-zinsvorteile.html" target="_blank" rel="noopener noreferrer">BBVA 官網｜薪轉帳戶與利率優惠</a> · <a href="https://www.bbva.de/privat/produkte/karten/debitkarte.html" target="_blank" rel="noopener noreferrer">BBVA 官網｜Debitkarte 刷卡回饋</a> · <a href="https://www.bbva.de/privat/aktionen/freunde-werben.html" target="_blank" rel="noopener noreferrer">BBVA 官網｜推薦好友活動</a> · <a href="https://www.biallo.de/konten-karten/news/bbva-hebt-den-zins-beim-girokonto-auf-4-25-prozent-was-das-wirklich-bringt/" target="_blank" rel="noopener noreferrer">biallo：BBVA 調高至 4.25%、優惠期縮短為 4 個月</a> · <a href="https://www.dealdoktor.de/bbva-girokonto/" target="_blank" rel="noopener noreferrer">dealdoktor：BBVA 4.25% 新條件整理</a> · <a href="https://www.capitalo.de/anbieter/bbva/news/bbva-tagesgeld-zinsen" target="_blank" rel="noopener noreferrer">capitalo：BBVA 優惠期後利率 10/1 起調高</a> · <a href="https://travel-dealz.de/blog/bbva-girokonto/" target="_blank" rel="noopener noreferrer">travel-dealz：BBVA 帳戶優缺點</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -5873,11 +5912,11 @@ const POSTS = [
 <!-- /wp:list -->
 
 <!-- wp:paragraph -->
-<figure class="wp-block-image size-large"><img src="assets/images/revolut/promo/Revolut_202612_圖卡4_比較BBVA.png" alt="Revolut 與 BBVA 活存比較：存 1 萬歐元放 4 個月，Revolut 4.25% 稅前約 140 歐元、BBVA 3.75% 約 123 歐元"/><figcaption class="wp-element-caption">跟 BBVA 比：利率較高，但期間短、額度小</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="assets/images/revolut/promo/Revolut_202612_圖卡4_比較BBVA_v2.png" alt="Revolut 與 BBVA 活存比較：存 1 萬歐元放 4 個月，Revolut 4.25% 稅前約 140 歐元、BBVA 4.25% 約 142 歐元"/><figcaption class="wp-element-caption">跟 BBVA 比：一樣 4.25%、一樣約 4 個月，BBVA 額度較大、不必刷卡</figcaption></figure>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p class="">跟上面的 <a href="#bbva">BBVA</a> 比：BBVA 是前 6 個月 3.75%、€200,000 以內都算、不需要刷卡；Revolut 利率較高，但只有約 4 個月、額度 €25,000，還得每個月刷 3 筆。以存 €10,000 試算，4 個月下來 Revolut 約 <strong>€140</strong>、BBVA 約 <strong>€123</strong> 利息（稅前、未計複利）——差距不大，Revolut 比較適合本來就會拿它日常刷卡的人。</p>
+<p class="">跟上面的 <a href="#bbva">BBVA</a> 比：BBVA 自 2026/12/15 起的新戶條件同樣是 4.25%、前 4 個月，€100,000 以內都算、不需要刷卡；Revolut 只算 €25,000 以內，還得每期刷 3 筆。以存 €10,000 試算，4 個月下來 Revolut 約 <strong>€140</strong>、BBVA 約 <strong>€142</strong> 利息（稅前、未計複利）——幾乎打平，Revolut 比較適合本來就會拿它日常刷卡的人，金額較大或不想管刷卡條件的人選 BBVA 比較省事。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -6246,12 +6285,12 @@ const POSTS = [
   },
   {
     slug: 'tax-software-2024',
-    title: '2026 德國報稅軟體推薦',
+    title: '2027 德國報稅軟體推薦',
     date: '2026-03-29',
-    updated: '2026-08-14',
+    updated: '2026-12-18',
     categories: ["來德生活必辦事項"],
     tags: ["報稅", "德國", "折扣碼", "推薦", "軟體", "退稅"],
-    excerpt: '2025 課稅年度的申報截止日 2026 年 7 月 31 日已經過了——逾期會怎樣、自願申報還來得及嗎，本文一次說清楚。並比較 SteuerBot（€39.99、退稅低於 €50 免費）與 Taxfix（€49.99、夫妻合併 €69.99）等主流德國報稅軟體的優缺點與 2026 年最新價格。',
+    excerpt: '2027 年報稅季開跑：2026 課稅年度自行申報期限是 2027 年 8 月 2 日（7/31 適逢週六順延）。比較 SteuerBot（€39.99、退稅低於 €50 免費）與 Taxfix（單次 €49.99、訂閱每年 €39.99；夫妻合併 €69.99／€59.99）等主流德國報稅軟體的優缺點與最新價格。',
     emoji: '💻',
     content: `<!-- wp:paragraph {"textColor":"vivid-red","fontSize":"medium"} -->
 <p class="has-vivid-red-color has-text-color has-medium-font-size">各年度德國稅務申報截止日（2022–2026 課稅年度）</p>
@@ -6283,12 +6322,12 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class=""><strong>2026 課稅年度</strong>（明年才要申報的這一年）自行申報截止日為 <strong>2027 年 7 月 31 日</strong>；委託稅務師者延至 <strong>2028 年 2 月底</strong>。</li>
+<li class=""><strong>2026 課稅年度</strong>（2027 年要報的這一年）自行申報期限本來是 2027 年 7 月 31 日，但這天是星期六，順延到 <strong>2027 年 8 月 2 日</strong>星期一；委託稅務師或薪資稅協助協會者延至 <strong>2028 年 2 月 29 日</strong>。</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
 <!-- wp:paragraph {"textColor":"vivid-red"} -->
-<p class="has-vivid-red-color has-text-color"><strong>⏰ 2026/08 提醒：2025 課稅年度的自行申報期限（2026 年 7 月 31 日）已經過了。</strong>接下來分兩種情況：<strong>①有申報義務的人</strong>——已算逾期，逾期金（Verspätungszuschlag）每逾一個月加收應納稅額的 0.25%、每月至少 <strong>€25</strong>，越拖越貴，請盡快補報；若確有正當理由，可向稅務局申請事後延期（Fristverlängerung），但要主動聯繫。<strong>②沒有申報義務、純粹想退稅的人</strong>——完全不受 7/31 限制，可回溯 <strong>4 年</strong>，2025 年度最晚在 <strong>2029 年 12 月 31 日</strong>前提交都還能領退稅，現在報一點都不遲。分不清自己屬於哪一種，看<a href="/posts/german-tax-guide-2026.html">2026 德國報稅攻略</a>的「誰有報稅義務」一節。</p>
+<p class="has-vivid-red-color has-text-color"><strong>⏰ 2026/12 更新：2027 年報稅季開跑。</strong>1 月拿到雇主的年度薪資稅證明（Lohnsteuerbescheinigung）就能開始報 <strong>2026 課稅年度</strong>，這一年度的新規（基本免稅額 €12,348、通勤從第一公里起每公里 €0.38、工會會費另外扣）整理在<a href="/posts/german-tax-guide-2026.html">2027 德國報稅攻略</a>。<strong>還沒交 2025 年度、又有申報義務的人</strong>：自行申報期限 2026 年 7 月 31 日已經過了，已算逾期，逾期金（Verspätungszuschlag）每逾一個月加收應納稅額的 0.25%、每月至少 <strong>€25</strong>，請盡快補報；改找稅務師或薪資稅協助協會則可用到 2027 年 3 月 1 日。<strong>沒有申報義務、純粹想退稅的人</strong>不受這些期限限制，可回溯 <strong>4 年</strong>——要補 2022 年度的話，2026 年 12 月 31 日是最後一天。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
@@ -6313,7 +6352,11 @@ const POSTS = [
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li class="">針對 2024 課稅年度：逾期超過 21 個月。</li>
+<li class="">針對 2024 課稅年度：逾期超過 21 個月，</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li class="">2025 課稅年度起回到常態：課稅年度結束後超過 14 個月仍未申報。</li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list -->
 
@@ -6322,7 +6365,7 @@ const POSTS = [
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"className":"o-typing-delay-2s o-typing-slower"} -->
-<h2 class="o-typing-delay-2s o-typing-slower wp-block-heading">Taxfix <sub><sup>（介面最好，但今年價格最貴）</sup></sub></h2>
+<h2 class="o-typing-delay-2s o-typing-slower wp-block-heading">Taxfix <sub><sup>（介面最好，單次購買最貴）</sup></sub></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
@@ -6364,11 +6407,12 @@ const POSTS = [
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">價格（2026/08 更新）：單人 €49.99、夫妻合併申報 €69.99</h3>
+<h3 class="wp-block-heading">價格（2026/12 更新）：單次 €49.99、訂閱每年 €39.99（夫妻合併 €69.99／€59.99）</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p class="">若要請他們的稅務人員代辦（Expertenservice），費用另計、起價約 <strong>€99.99</strong>，實際金額依案件複雜度而定，以官網當期報價為準 💸</p>
+<p class="">Taxfix 自己報（Basic）分兩種付法：<strong>單次購買</strong>單人 €49.99、夫妻合併 €69.99；<strong>年度訂閱</strong>單人每年 €39.99、夫妻合併每年 €59.99，訂閱會自動續約，只想報一次的人記得取消。若要請他們的稅務人員代辦（Expert），費用另計、起價約 <strong>€99.99</strong>，實際金額依案件複雜度而定，以官網當期報價為準 💸</p>
+<p class="post-sources">📚 來源：<a href="https://taxfix.de/kosten/" target="_blank" rel="noopener noreferrer">Taxfix｜價格總覽（訂閱與單次購買）</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:image {"id":449,"sizeSlug":"large","linkDestination":"custom"} -->
@@ -6396,11 +6440,11 @@ const POSTS = [
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><strong>價格（2026/08 更新）：退稅金額低於 €50 免費</strong></h3>
+<h3 class="wp-block-heading"><strong>價格（2026/12 確認）：退稅金額低於 €50 免費</strong></h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p class="">退稅超過 €50 才收費，<strong>提交時一次收 €39.99</strong>——可以先把資料全部填完、看到試算金額再決定要不要送出，不滿意就不用付錢。跟 Taxfix 的 €49.99 相比便宜 €10，夫妻合併申報的價差更大，這也是我自己現在固定用 SteuerBot 的原因。<strong>🎁 用我的邀請連結註冊還可以再折 €10</strong>（註冊或登入後邀請自動啟用）：</p>
+<p class="">退稅超過 €50 才收費，<strong>提交時一次收 €39.99</strong>——可以先把資料全部填完、看到試算金額再決定要不要送出，不滿意就不用付錢。跟 Taxfix 單次購買的 €49.99 相比便宜 €10，而且不必綁訂閱；Taxfix 改用訂閱雖然也是 €39.99，但會每年自動續約。這也是我自己現在固定用 SteuerBot 的原因。<strong>🎁 用我的邀請連結註冊還可以再折 €10</strong>（註冊或登入後邀請自動啟用）：</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -6418,7 +6462,7 @@ const POSTS = [
 <!-- /wp:image -->
 
 <!-- wp:paragraph -->
-<p class="">整體來說兩個軟體我都使用過，比較有趣的是我基本上兩個都會輸入一次，然後比較一下兩邊試算出來的金額，然後取高者使用😂 沒錯！你沒看錯，我發現就算兩邊提供一樣的數字跟資料，出來的結果也不一樣，不過我也沒有特別去追究小差異在哪。<strong>介面上我比較喜歡 Taxfix，但價格也比較貴（€49.99 vs €39.99），Steuerbot 的價格比較親民</strong>，而且退稅低於 €50 還不用錢，所以我自己後來都固定用 Steuerbot。</p>
+<p class="">整體來說兩個軟體我都使用過，比較有趣的是我基本上兩個都會輸入一次，然後比較一下兩邊試算出來的金額，然後取高者使用😂 沒錯！你沒看錯，我發現就算兩邊提供一樣的數字跟資料，出來的結果也不一樣，不過我也沒有特別去追究小差異在哪。<strong>介面上我比較喜歡 Taxfix，但單次購買比較貴（€49.99 vs €39.99），Steuerbot 不用訂閱、價格比較親民</strong>，而且退稅低於 €50 還不用錢，所以我自己後來都固定用 Steuerbot。</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
@@ -6535,7 +6579,7 @@ const POSTS = [
   },
   {
     slug: 'permanent-residence-2026',
-    title: '2026 德國永居 vs 歐盟永居 懶人包',
+    title: '2027 德國永居 vs 歐盟永居 懶人包',
     date: '2026-03-29',
     updated: '2026-11-26',
     categories: ["來德生活必辦事項", "德國生活"],
