@@ -493,7 +493,7 @@ function plistPath(label) { return path.join(os.homedir(), "Library", "LaunchAge
 function xmlEscape(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
 const shq = s => `'${s.replace(/'/g, `'\\''`)}'`;
 
-function writeAndLoadPlist(label, cmd, calendarXml) {
+function writeAndLoadPlist(label, cmd, calendarXml, scheduleKey = "StartCalendarInterval") {
   const plist = plistPath(label);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -502,7 +502,7 @@ function writeAndLoadPlist(label, cmd, calendarXml) {
   <key>ProgramArguments</key><array>
     <string>/bin/zsh</string><string>-lc</string><string>${xmlEscape(cmd)}</string>
   </array>
-  <key>StartCalendarInterval</key>${calendarXml}
+  <key>${scheduleKey}</key>${calendarXml}
   <key>RunAtLoad</key><false/>
 </dict></plist>
 `;
@@ -514,25 +514,25 @@ function writeAndLoadPlist(label, cmd, calendarXml) {
   return { label, plist };
 }
 function scheduleLaunchd(platform, post, scheduleStr) {
-  const [y, mo, d, h, mi] = parseSchedule(scheduleStr); // launchd 用本機時區＝Europe/Berlin
+  // 排程時間一律是 Europe/Berlin；換成絕對時間（Unix 秒），不依賴 Mac 本機時區。
+  // 用 StartInterval 每 5 分鐘檢查一次、時間到才發：Mac 在台灣或跨時區飛行都不會提早或延後；
+  // 到點時若在睡眠，喚醒後 5 分鐘內補發。（2026/12/19 修：原本用 StartCalendarInterval，
+  // 在台灣時區的 Mac 上會變成台灣 19:05＝德國 12:05 發出）
+  const targetUnix = berlinToUnix(scheduleStr);
   const { flag, log } = LAUNCHD[platform];
   const label = launchdLabel(platform, post.id);
   const plist = plistPath(label);
   const logPath = path.join(REPO_ROOT, "social", log);
   const cmd = [
+    `TIG_TARGET_EPOCH=${targetUnix}; [ "$(date +%s)" -ge "$TIG_TARGET_EPOCH" ] || exit 0;`,
     `cd ${shq(REPO_ROOT)}`,
     `&& ${shq(process.execPath)} scripts/social-post.mjs ${flag} --now --file ${shq(POSTS_FILE)} --id ${shq(post.id)} >> ${shq(logPath)} 2>&1`,
     `; /bin/rm -f ${shq(plist)}`,
     `; /bin/launchctl bootout gui/$(id -u)/${label} 2>/dev/null`,
   ].join(" ");
-  return writeAndLoadPlist(label, cmd, `<dict>
-    <key>Year</key><integer>${y}</integer>
-    <key>Month</key><integer>${mo}</integer>
-    <key>Day</key><integer>${d}</integer>
-    <key>Hour</key><integer>${h}</integer>
-    <key>Minute</key><integer>${mi}</integer>
-  </dict>`);
+  return writeAndLoadPlist(label, cmd, `<integer>300</integer>`, "StartInterval");
 }
+
 function installThreadsRefreshJob() {
   const logPath = path.join(REPO_ROOT, "social", "threads-refresh.log");
   const cmd = `cd ${shq(REPO_ROOT)} && ${shq(process.execPath)} scripts/social-post.mjs --threads-refresh >> ${shq(logPath)} 2>&1`;

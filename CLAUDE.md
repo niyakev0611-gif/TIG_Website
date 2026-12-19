@@ -574,6 +574,8 @@ IG 曾因貼文超過字數上限被拒登（"Text des Beitrags ist zu lang"）�
   `platforms` 寫 `["fb","ig","threads"]`；時間一律 Europe/Berlin。
 - **FB**：multi-photo + FB 原生排程（`published=false` + `scheduled_publish_time`），到點 FB 自動公開。
 - **IG**：Graph API 不支援未來排程 → 腳本建 macOS launchd 一次性任務，到點本機自動發輪播。
+  launchd 任務以絕對時間（Unix 秒）判斷、每 5 分鐘檢查一次，**不依賴 Mac 時區**——用戶常在台灣，
+  2026/12/19 以前用本機時區排，Mac 在台灣時會變成德國中午就發（已修正）。
   IG 圖片吃網站公開 URL，**所以必須先合併 PR、GitHub Pages 部署完成後才能排 IG**。
 - **Threads**：獨立 Threads API，**不在 Business Suite／粉專 token 底下**；同樣不支援未來排程 →
   launchd 到點發輪播＋自我回覆。圖片同樣吃網站公開 URL（先合併 PR、部署完成）。
