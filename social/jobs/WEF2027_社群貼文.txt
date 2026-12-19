@@ -1,7 +1,7 @@
 世界經濟論壇《未來就業報告 2027》— 社群貼文
 輪播順序（9 張）：圖卡1 成長衰退職缺 → 圖表1 成長衰退職位 → 圖卡2 汽車業縮編 → 圖卡3 德國企業 → 圖表2 德國貿易壁壘 → 圖卡4 學歷與技能 → 圖表3 招募評估方式 → 圖表4 技能需求 → 圖卡5 求職建議
 （圖卡與圖表都在 assets/images/2026/wef/；圖表是用報告數字自己重畫的，不是原圖截圖）
-建議排程（待確認）：FB 2026-12-14 19:00／IG 19:05／Threads 19:10（Europe/Berlin）
+建議排程（待確認）：第一則 2026-12-21、第二則 2026-12-23，FB 19:00／IG 19:05／Threads 19:10（Europe/Berlin）
 報告截圖只放網站長文，不放社群貼文。
 文章網址：https://taiwanese-in-germany.com/posts/wef-future-of-jobs-2027.html
 
@@ -86,5 +86,87 @@
 📚 資料來源
 世界經濟論壇報告：https://www.weforum.org/publications/the-future-of-jobs-report-2027
 聯邦勞動署 11 月數據：https://www.arbeitsagentur.de/presse/2026-47-arbeitsmarkt-im-november-2026
+
+完整來源清單在網站文末。
+
+
+════════════════════════════
+第二則：在德台灣人求職數據（5 張：求職數據1～5）
+════════════════════════════
+
+【FB 版】
+
+📊 在德國找工作，台灣人該看哪些數字？未來就業報告 2027 延伸篇
+
+上一篇整理了世界經濟論壇《未來就業報告 2027》的全球與德國趨勢。這篇把報告的產業數據，加上德國官方與產業公會的最新統計，整理出跟在德台灣人求職最相關的五組數字。
+
+💻 德國 IT 職缺三年少了將近一半
+▪️ 企業找不到人的 IT 職缺：2023 年 14.9 萬個 → 2026 年【7.9 萬個】（Bitkom）
+▪️ 企業說找不到人的第一個原因：應徵者【德語不足 47%】
+▪️ 聯邦勞動署 2025 年缺工分析：【軟體開發已不再列為缺工職業】
+
+🤖 資訊業：AI 人才在長，軟體開發停滯
+▪️ 資訊與科技服務業雇主預估 AI 與機器學習專家淨增【45%】
+▪️ 資料分析 +26%、資料工程 +23%
+▪️ 軟體與應用程式開發【0】，低於各產業平均的 +8%
+
+🏭 哪些產業還在擴編？
+▪️ 預期擴編的雇主比例：電子業 55%、醫療保健 54%、資訊與科技服務 51%，都高於平均 49%
+▪️ 汽車業 54% 預期擴編，但也有 28% 把縮編列為主要策略
+
+🇩🇪 德國雇主怎麼看移民
+▪️ 「移民增加」淨影響 +17，比全球 +24 保守
+▪️ 「移民減少」淨影響【−40】，比全球 −33 更擔心：少了外籍人才，企業會受傷
+
+🔢 四個關鍵數字
+▪️ 2027 年藍卡年薪門檻預計【€53,100】
+▪️ 2025 年核發【54,951 張】藍卡
+▪️ 2025 年缺工職業 157 個，照護、醫療、營建與手工業缺最多
+▪️ 缺工職業從業者中【14.6%】是外籍
+
+📖 完整解析：https://taiwanese-in-germany.com/posts/wef-future-of-jobs-2027.html#more-data
+
+📚 資料來源：
+▪️ World Economic Forum：The Future of Jobs Report 2027 https://www.weforum.org/publications/the-future-of-jobs-report-2027
+▪️ Bitkom：IT 專業人才市場 2026 https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-hat-sich-in-den-letzten-drei-Jahren-halbiert
+▪️ 聯邦勞動署：2025 年缺工分析 https://www.arbeitsagentur.de/presse/2026-32-fachkraefte-bleiben-knapp-zuwanderung-gewinnt-weiter-an-bedeutung
+▪️ 聯邦議院：2025 年藍卡核發數 https://www.bundestag.de/presse/hib/kurzmeldungen-1187880
+▪️ 聯邦議院質詢答覆 21/7546 https://dserver.bundestag.de/btd/21/075/2107546.pdf
+
+#德國 #德國生活 #在德台灣人 #德國知識小種子 #德國工作 #求職 #藍卡 #IT工程師 #AI #未來就業
+
+
+【IG 版】
+
+📊 在德國找工作，台灣人該看哪些數字？
+
+💻 IT 職缺｜三年從 14.9 萬降到 7.9 萬，企業最常卡在應徵者德語不足（47%）
+🤖 資訊業｜AI 與機器學習專家淨增 45%，軟體開發持平（0）
+🏭 擴編產業｜電子 55%、醫療 54%、資訊服務 51%，都高於平均 49%
+🇩🇪 德國雇主｜對移民減少的擔憂（−40）比全球（−33）更深
+🔢 關鍵數字｜藍卡門檻 2027 年預計 €53,100、2025 年核發 54,951 張、缺工職業 157 個
+
+📚 完整解析與資料來源 → FB 粉專或網站（連結在 bio）
+
+#德國 #德國生活 #在德台灣人 #德國知識小種子 #德國工作 #求職 #藍卡 #IT工程師 #AI #未來就業
+
+
+【Threads 版】
+
+📊 在德國找工作，先看這幾個數字
+
+▪️ 德國 IT 職缺三年從 14.9 萬降到 7.9 萬
+▪️ 企業最常卡在應徵者德語不足（47%）
+▪️ 資訊業 AI 人才淨增 45%，軟體開發 0
+▪️ 2025 年核發 54,951 張藍卡
+
+你覺得在德國找工作，德語還是技術比較關鍵？
+
+完整數據 → https://taiwanese-in-germany.com/posts/wef-future-of-jobs-2027.html#more-data
+
+（自我回覆）
+📚 資料來源
+Bitkom 2026：https://www.bitkom.org/Presse/Presseinformation/IT-Fachkraeftemangel-hat-sich-in-den-letzten-drei-Jahren-halbiert
+聯邦議院 hib 497/2026：https://www.bundestag.de/presse/hib/kurzmeldungen-1187880
 
 完整來源清單在網站文末。

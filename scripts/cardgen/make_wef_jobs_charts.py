@@ -78,8 +78,12 @@ def finish(img, d, R, spec, chart_bottom, out):
     for line in spec.get('notes', ()):
         draw_mixed(d, R(72, y), line, 21*S, MUTED)
         y += 32
-    draw_mixed(d, R(72, y), SOURCE, 21*S, MUTED)
-    draw_mixed(d, R(1008, y), 'Das deutsche Wissen', 21*S, MUTED, anchor='right')
+    src = spec.get('source', SOURCE)
+    draw_mixed(d, R(72, y), src, 21*S, MUTED)
+    if mixed_width(src, 21*S)/S < 680:          # 來源太長時省略頁尾德文品牌（右上已有 lockup）
+        draw_mixed(d, R(1008, y), 'Das deutsche Wissen', 21*S, MUTED, anchor='right')
+    if mixed_width(src, 21*S)/S > 936:
+        print(f"  ⚠️ 來源行過長：{spec['file']}")
     img.resize((W, H), Image.LANCZOS).save(os.path.join(out, spec['file']), 'PNG')
     print('✓', spec['file'])
 
@@ -93,30 +97,96 @@ def grid(d, R, x0, x1, vmax, step, top, bot, fmt):
 
 # ── 分組單列長條（各組一色，同一刻度）────────────────────────
 def grouped_bars(spec, out):
+    """分組長條。group = (標題, 顏色, 項目[, 該組 vmax])；項目 = (名稱, 值, 標籤[, 顏色])。
+    spec['ticks']=False 時不畫刻度（各組單位不同時用）。"""
     img, d, R = frame(spec)
     X0, X1, VMAX = spec['x0'], spec.get('x1', 900), spec['vmax']
-    ROW_H, HEAD_H = spec.get('row_h', 40), 50
-    y, rows = 300, []
-    for head, col, items in spec['groups']:
-        draw_mixed_vcentered(d, R(72, y + 24), head, 28*S, '#8A8378' if col == GREY else col, bold=True)
-        hw = mixed_width(head, 28*S, bold=True)/S
-        d.line(R(72 + hw + 20, y + 25, 1008, y + 25), fill=RULE, width=2*S)
-        y += HEAD_H
+    ROW_H, HEAD_H = spec.get('row_h', 40), spec.get('head_h', 50)
+    y, rows = spec.get('top', 300), []
+    for g in spec['groups']:
+        head, col, items = g[:3]
+        gmax = g[3] if len(g) > 3 else VMAX
+        if head:
+            draw_mixed_vcentered(d, R(72, y + 24), head, 28*S, '#8A8378' if col == GREY else col, bold=True)
+            hw = mixed_width(head, 28*S, bold=True)/S
+            d.line(R(72 + hw + 20, y + 25, 1008, y + 25), fill=RULE, width=2*S)
+            y += HEAD_H
         for item in items:
-            rows.append((y, col) + tuple(item))
+            c = item[3] if len(item) > 3 else col
+            rows.append((y, c, gmax) + tuple(item[:3]))
             y += ROW_H
         y += 8
     bot = y - 8
     if spec.get('ticks', True):
-        grid(d, R, X0, X1, VMAX, spec['step'], 300 + HEAD_H, bot, spec['tick'])
+        grid(d, R, X0, X1, VMAX, spec['step'], spec.get('top', 300) + HEAD_H, bot, spec['tick'])
         bot += 40
-    for ry, col, name, v, lab in rows:
+    for ry, col, gmax, name, v, lab in rows:
         mid = ry + ROW_H/2
         draw_mixed_vcentered(d, R(X0 - 20, mid), name, 27*S, INK, anchor='right')
-        bx = X0 + (X1-X0)*abs(v)/VMAX
+        bx = X0 + (X1-X0)*abs(v)/gmax
         d.rectangle(R(X0, mid - 8, bx, mid + 8), fill=col)
-        draw_mixed_vcentered(d, R(bx + 12, mid), lab, 26*S, INK, bold=True)
+        draw_mixed_vcentered(d, R(bx + 12, mid), lab, 26*S, MUTED if col == GREY else INK, bold=True)
     finish(img, d, R, spec, bot, out)
+
+
+# ── 雙向成對長條（有正有負，零軸在中間）──────────────────────
+def diverging_pairs(spec, out):
+    img, d, R = frame(spec)
+    (c_a, name_a), (c_b, name_b) = spec['series']
+    lx, ly = 72, 312
+    for col, name in ((c_a, name_a), (c_b, name_b)):
+        d.rectangle(R(lx, ly - 7, lx + 30, ly + 7), fill=col)
+        draw_mixed_vcentered(d, R(lx + 40, ly), name, 25*S, INK, bold=True)
+        lx += 40 + mixed_width(name, 25*S, bold=True)/S + 36
+    X0, X1, VMIN, VMAX = spec['x0'], spec.get('x1', 960), spec['vmin'], spec['vmax']
+    TOP, ROW_H, BAR_H, GAP = 348, spec.get('row_h', 84), 16, 6
+    PAIR = BAR_H*2 + GAP
+
+    def xv(v):
+        return X0 + (X1 - X0)*(v - VMIN)/(VMAX - VMIN)
+    rows = spec['rows']
+    bot = TOP + len(rows)*ROW_H
+    for g in range(VMIN, VMAX + 1, spec['step']):
+        d.line(R(xv(g), TOP, xv(g), bot), fill=INK if g == 0 else RULE, width=(2 if g == 0 else 1)*S)
+        draw_mixed_vcentered(d, R(xv(g), bot + 20), f'{g:+d}' if g else '0', 20*S, MUTED, anchor='center')
+    for i, (name, va, vb) in enumerate(rows):
+        top = TOP + i*ROW_H
+        if i:
+            d.line(R(72, top, 1008, top), fill=RULE, width=1*S)
+        p = top + (ROW_H - PAIR)/2
+        draw_mixed_vcentered(d, R(X0 - 20, p + PAIR/2), name, 25*S, INK, bold=True, anchor='right')
+        for k, (v, col) in enumerate(((va, c_a), (vb, c_b))):
+            by = p + k*(BAR_H + GAP)
+            x0, x1 = sorted((xv(0), xv(v)))
+            d.rectangle(R(x0, by, max(x1, x0 + 3), by + BAR_H), fill=col)
+            lab = f'{v:+d}' if v else '0'
+            tc = MUTED if col == GREY else INK
+            if v >= 0:
+                draw_mixed_vcentered(d, R(x1 + 8, by + BAR_H/2), lab, 21*S, tc, bold=True)
+            else:
+                draw_mixed_vcentered(d, R(x0 - 8, by + BAR_H/2), lab, 21*S, tc, bold=True, anchor='right')
+    finish(img, d, R, spec, bot + 40, out)
+
+
+# ── 關鍵數字（2×2 大數字）──────────────────────────────────
+def big_numbers(spec, out):
+    img, d, R = frame(spec)
+    cells = spec['cells']
+    top, ch = 316, 290
+    for i, (num, label, sub, col) in enumerate(cells):
+        cx = 72 + (i % 2)*480
+        cy = top + (i // 2)*ch
+        d.line(R(cx, cy, cx + 444, cy), fill=col, width=4*S)
+        size = 86
+        while mixed_width(num, size*S, bold=True) > 440*S:
+            size -= 4
+        draw_mixed(d, R(cx, cy + 22), num, size*S, col, bold=True)
+        draw_mixed(d, R(cx, cy + 140), label, 28*S, INK, bold=True)
+        yy = cy + 186
+        for line in sub:
+            draw_mixed(d, R(cx, yy), line, 22*S, MUTED)
+            yy += 32
+    finish(img, d, R, spec, top + 2*ch - 20, out)
 
 
 # ── 成對長條（次要數列暖灰、重點數列深青）─────────────────────
