@@ -208,6 +208,65 @@ def info_card(spec, out):
     finish(img, d, R, spec, y + th + 10, out)
 
 
+# ── 新聞卡（報紙數據版）：一個主數字＋一組長條＋一段觀察 ────────
+def news_card(spec, out):
+    """與數據圖表同一套視覺語言：主數字（hero）→ 小長條圖 → 觀察段落。
+    spec: kicker, title, subtitle, accent,
+          hero=(數字, 說明, 補充), chart_head, rows=[(名稱, 值, 標籤[, 顏色])], vmax,
+          takeaway=(標籤, 內文), source, file
+    長條顏色：未指定時正值深青、負值橙色。"""
+    img, d, R = frame(spec)
+    acc = spec.get('accent', TEAL)
+    rows = spec['rows']
+    ROW_H = spec.get('row_h', 46)
+    lab, txt = spec['takeaway']
+    tl = wrap_mixed(txt, 25*S, 936*S)
+    content = 150 + 54 + ROW_H*len(rows) + 40 + 40 + 36*len(tl)
+    avail = footer_top(spec) - 24 - 300
+    gap = max(20, (avail - content) / 3)
+    # 主數字
+    y = 300
+    d.line(R(72, y, 1008, y), fill=acc, width=4*S)
+    num, cap, sub = spec['hero']
+    nsize = 112
+    while mixed_width(num, nsize*S, bold=True) > 600*S:
+        nsize -= 6
+    draw_mixed(d, R(72, y + 12), num, nsize*S, acc, bold=True)
+    cx = 72 + mixed_width(num, nsize*S, bold=True)/S + 40
+    draw_mixed(d, R(cx, y + 40), cap, 29*S, INK, bold=True)
+    draw_mixed(d, R(cx, y + 84), sub, 24*S, MUTED)
+    if cx + mixed_width(cap, 29*S, bold=True)/S > 1008 or cx + mixed_width(sub, 24*S)/S > 1008:
+        print(f"  ⚠️ 主數字說明過長：{spec['file']}")
+    y += 150 + gap
+    # 小長條圖
+    head = spec['chart_head']
+    draw_mixed_vcentered(d, R(72, y + 20), head, 26*S, acc, bold=True)
+    hw = mixed_width(head, 26*S, bold=True)/S
+    d.line(R(72 + hw + 20, y + 21, 1008, y + 21), fill=RULE, width=2*S)
+    y += 54
+    X0, X1, VMAX = spec.get('x0', 380), spec.get('x1', 860), spec['vmax']
+    for r in rows:
+        name, v, vlab = r[:3]
+        col = r[3] if len(r) > 3 else (TEAL if v >= 0 else ORANGE)
+        mid = y + ROW_H/2
+        draw_mixed_vcentered(d, R(X0 - 20, mid), name, 26*S, INK, anchor='right')
+        bx = X0 + (X1 - X0)*abs(v)/VMAX
+        d.rectangle(R(X0, mid - 8, max(bx, X0 + 3), mid + 8), fill=col)
+        draw_mixed_vcentered(d, R(max(bx, X0 + 3) + 12, mid), vlab, 25*S,
+                             MUTED if col == GREY else INK, bold=True)
+        y += ROW_H
+    y += gap
+    # 觀察
+    d.line(R(72, y, 1008, y), fill=RULE, width=2*S)
+    y += 18
+    draw_mixed(d, R(72, y), lab, 25*S, acc, bold=True)
+    y += 40
+    for line in tl:
+        draw_mixed(d, R(72, y), line, 25*S, INK)
+        y += 36
+    finish(img, d, R, spec, y, out)
+
+
 # ── 關鍵數字（2×2 大數字）──────────────────────────────────
 def big_numbers(spec, out):
     """大數字格：每格 (數字, 標題, 說明行們, 顏色)，兩欄排列，列高可用 cell_h 調整"""
