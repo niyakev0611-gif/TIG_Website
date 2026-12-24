@@ -3023,6 +3023,114 @@ def illu_overtimeclock(d, R, S, cx, cy, theme):
     d.line(R(gx-8, gy, gx+8, gy), fill=OUTLINE, width=5*S)
     d.line(R(gx, gy-8, gx, gy+8), fill=OUTLINE, width=5*S)
 
+def illu_kidbenefit(d, R, S, cx, cy, theme):
+    """家庭給付信封＋孩童頭像＋金色沙漏徽章（兒童金／家庭給付延後）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -44, 3, GOLD), (-74, 34, 3, tint(theme, 0.5)),
+                         (72, 50, 3, theme)))
+    d.ellipse(R(cx-60, cy+46, cx+56, cy+56), fill=tint(theme, 0.18))
+    # 後層：淡色信封（分層表達深度）
+    d.rounded_rectangle(R(cx-48, cy-30, cx+44, cy+30), radius=7*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=ow)
+    # 前景信封
+    d.rounded_rectangle(R(cx-62, cy-16, cx+30, cy+46), radius=7*S,
+                        fill='white', outline=OUTLINE, width=ow)
+    d.line(R(cx-58, cy-12, cx-16, cy+18), fill=OUTLINE, width=4*S)
+    d.line(R(cx+26, cy-12, cx-16, cy+18), fill=OUTLINE, width=4*S)
+    # 孩童頭像（主題色）貼在信封右下
+    hx, hy = cx-16, cy+30
+    d.chord(R(hx-14, hy-2, hx+14, hy+26), start=180, end=360, fill=theme, outline=OUTLINE, width=3*S)
+    d.ellipse(R(hx-9, hy-18, hx+9, hy), fill=tint(theme, 0.45), outline=OUTLINE, width=3*S)
+    # 焦點細節：金色沙漏徽章（還在等）
+    gx, gy, gr = cx+46, cy-26, 24
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-10, gy-13, gx+10, gy-13), fill=OUTLINE, width=4*S)
+    d.line(R(gx-10, gy+13, gx+10, gy+13), fill=OUTLINE, width=4*S)
+    d.polygon(R(gx-8, gy-11, gx+8, gy-11, gx, gy), fill='white', outline=OUTLINE, width=3*S)
+    d.polygon(R(gx-8, gy+11, gx+8, gy+11, gx, gy), fill=OUTLINE)
+
+def illu_solarroof(d, R, S, cx, cy, theme):
+    """屋頂太陽能小屋＋電錶＋金色加價幣章（自家光電／電網費）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -40, 3, GOLD), (-74, 30, 3, tint(theme, 0.5)),
+                         (74, 50, 3, theme)))
+    d.ellipse(R(cx-62, cy+46, cx+60, cy+56), fill=tint(theme, 0.18))
+    # 房屋本體
+    d.rounded_rectangle(R(cx-54, cy-2, cx+18, cy+50), radius=5*S,
+                        fill='white', outline=OUTLINE, width=ow)
+    d.rounded_rectangle(R(cx-28, cy+22, cx-10, cy+50), radius=3*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=3*S)
+    # 屋頂（主題色太陽能板）
+    d.polygon(R(cx-64, cy+2, cx-18, cy-44, cx+28, cy+2),
+              fill=theme, outline=OUTLINE, width=ow)
+    for t in (0.33, 0.66):
+        d.line(R(cx-64+46*t, cy+2-46*t, cx+28-46*t, cy+2-46*t), fill=tint(theme, 0.5), width=3*S)
+    d.line(R(cx-18, cy-44, cx-18, cy+2), fill=tint(theme, 0.5), width=3*S)
+    d.polygon(R(cx-64, cy+2, cx-18, cy-44, cx+28, cy+2), outline=OUTLINE, width=ow)
+    # 電錶（後側）
+    d.rounded_rectangle(R(cx+26, cy+4, cx+60, cy+46), radius=5*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=4*S)
+    d.rounded_rectangle(R(cx+32, cy+12, cx+54, cy+24), radius=2*S, fill='white', outline=OUTLINE, width=3*S)
+    d.ellipse(R(cx+38, cy+30, cx+48, cy+40), fill='white', outline=OUTLINE, width=3*S)
+    # 焦點細節：金色「+€」幣章
+    gx, gy, gr = cx+48, cy-30, 22
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-9, gy, gx+9, gy), fill=OUTLINE, width=5*S)
+    d.line(R(gx, gy-9, gx, gy+9), fill=OUTLINE, width=5*S)
+
+def illu_reviewfile(d, R, S, cx, cy, theme):
+    """卷宗夾＋文件＋金色放大鏡（審查／評估程序）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -44, 3, GOLD), (-74, 36, 3, tint(theme, 0.5)),
+                         (72, -50, 3, theme)))
+    d.ellipse(R(cx-60, cy+46, cx+60, cy+56), fill=tint(theme, 0.18))
+    # 卷宗夾（主題色，含頁籤）
+    d.rounded_rectangle(R(cx-60, cy-36, cx-22, cy-22), radius=5*S, fill=theme, outline=OUTLINE, width=4*S)
+    d.rounded_rectangle(R(cx-60, cy-28, cx+30, cy+46), radius=7*S,
+                        fill=theme, outline=OUTLINE, width=ow)
+    # 文件
+    d.rounded_rectangle(R(cx-50, cy-44, cx+18, cy+36), radius=5*S,
+                        fill='white', outline=OUTLINE, width=4*S)
+    for i, w in enumerate((48, 40, 48, 30)):
+        yy = cy-30 + i*14
+        d.line(R(cx-40, yy, cx-40+w, yy), fill=tint(theme, 0.55), width=4*S)
+    # 卷宗前片（分層）
+    d.rounded_rectangle(R(cx-60, cy+12, cx+30, cy+46), radius=7*S,
+                        fill=tint(theme, 0.45), outline=OUTLINE, width=ow)
+    # 焦點細節：金色放大鏡
+    mx, my, mr = cx+36, cy-6, 24
+    d.line(R(mx+16, my+16, mx+36, my+40), fill=OUTLINE, width=9*S)
+    d.ellipse(R(mx-mr, my-mr, mx+mr, my+mr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.ellipse(R(mx-15, my-15, mx+15, my+15), fill='white', outline=OUTLINE, width=3*S)
+    d.arc(R(mx-10, my-10, mx+10, my+10), start=190, end=260, fill=GOLD, width=4*S)
+
+def illu_droneshield(d, R, S, cx, cy, theme):
+    """小型無人機＋防護盾牌＋金色勾號（破獲攻擊計畫／關鍵設施防護）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-70, 30, 3, GOLD), (-30, -50, 3, tint(theme, 0.5)),
+                         (-50, 46, 3, theme)))
+    d.ellipse(R(cx-40, cy+48, cx+62, cy+58), fill=tint(theme, 0.18))
+    # 左側：小無人機（被攔下的目標）
+    ux, uy = cx-42, cy-18
+    for sx in (-1, 1):
+        d.line(R(ux, uy, ux+sx*24, uy-10), fill=OUTLINE, width=ow)
+        rx, ry = ux+sx*24, uy-10
+        d.ellipse(R(rx-12, ry-5, rx+12, ry+5), fill=tint(theme, 0.30), outline=OUTLINE, width=3*S)
+    d.rounded_rectangle(R(ux-15, uy-8, ux+15, uy+10), radius=6*S, fill=tint(theme, 0.45), outline=OUTLINE, width=4*S)
+    d.ellipse(R(ux+2, uy-3, ux+10, uy+5), fill='white', outline=OUTLINE, width=2*S)
+    # 前景盾牌（右側）
+    sx0, sy0 = cx+32, cy+2
+    pts = (sx0-34, sy0-44, sx0+34, sy0-44, sx0+34, sy0+4,
+           sx0, sy0+48, sx0-34, sy0+4)
+    d.polygon(R(*pts), fill=theme, outline=OUTLINE, width=ow)
+    d.polygon(R(sx0-26, sy0-36, sx0, sy0-36, sx0, sy0+36, sx0-26, sy0+2), fill=tint(theme, 0.45))
+    d.polygon(R(*pts), outline=OUTLINE, width=ow)
+    # 焦點細節：金色勾號徽章
+    gx, gy, gr = sx0, sy0-4, 20
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-9, gy+1, gx-2, gy+8), fill=OUTLINE, width=5*S)
+    d.line(R(gx-2, gy+8, gx+10, gy-7), fill=OUTLINE, width=5*S)
+
 ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              idcard=illu_idcard, camera=illu_camera, trophy=illu_trophy,
              bankcard=illu_bankcard, checklist=illu_checklist,
@@ -3076,7 +3184,9 @@ ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              statehouse=illu_statehouse, workbadge=illu_workbadge,
              approvalstamp=illu_approvalstamp,
              newyearcal=illu_newyearcal, banknotebird=illu_banknotebird,
-             facemask=illu_facemask, overtimeclock=illu_overtimeclock)
+             facemask=illu_facemask, overtimeclock=illu_overtimeclock,
+             kidbenefit=illu_kidbenefit, solarroof=illu_solarroof,
+             reviewfile=illu_reviewfile, droneshield=illu_droneshield)
 
 # ── 版型 ────────────────────────────────────────────────────
 
@@ -3397,88 +3507,75 @@ def make_chart_card(spec, path, week_label='W?', date_label=''):
 # ════════════════════════════════════════════════════════════
 # 每週卡片內容（範本：W29）——之後每週改這一段即可
 # ════════════════════════════════════════════════════════════
-WEEK = 'W51'
-DATE_RANGE = '2026/12/14-12/20'
+WEEK = 'W52'
+DATE_RANGE = '2026/12/21-12/27'
 
 CARDS = [
  dict(
-  theme='#2E8B57', badges=[('荷包', True), ('1/1 生效', False)], illu='newyearcal',
-  title='一月起新制：最低工資每小時 €14.60',
-  subtitle='迷你工作上限跟著調高；兒童金 €267 能否如期還不確定',
-  stats=[('€14.60', '每小時最低工資（現行 €13.90）'),
-         ('€633', '迷你工作每月上限（現行 €603）')],
+  theme='#2E8B57', badges=[('家庭', True), ('兒童金', False)], illu='kidbenefit',
+  title='兒童金一月仍是 €259，調漲延後',
+  subtitle='稅改法案年底前沒表決；執政聯盟打算 1 月補通過、溯及 1/1',
+  stats=[('€259', '1 月每名子女實領（不變）'),
+         ('€267', '原定 2027 年新金額')],
   bullets=[
-   ('兒童金', '原定 1 月從 €259 調到 €267，但稅改法案聯邦議院尚未表決，能否如期還不確定。'),
-   ('看病', '7 月通過的健保費率穩定法 1 月生效：藥品自付額從每件 €5–10 調高到 €7.50–15。'),
-   ('交通', '德國月票（Deutschland-Ticket）1 月起每月 €66.80，比現行多 €3.80。'),
+   ('卡關原因', '稅改法案（含兒童金與基本免稅額 €12,564）聯邦議院只完成一讀；聯盟黨要把富人稅與放寬勞動法綁在一起談。'),
+   ('補發', '執政聯盟打算 1 月通過、溯及 1/1 生效；若如期，家庭基金（Familienkasse）事後補發每名子女每月 €8 差額。'),
+   ('程序', '聯邦議院通過後，還須聯邦參議院同意並公布才生效；在那之前，家長沒有領 €267 的請求權。'),
   ],
-  takeaway=('因應建議', '迷你工作上限與最低工資連動，每月可工作時數仍約 43 小時；兼職的學生與配偶記得確認排班不超標。'),
-  file='W51_圖卡1_一月起最低工資十四點六.png'),
+  takeaway=('因應建議', '1 月入帳仍是 €259 屬正常，不必急著詢問家庭基金；2028 年再調到 €272 的規劃也綁在同一法案。'),
+  file='W52_圖卡1_兒童金一月不調.png'),
  dict(
-  theme='#D4740E', badges=[('護理保險', True), ('國會三讀', False)], illu='carehand',
-  title='護理保險改革三讀：無子女者 1 月起多繳',
-  subtitle='聯邦議院 12/11 以 305 票通過，參議院 12/18 最後把關',
-  stats=[('4.5%', '無子女者總費率（現行 4.2%）'),
-         ('€131', '等級 1 每月補助，新案不再給')],
-  bullets=[
-   ('費率', '一般費率維持 3.6%；無子女附加費從 0.6% 升到 0.9%，全由受僱者自行負擔，23 歲起適用。'),
-   ('照護等級 1', '已評定者每月 €131 保留到 2028 年中；2027 年起新評定者不再享有。'),
-   ('2028 年', '依附投保的配偶改由投保人加收附加費；等級 2–5 的照護金每月各調高 €9。'),
-  ],
-  takeaway=('影響評估', '月薪 €4,000 的無子女受僱者，每月約多繳 €12；有子女者須向雇主出示證明，才不會被加收。'),
-  file='W51_圖卡2_護理保險改革三讀.png'),
- dict(
-  theme='#C0392B', badges=[('汽車產業', True), ('勞資協商', False)], illu='strikeday',
-  title='福斯勞資協商破局：1 月起可能罷工',
-  subtitle='IG Metall 12/15 第二輪談判無果，約 12 萬名員工的廠內協約待談',
+  theme='#C0392B', badges=[('汽車產業', True), ('罷工', False)], illu='strikeday',
+  title='福斯工會拍板：1 月起可發動警告性罷工',
+  subtitle='IG Metall 協約委員會 12/21 全票通過，廠內協約 12/31 失效',
   stats=[('約 12 萬', '適用福斯廠內協約的員工'),
          ('1/7', '下一輪協商（漢諾威）')],
   bullets=[
-   ('癥結', '資方要求 2027、2028 年零加薪、取消部分津貼與輪班有薪休息；IG Metall 要求加薪 5%。'),
-   ('和平義務', '福斯已終止 10 份廠內協約、12/31 失效；和平義務隨之結束，1 月起可發動警告性罷工。'),
-   ('廠區', 'Zwickau、Emden、漢諾威（Hannover）被資方列為 2030 年代沒有後續車型的廠區。'),
+   ('決議', '協約委員會在漢諾威（Hannover）一致同意：和平義務 12/31 結束後即可罷工，時間與規模新年後公布。'),
+   ('勞方', '談判代表 Gröger：「感覺董事會不是要談判，而是要下指令」；員工代表會主席 Cavallo 稱責任全在董事會。'),
+   ('資方', '福斯發言人稱此時發動警告性罷工「不恰當」；資方要求 2027、2028 年零加薪，並放寬每週 35 小時工時。'),
   ],
-  takeaway=('觀察重點', 'IG Metall 協約委員會 12/21 決定下一步；據報 2030 年前不做經營性解僱的保障不受協約終止影響。'),
-  file='W51_圖卡3_福斯勞資協商破局.png'),
+  takeaway=('觀察重點', '2024 年那一輪，兩天警告性罷工各約 10 萬人參與；這次若擴大，1 月起 Wolfsburg 等廠產線可能停擺。'),
+  file='W52_圖卡2_福斯一月起可罷工.png'),
  dict(
-  theme='#0D9488', badges=[('汽車產業', True), ('員工投票', False)], illu='overtimeclock',
-  title='賓士員工同意每週多工 2.5 小時、不加薪',
-  subtitle='IG Metall 會員 12/10 投票通過「未來方案」，換取德國廠區全數保留',
-  stats=[('37.5 小時', '每週工時（原 35 小時）'),
-         ('逾 70 億歐元', '承諾投資德國廠區')],
+  theme='#D4740E', badges=[('電費', True), ('2029 起', False)], illu='solarroof',
+  title='屋頂太陽能用戶 2029 起多繳電網基本費',
+  subtitle='聯邦網路局 12/23 定案電網費改革，陽台型光電不受影響',
+  stats=[('< €100', '官方估每年加收（依地區而異）'),
+         ('逾 300 萬', '受影響的小型屋頂光電')],
   bullets=[
-   ('交換條件', '工時延長、薪資不變，換取保留所有德國生產據點；最長實施到 2031 年底。'),
-   ('特別給付', '2027 年起，協約約定的特別給付（Sonderzahlungen）也將削減。'),
-   ('投票', '整體多數同意，但杜塞道夫（Düsseldorf）的 Sprinter 廠多數反對，依整體結果仍須適用。'),
+   ('對象', '有自家光電又向電網買電的家戶，2029/1/1 起基本費加價；既有系統也適用。'),
+   ('發電端', '發電與儲能也要分攤電網成本，30 kW 以上設備須付容量費。'),
+   ('爭議', '太陽能與電池產業協會估最多每年 €165，批評溯及既有系統，預期有人提告。'),
   ],
-  takeaway=('數據解讀', '工時多約 7%、薪水不變，時薪等於降約 6.7%；資方原本要求 40 小時，稱這是讓德國廠區獲得投資的「絕對最低限度」。'),
-  file='W51_圖卡4_賓士員工同意多工不加薪.png'),
+  takeaway=('影響評估', '考慮裝屋頂光電的家戶，回本試算要把 2029 年起的電網基本費加價算進去。'),
+  file='W52_圖卡3_屋頂光電多繳電網費.png'),
  dict(
-  theme='#2563EB', badges=[('歐元', True), ('新設計', False)], illu='banknotebird',
-  title='歐元新鈔設計出爐：正面印鳥類',
-  subtitle='歐洲央行 12/14 選定「河流與鳥類」主題，2030 年代初發行',
-  stats=[('近 1,000 萬', '民眾參與線上意見調查'),
-         ('10 選 1', '從 7 月公布的決選設計中選出')],
+  theme='#7C3AED', badges=[('政治', True), ('AfD', False)], illu='reviewfile',
+  title='AfD 禁黨審查：Merz 拒設聯邦—邦小組',
+  subtitle='聯邦參議院 12/18 以 12 邦支持要求成立；總理稱各邦可自行聲請',
+  stats=[('12 / 16', '參議院支持成立審查小組的邦'),
+         ('6 位', 'Dobrindt 改提的法官專家小組')],
   bullets=[
-   ('圖案', '正面是歐洲河流景觀與鳥類，例如 €10 是翠鳥、€20 是蜂虎；背面是歐盟機構建築。'),
-   ('設計者', 'Atelier Goppel-Toperngpong 的方案，在各國、各年齡層都獲得最正面的回饋。'),
-   ('舊鈔', '現行鈔票繼續有效、與新鈔並行流通，不需要兌換。'),
+   ('參議院', '巴伐利亞邦（Bayern）與薩克森-安哈特邦（Sachsen-Anhalt）投反對票。'),
+   ('Merz', '「不會有這樣的工作小組」；參議院可自行向憲法法院聲請。'),
+   ('反彈', 'SPD 執政的邦批評傷害聯邦與各邦關係；左翼黨（Die Linke）稱是拖延。'),
   ],
-  takeaway=('數據解讀', '接下來要研發新的防偽特徵、印刷測試再量產；這將是 2002 年歐元現鈔問世以來的第三代鈔票。'),
-  file='W51_圖卡5_歐元新鈔印鳥類.png'),
+  takeaway=('政策觀察', '禁黨聲請可由聯邦政府、聯邦議院或參議院提出；Dobrindt 要先等科隆行政法院對 AfD 極右定性的判決。'),
+  file='W52_圖卡4_AfD禁黨審查小組遭拒.png'),
  dict(
-  theme='#7C3AED', badges=[('司法', True), ('判決', False)], illu='facemask',
-  title='疫情口罩官司：最高法院判政府階段勝訴',
-  subtitle='聯邦最高法院（BGH）12/15 發回 4 件指標案，約 23 億歐元貨款未付',
-  stats=[('23 億歐元', '衛生部尚未支付的口罩貨款'),
-         ('約 90 件', '同類訴訟，本案具指標性')],
+  theme='#0D9488', badges=[('治安', True), ('反恐', False)], illu='droneshield',
+  title='破獲無人機零件廠縱火計畫：兩人落網',
+  subtitle='巴登-符騰堡邦（Baden-Württemberg）12/20 逮捕兩名拉脫維亞籍男子',
+  stats=[('2 人', '26 歲與 34 歲，已羈押'),
+         ('12/20', '在目標工廠附近被捕')],
   bullets=[
-   ('判決', '撤銷科隆高等法院（OLG Köln）4 件判政府付款的判決，發回重審。'),
-   ('理由', '合約屬「相對定期行為」：逾約定交期，衛生部可直接解約、不必先給寬限期；貨品有瑕疵也不必付款。'),
-   ('背景', '2020 年政府以每片 FFP2 €4.50 開放供應商登記供貨，700 多家得標；約 57 億片中只發出 17 億片。'),
+   ('案情', '兩人涉嫌在 Breisgau-Hochschwarzwald 縣一家工程公司附近放置汽油彈材料（煙火與易燃液體），被發現後計畫受阻。'),
+   ('目標', '邦內政部指出，該公司生產的零件裝在烏克蘭使用的無人機上；公司名稱未公開。'),
+   ('偵辦', '以「共同預備恐怖犯罪」羈押，由斯圖加特總檢察署與邦刑事警察局（LKA）反恐中心偵辦。'),
   ],
-  takeaway=('政策觀察', '加計利息，業者請求總額據報約 38 億歐元；官司尚未終結，最終要動用多少納稅人的錢仍未定。'),
-  file='W51_圖卡6_口罩官司政府階段勝訴.png'),
+  takeaway=('觀察重點', '邦內政部長 Hagel 表示「誰下的指令」有待調查；安全機關不排除兩人替俄羅斯情報機關做事。'),
+  file='W52_圖卡5_破獲無人機零件廠縱火計畫.png'),
 ]
 
 # 備用卡：不屬於本週正式圖卡，只用 --backup 產出（版主決定是否換入正式週報）

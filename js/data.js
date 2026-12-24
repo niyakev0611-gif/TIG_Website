@@ -2338,16 +2338,17 @@ const POSTS = [
   {
     slug: 'weekly-digest',
     title: '德國知識小種子週報精選',
-    date: '2026-12-20',
+    date: '2026-12-27',
     categories: ['德國時事'],
     tags: ['週報', '德國政策', '時事'],
-    excerpt: '本週頭條：一月起新制——法定最低工資 1 月 1 日起調到每小時 €14.60，迷你工作上限從 €603 升到 €633，兒童金原定每月調到 €267、基本免稅額升到 €12,564，但稅改法案聯邦議院尚未表決，能否 1 月如期還不確定，藥品自付額調高到 €7.50–15；護理保險改革聯邦議院 12 月 11 日以 305 票三讀通過，無子女附加費從 0.6% 升到 0.9%，照護等級 1 新評定者不再有每月 €131，同樣要過參議院 12 月 18 日這關；福斯與 IG Metall 12 月 15 日第二輪協商破局，10 份廠內協約 12 月 31 日失效、和平義務結束，1 月起可能出現警告性罷工；賓士 IG Metall 會員 12 月 10 日投票同意每週工時從 35 延長到 37.5 小時、薪資不變，換取保留所有德國廠區與逾 70 億歐元投資；歐洲央行 12 月 14 日選定「河流與鳥類」主題的新版歐元鈔票設計，2030 年代初發行、舊鈔繼續有效；聯邦最高法院 12 月 15 日在疫情口罩採購官司中撤銷 4 件判政府付款的判決，約 23 億歐元貨款仍待重審。',
+    excerpt: '本週頭條：稅改法案沒能在年底前表決，兒童金 1 月仍是每名子女 €259，原定的 €267 要等執政聯盟 1 月補通過、溯及 1/1 再補發；IG Metall 福斯協約委員會 12 月 21 日全票通過，廠內協約 12 月 31 日失效後 1 月起可發動警告性罷工，下一輪協商 1 月 7 日；聯邦網路局 12 月 23 日定案電網費改革，屋頂裝太陽能的家戶 2029 年起多繳電網基本費，官方估每年不到 €100，陽台型光電不受影響；聯邦參議院要求成立 AfD 禁黨審查小組，總理 Merz 回絕；巴登-符騰堡邦破獲針對無人機零件廠的縱火計畫，兩名拉脫維亞籍男子落網。',
 
     emoji: '🌱',
     content: `
 <nav class="post-toc" aria-label="本篇目錄">
   <p class="post-toc__title">快速跳轉</p>
   <ul>
+    <li><a href="#dec21-27">12/21–27：兒童金延後、福斯可罷工</a></li>
     <li><a href="#dec14-20">12/14–20：一月新制、護理保險改革</a></li>
     <li><a href="#dec7-13">12/7–13：AfD 拿下邦總理</a></li>
     <li><a href="#nov30-dec6">11/30–12/6：油價設上限、養老帳戶上路</a></li>
@@ -2387,6 +2388,51 @@ const POSTS = [
     <li><a href="#mar16-22">3/16–22：RLP 選舉、BER 停擺</a></li>
   </ul>
 </nav>
+
+<h2 id="dec21-27">12月21日–27日：兒童金調漲延後、福斯一月可罷工、屋頂光電多繳電網費</h2>
+<p>聖誕週的新聞不多，但有兩則直接關係到荷包：稅改法案沒能在年底前表決，<strong>兒童金 1 月仍是每名子女 €259</strong>，調漲要等明年初補通過；<strong>聯邦網路局 12 月 23 日</strong>定案電網費改革，<strong>屋頂裝太陽能的家戶 2029 年起要多繳電網基本費</strong>。汽車業方面，<strong>IG Metall 的福斯協約委員會全票通過</strong>，和平義務 12 月 31 日一結束就可發動警告性罷工。政治上，聯邦參議院要求成立「AfD 禁黨審查小組」，<strong>總理 Merz 直接回絕</strong>；巴登-符騰堡邦（Baden-Württemberg）則<strong>破獲一起針對無人機零件廠的縱火計畫</strong>。</p>
+
+<img src="assets/images/2026/weekly/W52_圖卡1_兒童金一月不調.png" alt="德國兒童金Kindergeld 2027年1月每名子女仍為259歐元 原定調到267歐元延後 所得稅改革法案含基本免稅額12564歐元 聯邦議院只完成一讀 聯盟黨Union與SPD對富人稅與放寬勞動法歧見 執政聯盟打算2027年1月通過並溯及1月1日生效 家庭基金Familienkasse事後補發每名子女每月8歐元差額 須經聯邦參議院同意並公布 2028年規劃272歐元">
+<h3>兒童金一月仍是 €259：調漲延後，執政聯盟打算 1 月補通過、溯及生效</h3>
+<p><strong>發生什麼事：</strong>上週（<a href="#dec14-20">W51</a>）本站提醒兒童金能否如期調升還不確定，現在確定了——所得稅改革法案在聯邦議院<strong>只完成一讀</strong>，今年最後一個會期沒有表決。依現行《所得稅法》第 66 條，家庭基金（Familienkasse）<strong>1 月起仍按每名子女每月 €259 發放</strong>，而不是原定的 €267。同一法案裡的<strong>基本免稅額 €12,564</strong>、子女免稅額調高，以及 2028 年再調到 €272 的規劃，也都一起卡住。</p>
+<p><strong>為什麼卡住：</strong>據報導，聯盟黨（Union）要求把提高富人稅與放寬勞動法（例如延長無正當理由的定期契約，見本站 <a href="#nov16-22">W47</a>）綁在一起處理；SPD 則希望先把減稅部分盡快通過。兩黨在 12 月中決定把所得稅與勞動法改革一起延到 2027 年。也有報導指出，聯盟黨曾提議把家庭減稅部分拆出來單獨先表決，但目前沒有定案。</p>
+<p><strong>會不會補發：</strong>執政聯盟的目標是 <strong>1 月通過、溯及 1 月 1 日生效</strong>；若如期，家庭基金要事後補發每名子女每月 €8 的差額。但要注意：法案通過聯邦議院後還要聯邦參議院同意、並在聯邦公報公布才生效，<strong>在那之前沒有領取 €267 的法律請求權</strong>；聯邦就業署（家庭基金的上級機關）也提醒，溯及補發會帶來相當的行政作業量。</p>
+<p><strong>因應建議：</strong>1 月入帳仍是 €259 屬正常，不必急著詢問家庭基金。同一法案的基本免稅額調高若溯及生效，多扣的薪資預扣稅最晚可在 2027 年度報稅時結算回來。</p>
+<p class="post-sources">📚 來源：<a href="https://www.wetterauer-zeitung.de/wirtschaft/kindergeld-2027-im-januar-gibt-es-nur-259-euro-statt-267-euro-wann-das-geld-nachkommen-soll-zr-94650468.html" target="_blank" rel="noopener noreferrer">Wetterauer Zeitung：Kindergeld 2027 – im Januar nur 259 Euro</a> · <a href="https://www.stuttgarter-zeitung.de/wirtschaft/kindergeld-2027-ab-wann-gibt-es-mehr-79885925.html" target="_blank" rel="noopener noreferrer">Stuttgarter Zeitung：Kindergeld 2027 – ab wann gibt es mehr?</a> · <a href="https://www.famrz.de/gesetzgebung/steuerreform-h%C3%B6heres-kindergeld-und-h%C3%B6here-kinderfreibetr%C3%A4ge-geplant.html" target="_blank" rel="noopener noreferrer">FamRZ：Steuerreform – höheres Kindergeld geplant</a> · <a href="https://www.bundesregierung.de/breg-de/aktuelles/einkommensteuerreform-2027-2451192" target="_blank" rel="noopener noreferrer">聯邦政府：Einkommensteuerreform 2027</a></p>
+
+<img src="assets/images/2026/weekly/W52_圖卡2_福斯一月起可罷工.png" alt="福斯Volkswagen勞資爭議 IG Metall協約委員會2026年12月21日在漢諾威Hannover全票通過 和平義務12月31日結束後2027年1月起可發動警告性罷工 約12萬名員工適用廠內協約 談判代表Thorsten Gröger 員工代表會主席Daniela Cavallo 福斯發言人稱此時警告性罷工不恰當 資方要求2027與2028年零加薪並放寬35小時工時 下一輪協商2027年1月7日漢諾威 2024年兩天警告性罷工各約10萬人">
+<h3>福斯工會拍板：1 月起可發動警告性罷工，1/7 第三輪協商</h3>
+<p><strong>決議內容：</strong>IG Metall 的福斯協約委員會 <strong>12 月 21 日在漢諾威（Hannover）開會，全票通過</strong>：福斯 9 月底終止的 10 份廠內協約 <strong>12 月 31 日失效</strong>、和平義務（Friedenspflicht）隨之結束，<strong>1 月初起即可號召警告性罷工</strong>。何時罷、規模多大，工會說新年後才公布。這份廠內協約適用德國約 <strong>12 萬名</strong>福斯員工；上週（<a href="#dec14-20">W51</a>）第二輪協商在 Zwickau 破局的背景，本站已整理過。</p>
+<p><strong>雙方說法：</strong>IG Metall 談判代表、下薩克森與薩克森-安哈特區負責人 <strong>Thorsten Gröger</strong> 說：「感覺董事會不是要談判，而是要下指令」，並強調「我們沒有人是為了好玩才罷工」。員工代表會主席 <strong>Daniela Cavallo</strong> 稱罷工的責任「全在董事會」，並指資方 18 項要求中只解釋了少數幾項。福斯發言人則回應：<strong>此時發動警告性罷工「不恰當」</strong>。資方的主要要求包括 <strong>2027、2028 年零加薪</strong>、取消部分津貼與特別給付，以及放寬每週 35 小時工時；IG Metall 要求加薪 5%。</p>
+<p><strong>產業全景：</strong>福斯不是孤例——同一個月，賓士員工已同意每週多工 2.5 小時、不加薪換取保留廠區（<a href="#dec14-20">W51</a>），Audi 傳出再減 1.25 萬個職位（<a href="#dec7-13">W50</a>）。供應商也接連倒閉，例如下薩克森邦（Niedersachsen）Einbeck 的 Dura Automotive 廠已聲請破產、年底關閉，該廠高峰時曾有逾千名員工。</p>
+<p><strong>觀察重點：</strong>2024 年上一輪福斯勞資爭議，兩天警告性罷工各有約 10 萬人參與，最後以「2030 年前不做經營性解僱」換取撙節收場；那份就業保障據報這次不受影響。下一輪協商訂在 <strong>2027 年 1 月 7 日</strong>於漢諾威，罷工若擴大，Wolfsburg、Emden、Zwickau 等廠的產線與交車時程都可能受影響。</p>
+<p class="post-sources">📚 來源：<a href="https://nieder-sachsen-anhalt.igmetall.de/Aktuelles/2026/2026-12-21-tarifkommission-macht-weg-fuer-warnstreiks-ab-anfang-januar-frei" target="_blank" rel="noopener noreferrer">IG Metall 下薩克森與薩克森-安哈特區：Tarifkommission macht Weg für Warnstreiks frei</a> · <a href="https://www.zdfheute.de/wirtschaft/unternehmen/vw-volkswagen-warnstreik-2027-ig-metall-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：IG Metall ruft zu Warnstreiks bei VW auf</a> · <a href="https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html" target="_blank" rel="noopener noreferrer">heise：VW-Tarifrunde eskaliert</a> · <a href="https://www.igmetall-sued-niedersachsen-harz.de/meldung/dura-beschaeftigte-fordern-klarheit-und-faire-loesungen" target="_blank" rel="noopener noreferrer">IG Metall Süd-Niedersachsen-Harz：Dura-Beschäftigte fordern Klarheit</a></p>
+
+<img src="assets/images/2026/weekly/W52_圖卡3_屋頂光電多繳電網費.png" alt="德國聯邦網路局Bundesnetzagentur 2026年12月23日定案電網費改革AgNes 自有太陽能又向電網買電的家戶Prosumer 2029年1月1日起電網基本費加價 既有系統也適用 官方估每年加收不到100歐元依地區而異 陽台型光電Balkonkraftwerk不受影響 逾300萬小型屋頂光電受影響 發電與儲能分攤電網成本 30kW以上設備須付容量費Kapazitätspreis 太陽能與電池產業協會BSB估最多每年165歐元 預期提告">
+<h3>屋頂太陽能用戶 2029 起多繳電網基本費：官方估每年不到 €100</h3>
+<p><strong>改了什麼：</strong>聯邦網路局（Bundesnetzagentur）<strong>12 月 23 日</strong>公布籌備一年半的電網費新制（AgNes，Allgemeine Netzentgeltsystematik Strom）。核心是：電網的建設與維護成本，過去幾乎全由「用電的人」分攤，<strong>2029 年 1 月 1 日起改由發電端一起負擔</strong>。對一般家戶最直接的影響是——<strong>屋頂裝了太陽能、同時仍向電網買電的家戶（Prosumer），電網基本費要加價</strong>，而且<strong>已安裝的系統也適用</strong>。</p>
+<p><strong>多繳多少：</strong>聯邦網路局估計，依各地電網業者的費率不同，<strong>每年加收大多不到 €100</strong>；先前的草案與業界報導以「基本費加價約 70–90%」估算。<strong>陽台型光電（Balkonkraftwerk／Steckersolar）不受影響</strong>。發電端方面，30 kW 以上的發電與儲能設備 2029 年起要付容量費（Kapazitätspreis）。局長 Klaus Müller 表示，電網成本會是未來幾年的一大挑戰，「我們要公平分攤這些成本」。</p>
+<p><strong>各方觀點：</strong>德國太陽能與電池產業協會（BSB）估計，全德<strong>逾 300 萬</strong>小型屋頂光電的業主受影響，<strong>每年加收最多可達 €165</strong>；協會批評對既有系統一體適用「不合比例、具溯及效果」，並引用委託的法律意見書，<strong>預期會有人提告</strong>。協會也批評 30 kW 以上設備的容量費沒有設定價格上限。</p>
+<p><strong>影響評估：</strong>2029 年看似還遠，但屋頂光電的回本期通常超過十年。考慮安裝的家戶，回本試算要把基本費加價算進去；已經安裝的，最終金額要看所在地電網業者 2029 年的費率。電網費本身也在漲——2027 年輸電網費平均漲 24%（本站 <a href="#oct5-11">W41</a> 已報導），整體電費結構正在重新洗牌。</p>
+<p class="post-sources">📚 來源：<a href="https://www.handelsblatt.com/politik/deutschland/energie-bundesnetzagentur-beteiligt-stromerzeuger-ab-2029-an-netzkosten/100279970.html" target="_blank" rel="noopener noreferrer">Handelsblatt：Bundesnetzagentur beteiligt Stromerzeuger ab 2029 an Netzkosten</a> · <a href="https://www.stuttgarter-zeitung.de/wirtschaft/reform-der-netzentgelte-solaranlage-auf-dem-haus-ab-2029-steigt-der-grundpreis-79891935.html" target="_blank" rel="noopener noreferrer">Stuttgarter Zeitung：Solaranlage auf dem Haus? Ab 2029 steigt der Grundpreis</a> · <a href="https://www.boersen-zeitung.de/konjunktur-politik/netzagentur-bittet-stromerzeuger-zur-kasse" target="_blank" rel="noopener noreferrer">Börsen-Zeitung：Netzagentur bittet Stromerzeuger zur Kasse</a> · <a href="https://www.presseportal.de/pm/15347/6415604" target="_blank" rel="noopener noreferrer">BSB 新聞稿：Über 3 Millionen Solaranlagen-Betreiber betroffen</a></p>
+
+<img src="assets/images/2026/weekly/W52_圖卡4_AfD禁黨審查小組遭拒.png" alt="AfD禁黨審查 聯邦參議院Bundesrat 2026年12月18日以16邦中12邦支持 要求聯邦政府成立聯邦與各邦工作小組不預設結果評估AfD禁黨聲請 巴伐利亞邦Bayern與薩克森-安哈特邦Sachsen-Anhalt反對 總理Merz表示不會有這樣的工作小組 聯邦參議院可自行向聯邦憲法法院聲請 內政部長Dobrindt改提6位法官組成的專家小組 等待科隆行政法院對AfD確定極右定性判決 SPD執政各邦批評 左翼黨Die Linke稱拖延">
+<h3>AfD 禁黨審查：參議院要求成立聯邦—邦小組，Merz 回絕</h3>
+<p><strong>參議院決議：</strong>聯邦參議院 <strong>12 月 18 日</strong>以 <strong>16 邦中 12 邦支持</strong>通過決議，請聯邦政府成立「聯邦與各邦工作小組」，<strong>不預設結果</strong>地評估是否向聯邦憲法法院聲請禁止 AfD——對象可以是全黨、個別邦黨部或其他獨立組織。提案由漢堡邦（Hamburg）、北萊茵-西發利亞邦（Nordrhein-Westfalen）、巴登-符騰堡邦（Baden-Württemberg）、柏林邦（Berlin）等 10 邦共同提出；據報<strong>巴伐利亞邦（Bayern）與薩克森-安哈特邦（Sachsen-Anhalt）反對</strong>、兩邦棄權。薩克森-安哈特邦 12 月初才由 AfD 的 Siegmund 當選邦總理（<a href="#dec7-13">W50</a>），這次也是他首次出席參議院。</p>
+<p><strong>總理回絕：</strong>Merz 在 Podcast 節目受訪時表示：<strong>「不會有這樣的聯邦與各邦工作小組」</strong>，並說聯邦參議院可以自己向聯邦憲法法院聲請禁黨，聯邦政府不會在這件事上採取行動。內政部長 <strong>Dobrindt（CSU）</strong>則提出替代方案：由 <strong>6 位聯邦法官</strong>組成獨立專家小組，評估各政黨是否忠於憲法；他也要先等<strong>科隆行政法院</strong>對聯邦憲法保衛局把 AfD 定性為「確定極右」的判決。值得注意的是，投下贊成票的邦裡有 5 位是 CDU 籍邦總理，包括北萊茵-西發利亞邦的 Wüst 與什勒斯維希-霍爾斯坦邦（Schleswig-Holstein）的 Günther。</p>
+<p><strong>各方反應：</strong>SPD 執政的邦反彈最大：不來梅邦（Bremen）市長 Bovenschulte 強調決議是跨黨派、壓倒性多數通過；內政部長會議主席、漢堡內政部長 Grote 警告，不尊重這項決議將嚴重傷害聯邦與各邦的關係；巴登-符騰堡邦總理 Özdemir（綠黨，Grüne）呼籲合作。左翼黨（Die Linke）議員 Bünger 則批評聯邦政府在打拖延戰。另有法律界觀點指出，若各邦自行組成工作小組、卻沒有由 AfD 執政的薩克森-安哈特邦參與，將是憲政上的新難題。</p>
+<p><strong>政策觀察：</strong>依《基本法》，禁黨聲請只能由<strong>聯邦政府、聯邦議院或聯邦參議院</strong>提出，三者可單獨或共同聲請。參議院理論上可以自己走下去，但能否再湊到多數、在缺少聯邦情報資料下能否寫出有勝算的聲請書，都還是未知數。</p>
+<p class="post-sources">📚 來源：<a href="https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：Bundesrat beschließt Arbeitsgruppe für Prüfverfahren</a> · <a href="https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html" target="_blank" rel="noopener noreferrer">ZDFheute：Merz – Es wird keine Bund-Länder-Arbeitsgruppe geben</a> · <a href="https://www.lto.de/recht/nachrichten/n/afd-verbot-bundesrat-bund-laender-arbeitsgruppe-dobrindt" target="_blank" rel="noopener noreferrer">LTO：Bundesrat stimmt für Bund-Länder-Arbeitsgruppe</a> · <a href="https://www.tagesspiegel.de/politik/wer-soll-den-bundeskanzler-noch-verstehen-spd-landerchefs-kritisieren-merz-absage-zu-afd-prufgruppe-16444968.html" target="_blank" rel="noopener noreferrer">Tagesspiegel：SPD-Länderchefs kritisieren Merz' Absage</a> · <a href="https://www.handelsblatt.com/politik/deutschland/merz-absage-an-bundesrat-ist-der-weg-zu-einem-afd-verbotsantrag-jetzt-blockiert/100279595.html" target="_blank" rel="noopener noreferrer">Handelsblatt：Ist der Weg zu einem AfD-Verbotsantrag jetzt blockiert?</a></p>
+
+<img src="assets/images/2026/weekly/W52_圖卡5_破獲無人機零件廠縱火計畫.png" alt="巴登-符騰堡邦Baden-Württemberg Breisgau-Hochschwarzwald縣 2026年12月20日逮捕兩名26歲與34歲拉脫維亞籍男子 涉嫌在一家工程公司附近放置汽油彈材料煙火與易燃液體 該公司零件裝在烏克蘭使用的無人機上 以共同預備恐怖犯罪羈押 斯圖加特總檢察署與邦刑事警察局LKA反恐中心偵辦 邦內政部長Hagel 不排除俄羅斯情報機關">
+<h3>破獲無人機零件廠縱火計畫：兩名拉脫維亞籍男子落網</h3>
+<p><strong>案情：</strong>巴登-符騰堡邦（Baden-Württemberg）警方 <strong>12 月 20 日（週日）</strong>在 Breisgau-Hochschwarzwald 縣（弗萊堡周邊）一家工程公司附近，逮捕兩名 <strong>26 歲與 34 歲的拉脫維亞籍男子</strong>。兩人涉嫌在廠區附近放置製作汽油彈的材料，包括煙火與易燃液體；材料被發現後，攻擊計畫受阻。據報兩人入境德國不久。</p>
+<p><strong>目標與偵辦：</strong>邦內政部指出，<strong>這家公司生產的零件被裝在烏克蘭使用的無人機上</strong>，公司名稱未公開。兩人已以「<strong>共同預備恐怖犯罪</strong>」的重大嫌疑羈押，由斯圖加特總檢察署（Generalstaatsanwaltschaft Stuttgart）與邦刑事警察局（LKA）反恐中心偵辦，調查背後是否還有其他共犯。</p>
+<p><strong>幕後是誰：</strong>邦內政部長 Hagel 表示，「誰下的指令」要由調查釐清；據報安全機關<strong>不排除兩人替俄羅斯情報機關做事</strong>。歐洲情報機關近年多次警告，俄方會透過網路招募臨時外包人手執行破壞與縱火（中央社曾報導「特務活動零工經濟」的趨勢），目標常鎖定軍援烏克蘭相關的企業與物流。</p>
+<p><strong>觀察重點：</strong>調查仍在初期，指使者身分尚未證實，後續起訴時才會有更明確的說法；但這類「低成本、高干擾」的破壞手法，已讓供應烏克蘭的中小企業提高廠區保全。</p>
+<p class="post-sources">📚 來源：<a href="https://www.tagesspiegel.de/gesellschaft/panorama/dpa-afp-ziel-offenbar-drohnenunternehmen-zwei-manner-wegen-verdachts-eines-geplanten-brandanschlags-festgenommen-16443774.html" target="_blank" rel="noopener noreferrer">Tagesspiegel（dpa/AFP）：Ziel offenbar Drohnenunternehmen</a> · <a href="https://taz.de/Suedbaden/!6240559/" target="_blank" rel="noopener noreferrer">taz：Offenbar Anschlag auf Rüstungsfirma vereitelt</a> · <a href="https://www.badische-zeitung.de/anschlag-auf-ruestungsfirma-in-suedbaden-vereitelt-zwei-festnahmen" target="_blank" rel="noopener noreferrer">Badische Zeitung：Anschlag auf Rüstungsfirma in Südbaden vereitelt</a></p>
+
+<hr>
 
 <h2 id="dec14-20">12月14日–20日：一月起新制、護理保險改革三讀、福斯勞資協商破局</h2>
 <p>年底最後一個完整工作週，焦點落在<strong>荷包</strong>：1 月 1 日起<strong>最低工資調到每小時 €14.60</strong>、迷你工作上限跟著調高；兒童金與基本免稅額原定同步調升，但稅改法案卡在聯盟黨與 SPD 的歧見，<strong>能否如期還不確定</strong>。<strong>聯邦參議院 12 月 18 日</strong>的年終大會則要審<strong>護理保險改革</strong>——聯邦議院 12 月 11 日已三讀通過，無子女者 1 月起多繳。汽車業方面，<strong>福斯與 IG Metall 的協商第二輪破局</strong>，和平義務年底結束，1 月起可能出現警告性罷工；<strong>賓士</strong>則走了另一條路，員工投票同意每週多工 2.5 小時、薪水不變，換取保留德國廠區。另外兩則：<strong>歐洲央行選定新版歐元鈔票設計</strong>，以及<strong>聯邦最高法院</strong>在疫情口罩採購的十億級官司中判聯邦政府階段勝訴。</p>
