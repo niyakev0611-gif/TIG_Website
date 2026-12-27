@@ -213,6 +213,26 @@ async function graphGet(pathStr) {
   return json;
 }
 function fileBlob(abs) { return new Blob([fs.readFileSync(abs)]); }
+
+// 圖片替代文字（無障礙，2026/12 起）：posts.json 的 alt_texts 與 images 同順序一一對應。
+// IG／Threads 用官方 alt_text 參數（上限 1,000 字元）；FB 照片用 alt_text_custom。
+const ALT_MAX = 1000;
+function altFor(post, i) {
+  const a = (post.alt_texts || [])[i];
+  return a ? String(a).trim().slice(0, ALT_MAX) : "";
+}
+// FB 若不接受 alt_text_custom，自動改成不帶替代文字重送一次，不讓排程失敗
+async function fbPhotoPost(buildForm, alt) {
+  if (!alt) return graphPost(`/${PAGE_ID}/photos`, buildForm());
+  try {
+    const f = buildForm(); f.append("alt_text_custom", alt);
+    return await graphPost(`/${PAGE_ID}/photos`, f);
+  } catch (e) {
+    if (!/alt_text_custom/i.test(e.message)) throw e;
+    console.log("  ⚠️ FB 不接受 alt_text_custom，改為不帶替代文字上傳");
+    return graphPost(`/${PAGE_ID}/photos`, buildForm());
+  }
+}
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // Threads 字數：一般字元算 1，emoji 依官方規則以 UTF-8 位元組數計（保守估算）
@@ -238,25 +258,31 @@ function updateEnvLocal(updates) {
 // ── Facebook 送出（與 oasis 相同機制） ────────────────────────
 async function fbSendPhoto(post, scheduledUnix, message) {
   const abs = mediaAbs((post.images || [post.image])[0]);
-  const form = new FormData();
-  form.append("source", fileBlob(abs), path.basename(abs));
-  form.append("caption", message);
-  form.append("access_token", TOKEN);
-  if (scheduledUnix) {
-    form.append("published", "false");
-    form.append("scheduled_publish_time", String(scheduledUnix));
-  }
-  const json = await graphPost(`/${PAGE_ID}/photos`, form);
+  const build = () => {
+    const form = new FormData();
+    form.append("source", fileBlob(abs), path.basename(abs));
+    form.append("caption", message);
+    form.append("access_token", TOKEN);
+    if (scheduledUnix) {
+      form.append("published", "false");
+      form.append("scheduled_publish_time", String(scheduledUnix));
+    }
+    return form;
+  };
+  const json = await fbPhotoPost(build, altFor(post, 0));
   return json.post_id || json.id;
 }
 async function fbSendMultiPhoto(post, scheduledUnix, message) {
   const fbids = [];
-  for (const rel of post.images) {
-    const form = new FormData();
-    form.append("source", fileBlob(mediaAbs(rel)), path.basename(rel));
-    form.append("published", "false");
-    form.append("access_token", TOKEN);
-    const json = await graphPost(`/${PAGE_ID}/photos`, form);
+  for (const [i, rel] of post.images.entries()) {
+    const build = () => {
+      const form = new FormData();
+      form.append("source", fileBlob(mediaAbs(rel)), path.basename(rel));
+      form.append("published", "false");
+      form.append("access_token", TOKEN);
+      return form;
+    };
+    const json = await fbPhotoPost(build, altFor(post, i));
     fbids.push(json.id);
   }
   const form = new FormData();
@@ -305,14 +331,16 @@ async function igPublish(post, caption) {
     const form = new FormData();
     form.append("image_url", media[0].url);
     form.append("caption", caption);
+    if (altFor(post, 0)) form.append("alt_text", altFor(post, 0));
     form.append("access_token", TOKEN);
     creationId = (await graphPost(`/${IG_USER_ID}/media`, form)).id;
   } else {
     const children = [];
-    for (const m of media) {
+    for (const [i, m] of media.entries()) {
       const form = new FormData();
       form.append("image_url", m.url);
       form.append("is_carousel_item", "true");
+      if (altFor(post, i)) form.append("alt_text", altFor(post, i));
       form.append("access_token", TOKEN);
       children.push((await graphPost(`/${IG_USER_ID}/media`, form)).id);
     }
@@ -408,11 +436,13 @@ async function threadsPublish(post, text, replyText) {
   if (media.length === 0) {
     containerId = await threadsCreate({ media_type: "TEXT", text });
   } else if (media.length === 1) {
-    containerId = await threadsCreate({ media_type: "IMAGE", image_url: media[0].url, text });
+    const alt = post.threads_images ? "" : altFor(post, 0);
+    containerId = await threadsCreate({ media_type: "IMAGE", image_url: media[0].url, text, ...(alt && { alt_text: alt }) });
   } else {
     const children = [];
-    for (const m of media) {
-      children.push(await threadsCreate({ media_type: "IMAGE", image_url: m.url, is_carousel_item: "true" }));
+    for (const [i, m] of media.entries()) {
+      const alt = post.threads_images ? "" : altFor(post, i);
+      children.push(await threadsCreate({ media_type: "IMAGE", image_url: m.url, is_carousel_item: "true", ...(alt && { alt_text: alt }) }));
     }
     for (const c of children) await threadsWaitReady(c);
     containerId = await threadsCreate({ media_type: "CAROUSEL", children: children.join(","), text });
@@ -595,7 +625,12 @@ async function processPost(post) {
   // ── 預覽 ──
   console.log("\n────────────────────────────────────────────");
   console.log(`● ${post.id}  [${type}]  平台: ${[wantFB && "FB", wantIG && "IG", wantThreads && "Threads"].filter(Boolean).join(" + ") || "（無）"}`);
-  for (const m of media) console.log(`  素材: ${m.rel} ${m.exists ? "✓" : "✗ (檔案不存在)"}`);
+  media.forEach((m, i) => {
+    const alt = altFor(post, i);
+    console.log(`  素材: ${m.rel} ${m.exists ? "✓" : "✗ (檔案不存在)"} · 替代文字 ${alt ? `${[...alt].length} 字 ✓` : "（未設定）"}`);
+  });
+  if ((post.alt_texts || []).length && post.alt_texts.length !== media.length)
+    console.log(`  ⚠️ alt_texts 有 ${post.alt_texts.length} 則、images 有 ${media.length} 張，數量不一致`);
   if (wantFB) {
     console.log(NOW || !scheduledUnix ? "  FB: 立刻公開" : `  FB: 排程 ${fmt(scheduledUnix)} (Europe/Berlin)`);
     previewText("FB 文字", fbMessage);
