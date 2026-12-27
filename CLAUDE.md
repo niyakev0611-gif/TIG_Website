@@ -152,6 +152,9 @@
   換畫風時要整套一起換，不能只換一部分。
   換畫風也不能只換配色和字體：資訊卡要用 `news_card()`（主數字＋小長條圖＋觀察段落），
   與數據圖表同一套版型；沿用舊的「兩格數字＋條列＋觀察框」模板只換顏色，用戶會覺得不連貫（12/19 被指正）。其他主題仍照 Seedling Flat 規範，除非用戶另行指定。
+- **例外：財經雜誌版（用戶 2026/12/16 定案，12/27 再次指定）**：只用在 Scalable Capital 圖卡
+  （`assets/images/scalable/promo/`，產生器 `make_scalable_cards_print.py`）。1080×1350 直式、宋體大數字、
+  報頭雙線、01–03 編號、內文 33px Medium，底部附資料來源與頁碼。週報與其他主題不套用。
 - **留白鐵則（用戶 W29 要求）**：插畫任何元素（含彩紙、陰影、圓底）不得超出安全區
   x∈[762, 922]、y∈[326, 448]；不得蓋到或貼近任何文字——寧可縮小插畫也要留白。
 
@@ -570,6 +573,7 @@ IG 曾因貼文超過字數上限被拒登（"Text des Beitrags ist zu lang"）�
   排程時用 `--file` 指定；格式見 `scripts/social-posts.example.json`）；
   欄位：`fb_message`（FB 條列版全文）、`ig_message`（IG 精簡版）、`threads_message`（Threads 版）、
   `threads_reply`（Threads 自我回覆、放來源）、`images`（repo 相對路徑）、
+  `alt_texts`（每張圖的替代文字，與 `images` 同順序；寫出圖卡標題與關鍵數字）、
   `schedule`（FB 排程）、`ig_schedule`（IG 排程）、`threads_schedule`（Threads 排程，沒寫沿用 IG），
   `platforms` 寫 `["fb","ig","threads"]`；時間一律 Europe/Berlin。
 - **FB**：multi-photo + FB 原生排程（`published=false` + `scheduled_publish_time`），到點 FB 自動公開。
