@@ -3023,6 +3023,119 @@ def illu_overtimeclock(d, R, S, cx, cy, theme):
     d.line(R(gx-8, gy, gx+8, gy), fill=OUTLINE, width=5*S)
     d.line(R(gx, gy-8, gx, gy+8), fill=OUTLINE, width=5*S)
 
+def illu_fuelrise(d, R, S, cx, cy, theme):
+    """加油機＋金色上升箭頭幣章（燃油減稅到期／油價回升）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -44, 3, GOLD), (-74, 30, 3, tint(theme, 0.5)),
+                         (72, 50, 3, theme)))
+    d.ellipse(R(cx-60, cy+46, cx+40, cy+56), fill=tint(theme, 0.18))
+    # 加油機本體（主題色）＋底座
+    d.rounded_rectangle(R(cx-54, cy-40, cx+6, cy+48), radius=8*S,
+                        fill=theme, outline=OUTLINE, width=ow)
+    d.rounded_rectangle(R(cx-62, cy+40, cx+14, cy+52), radius=4*S,
+                        fill=tint(theme, 0.45), outline=OUTLINE, width=4*S)
+    # 白色價格螢幕＋兩列數字條
+    d.rounded_rectangle(R(cx-46, cy-32, cx-2, cy-4), radius=4*S, fill='white',
+                        outline=OUTLINE, width=3*S)
+    d.rounded_rectangle(R(cx-40, cy-26, cx-12, cy-20), radius=2*S, fill=tint(theme, 0.55))
+    d.rounded_rectangle(R(cx-40, cy-15, cx-20, cy-9), radius=2*S, fill=tint(theme, 0.35))
+    # 機身面板線
+    d.rounded_rectangle(R(cx-42, cy+6, cx-6, cy+30), radius=4*S, fill=tint(theme, 0.30),
+                        outline=OUTLINE, width=3*S)
+    # 油管＋油槍
+    d.arc(R(cx-8, cy-24, cx+30, cy+30), start=270, end=60, fill=OUTLINE, width=4*S)
+    d.rounded_rectangle(R(cx+14, cy-30, cx+30, cy-16), radius=3*S, fill='white',
+                        outline=OUTLINE, width=4*S)
+    d.line(R(cx+6, cy-24, cx+14, cy-24), fill=OUTLINE, width=4*S)
+    # 焦點細節：金色幣章＋上升箭頭
+    gx, gy, gr = cx+48, cy+12, 24
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.ellipse(R(gx-16, gy-16, gx+16, gy+16), outline=GOLD_D, width=3*S)
+    d.line(R(gx, gy+11, gx, gy-8), fill=OUTLINE, width=5*S)
+    d.polygon(R(gx-9, gy-3, gx, gy-14, gx+9, gy-3), fill=OUTLINE)
+
+def illu_healthcardup(d, R, S, cx, cy, theme):
+    """健保卡＋金色百分比徽章與上升箭頭（附加保費調升）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -44, 3, GOLD), (-30, -56, 3, tint(theme, 0.5)),
+                         (74, 46, 3, theme)))
+    d.ellipse(R(cx-62, cy+48, cx+30, cy+58), fill=tint(theme, 0.18))
+    # 後層卡
+    d.rounded_rectangle(R(cx-50, cy-30, cx+22, cy+24), radius=8*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=ow)
+    # 前層健保卡
+    d.rounded_rectangle(R(cx-62, cy-14, cx+18, cy+44), radius=8*S,
+                        fill=theme, outline=OUTLINE, width=ow)
+    d.rounded_rectangle(R(cx-52, cy-2, cx-30, cy+14), radius=3*S,
+                        fill=GOLD, outline=OUTLINE, width=3*S)
+    for yy in (cy+24, cy+33):
+        d.line(R(cx-52, yy, cx+4, yy), fill='white', width=3*S)
+    d.rectangle(R(cx-6, cy-6, cx+2, cy+14), fill='white')
+    d.rectangle(R(cx-12, cy, cx+8, cy+8), fill='white')
+    # 焦點細節：金色「%」徽章
+    gx, gy, gr = cx+46, cy-26, 24
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-10, gy+11, gx+10, gy-11), fill=OUTLINE, width=4*S)
+    d.ellipse(R(gx-12, gy-12, gx-4, gy-4), outline=OUTLINE, width=3*S)
+    d.ellipse(R(gx+4, gy+4, gx+12, gy+12), outline=OUTLINE, width=3*S)
+    # 上升箭頭（主題色）
+    ax = cx+46
+    d.polygon(R(ax-6, cy+44, ax+6, cy+44, ax+6, cy+20, ax+14, cy+20, ax, cy+4,
+                ax-14, cy+20, ax-6, cy+20), fill=tint(theme, 0.55), outline=OUTLINE, width=4*S)
+
+def illu_stampletter(d, R, S, cx, cy, theme):
+    """信封＋郵票＋金色加價幣章（郵資調漲）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -46, 3, GOLD), (-74, 34, 3, tint(theme, 0.5)),
+                         (72, 50, 3, theme)))
+    d.ellipse(R(cx-60, cy+42, cx+50, cy+52), fill=tint(theme, 0.18))
+    # 後層信封（錯位）
+    d.rounded_rectangle(R(cx-46, cy-34, cx+50, cy+26), radius=6*S,
+                        fill=tint(theme, 0.30), outline=OUTLINE, width=ow)
+    # 前景信封
+    x1, y1, x2, y2 = cx-62, cy-20, cx+36, cy+42
+    d.rounded_rectangle(R(x1, y1, x2, y2), radius=6*S, fill='white', outline=OUTLINE, width=ow)
+    d.line(R(x1+4, y1+4, (x1+x2)/2, y1+32), fill=OUTLINE, width=4*S)
+    d.line(R(x2-4, y1+4, (x1+x2)/2, y1+32), fill=OUTLINE, width=4*S)
+    d.line(R(x1+10, y2-10, x1+40, y2-10), fill=tint(theme, 0.55), width=3*S)
+    # 郵票（主題色、鋸齒邊以白點表現）
+    sx1, sy1, sx2, sy2 = cx+6, cy-2, cx+30, cy+28
+    d.rectangle(R(sx1, sy1, sx2, sy2), fill=theme, outline=OUTLINE, width=3*S)
+    d.rectangle(R(sx1+5, sy1+5, sx2-5, sy2-5), outline='white', width=2*S)
+    # 焦點細節：金色「+」幣章（加價）
+    gx, gy, gr = cx+52, cy-30, 22
+    d.ellipse(R(gx-gr, gy-gr, gx+gr, gy+gr), fill=GOLD, outline=OUTLINE, width=ow)
+    d.line(R(gx-9, gy, gx+9, gy), fill=OUTLINE, width=5*S)
+    d.line(R(gx, gy-9, gx, gy+9), fill=OUTLINE, width=5*S)
+
+def illu_airportjustice(d, R, S, cx, cy, theme):
+    """正義天平＋俯視客機（機場庇護程序／法院審查）"""
+    ow = 5*S
+    _dots(d, R, cx, cy, ((-72, -46, 3, GOLD), (-74, 30, 3, tint(theme, 0.5)),
+                         (10, -54, 3, theme)))
+    d.ellipse(R(cx-62, cy+46, cx+62, cy+56), fill=tint(theme, 0.18))
+    # 俯視客機（機頭朝上）：後掠主翼與尾翼為主題色，機身白色
+    fx = cx+51
+    d.polygon(R(fx, cy-14, fx+24, cy+8, fx+24, cy+16, fx, cy+6,
+                fx-24, cy+16, fx-24, cy+8), fill=theme, outline=OUTLINE, width=4*S)
+    d.polygon(R(fx, cy+24, fx+13, cy+34, fx+13, cy+40, fx, cy+35,
+                fx-13, cy+40, fx-13, cy+34), fill=theme, outline=OUTLINE, width=4*S)
+    d.rounded_rectangle(R(fx-7, cy-42, fx+7, cy+40), radius=7*S,
+                        fill='white', outline=OUTLINE, width=4*S)
+    d.ellipse(R(fx-3, cy-32, fx+3, cy-26), fill=tint(theme, 0.55))
+    # 天平：底座、立柱、橫樑
+    px, py = cx-30, cy-28
+    d.rounded_rectangle(R(px-24, cy+40, px+24, cy+52), radius=4*S,
+                        fill=tint(theme, 0.45), outline=OUTLINE, width=4*S)
+    d.line(R(px, py, px, cy+42), fill=OUTLINE, width=ow)
+    d.line(R(px-32, py+6, px+32, py+6), fill=OUTLINE, width=ow)
+    for dx in (-32, 32):
+        d.line(R(px+dx, py+6, px+dx-12, py+34), fill=OUTLINE, width=3*S)
+        d.line(R(px+dx, py+6, px+dx+12, py+34), fill=OUTLINE, width=3*S)
+        d.chord(R(px+dx-16, py+24, px+dx+16, py+44), 0, 180, fill='white', outline=OUTLINE, width=4*S)
+    # 焦點細節：頂端金色圓扣
+    d.ellipse(R(px-9, py-14, px+9, py+4), fill=GOLD, outline=OUTLINE, width=4*S)
+
 ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              idcard=illu_idcard, camera=illu_camera, trophy=illu_trophy,
              bankcard=illu_bankcard, checklist=illu_checklist,
@@ -3076,9 +3189,23 @@ ILLUS = dict(podium=illu_podium, flags=illu_flags, coins=illu_coins,
              statehouse=illu_statehouse, workbadge=illu_workbadge,
              approvalstamp=illu_approvalstamp,
              newyearcal=illu_newyearcal, banknotebird=illu_banknotebird,
-             facemask=illu_facemask, overtimeclock=illu_overtimeclock)
+             facemask=illu_facemask, overtimeclock=illu_overtimeclock,
+             fuelrise=illu_fuelrise, healthcardup=illu_healthcardup,
+             stampletter=illu_stampletter, airportjustice=illu_airportjustice)
 
 # ── 版型 ────────────────────────────────────────────────────
+
+def draw_foot_date(d, R, week_label, date_label):
+    """註腳週次＋日期。跨年週（如 2026/12/28-2027/01/03）在 30px 會撞到右側品牌字，
+    自動縮字級並對齊基線；縮到底仍過寬就出聲警告。"""
+    foot = f'{week_label} · {date_label}'
+    room = 1016 - mixed_width('Das deutsche Wissen', 30*S)/S - 24 - 316
+    fsize = 30
+    while mixed_width(foot, fsize*S)/S > room and fsize > 22:
+        fsize -= 1
+    draw_mixed(d, R(316, 1018 + (30-fsize)*0.8), foot, fsize*S, FOOT_C)
+    if mixed_width(foot, fsize*S)/S > room:
+        print(f'  ⚠️ footer overlap: 註腳日期縮到 {fsize}px 仍撞到品牌字  ({foot})')
 
 def make_card(spec, path, week_label='W?', date_label=''):
     theme = spec['theme']
@@ -3169,7 +3296,7 @@ def make_card(spec, path, week_label='W?', date_label=''):
         print(f'  ⚠️ overflow: bullets end {y} > takeaway top {y1}  ({path})')
 
     draw_mixed(d, R(64, 1018), '德國知識小種子', 30*S, SUB_C)
-    draw_mixed(d, R(316, 1018), f'{week_label} · {date_label}', 30*S, FOOT_C)
+    draw_foot_date(d, R, week_label, date_label)
     draw_mixed(d, R(1016, 1018), 'Das deutsche Wissen', 30*S, SUB_C, anchor='right')
 
     img = img.resize((W, H), Image.LANCZOS)
@@ -3286,7 +3413,7 @@ def make_table_card(spec, path, week_label='W?', date_label=''):
         ty += 36
 
     draw_mixed(d, R(64, 1018), '德國知識小種子', 30*S, SUB_C)
-    draw_mixed(d, R(316, 1018), f'{week_label} · {date_label}', 30*S, FOOT_C)
+    draw_foot_date(d, R, week_label, date_label)
     draw_mixed(d, R(1016, 1018), 'Das deutsche Wissen', 30*S, SUB_C, anchor='right')
 
     img = img.resize((W, H), Image.LANCZOS)
@@ -3384,7 +3511,7 @@ def make_chart_card(spec, path, week_label='W?', date_label=''):
         ny += 32
 
     draw_mixed(d, R(64, 1018), '德國知識小種子', 30*S, SUB_C)
-    draw_mixed(d, R(316, 1018), f'{week_label} · {date_label}', 30*S, FOOT_C)
+    draw_foot_date(d, R, week_label, date_label)
     draw_mixed(d, R(1016, 1018), 'Das deutsche Wissen', 30*S, SUB_C, anchor='right')
 
     if ny > 996:
@@ -3397,88 +3524,75 @@ def make_chart_card(spec, path, week_label='W?', date_label=''):
 # ════════════════════════════════════════════════════════════
 # 每週卡片內容（範本：W29）——之後每週改這一段即可
 # ════════════════════════════════════════════════════════════
-WEEK = 'W51'
-DATE_RANGE = '2026/12/14-12/20'
+WEEK = 'W53'
+DATE_RANGE = '2026/12/28-2027/01/03'
 
 CARDS = [
  dict(
-  theme='#2E8B57', badges=[('荷包', True), ('1/1 生效', False)], illu='newyearcal',
-  title='一月起新制：最低工資每小時 €14.60',
-  subtitle='迷你工作上限跟著調高；兒童金 €267 能否如期還不確定',
-  stats=[('€14.60', '每小時最低工資（現行 €13.90）'),
-         ('€633', '迷你工作每月上限（現行 €603）')],
+  theme='#D4740E', badges=[('荷包', True), ('1/1 生效', False)], illu='fuelrise',
+  title='燃油減稅到期，油價上限 1/6 才生效',
+  subtitle='1/1–1/5 減稅與上限都沒有，跨年後油價恐先上揚',
+  stats=[('16.7 ct', '每公升減稅額（含加值稅）'),
+         ('1/6 中午', '首批法定最高價生效')],
   bullets=[
-   ('兒童金', '原定 1 月從 €259 調到 €267，但稅改法案聯邦議院尚未表決，能否如期還不確定。'),
-   ('看病', '7 月通過的健保費率穩定法 1 月生效：藥品自付額從每件 €5–10 調高到 €7.50–15。'),
-   ('交通', '德國月票（Deutschland-Ticket）1 月起每月 €66.80，比現行多 €3.80。'),
+   ('減稅到期', '能源稅每公升減免 14.04 ct、含加值稅約 16.7 ct，12/31 到期；「中午 12 點才能漲價」的規定同時結束。'),
+   ('上限怎麼算', '聯邦卡特爾署每個工作日以批發價＋固定毛利（E10 12.2 ct、E5 15.3 ct、柴油 16.1 ct）＋加值稅算出最高價。'),
+   ('年底行情', 'ADAC：柴油全國均價每公升 €2.075；自由加油站協會預估跨年後每公升再貴 7–10 ct。'),
   ],
-  takeaway=('因應建議', '迷你工作上限與最低工資連動，每月可工作時數仍約 43 小時；兼職的學生與配偶記得確認排班不超標。'),
-  file='W51_圖卡1_一月起最低工資十四點六.png'),
+  takeaway=('因應建議', '非必要可延到 1/6 中午後再加油；上限是「最高價」不是固定價，各站仍可賣得更便宜，比價 App 照樣有用。'),
+  file='W53_圖卡1_燃油減稅到期油價上限一月六日.png'),
  dict(
-  theme='#D4740E', badges=[('護理保險', True), ('國會三讀', False)], illu='carehand',
-  title='護理保險改革三讀：無子女者 1 月起多繳',
-  subtitle='聯邦議院 12/11 以 305 票通過，參議院 12/18 最後把關',
-  stats=[('4.5%', '無子女者總費率（現行 4.2%）'),
-         ('€131', '等級 1 每月補助，新案不再給')],
+  theme='#2563EB', badges=[('健保', True), ('1/1 生效', False)], illu='healthcardup',
+  title='健保附加保費：AOK PLUS 漲到 3.38%',
+  subtitle='TK 維持 2.69%；保費調漲的健保公司，會員 1/31 前可特別解約',
+  stats=[('3.38%', 'AOK PLUS 費率（原 3.10%）'),
+         ('2.9%', '聯邦衛生部公布的平均值')],
   bullets=[
-   ('費率', '一般費率維持 3.6%；無子女附加費從 0.6% 升到 0.9%，全由受僱者自行負擔，23 歲起適用。'),
-   ('照護等級 1', '已評定者每月 €131 保留到 2028 年中；2027 年起新評定者不再享有。'),
-   ('2028 年', '依附投保的配偶改由投保人加收附加費；等級 2–5 的照護金每月各調高 €9。'),
+   ('調漲', 'AOK PLUS（薩克森邦 Sachsen、圖林根邦 Thüringen）12/18 決議調升 0.28 個百分點，約 350 萬人受影響。'),
+   ('不變', 'TK 12/18 決議維持 2.69%，低於平均；據比價網站整理，DAK 3.20%、Barmer 3.29% 也維持不變。'),
+   ('特別解約權', '1 月起調漲的健保公司，會員可在 1/31 前解約換保，但仍須等兩個月的預告期。'),
   ],
-  takeaway=('影響評估', '月薪 €4,000 的無子女受僱者，每月約多繳 €12；有子女者須向雇主出示證明，才不會被加收。'),
-  file='W51_圖卡2_護理保險改革三讀.png'),
+  takeaway=('數據解讀', '月薪 €4,000 時，費率多 0.28 個百分點，受僱者每月約多付 €5.60；健保公司不一定寄通知，自己查最準。'),
+  file='W53_圖卡2_健保附加保費AOKPLUS調升.png'),
  dict(
-  theme='#C0392B', badges=[('汽車產業', True), ('勞資協商', False)], illu='strikeday',
-  title='福斯勞資協商破局：1 月起可能罷工',
-  subtitle='IG Metall 12/15 第二輪談判無果，約 12 萬名員工的廠內協約待談',
-  stats=[('約 12 萬', '適用福斯廠內協約的員工'),
-         ('1/7', '下一輪協商（漢諾威）')],
+  theme='#C0392B', badges=[('荷包', True), ('1/1 生效', False)], illu='stampletter',
+  title='郵資 1 月起調漲：標準信從 €0.95 變 €1.15',
+  subtitle='聯邦網路局 12/18 暫時核准，最終決定預計 2027 年春天',
+  stats=[('€1.15', '標準信（現行 €0.95）'),
+         ('+21%', '標準信漲幅')],
   bullets=[
-   ('癥結', '資方要求 2027、2028 年零加薪、取消部分津貼與輪班有薪休息；IG Metall 要求加薪 5%。'),
-   ('和平義務', '福斯已終止 10 份廠內協約、12/31 失效；和平義務隨之結束，1 月起可發動警告性罷工。'),
-   ('廠區', 'Zwickau、Emden、漢諾威（Hannover）被資方列為 2030 年代沒有後續車型的廠區。'),
+   ('明信片', '明信片同樣漲到 €1.15；緊湊信（Kompaktbrief）從 €1.10 調到 €1.25。'),
+   ('寄國外', '寄往國外的標準信改為 €1.45。'),
+   ('原因', '德國郵政（Deutsche Post）稱信件量持續下滑，人事、能源與基礎設施成本上升。'),
   ],
-  takeaway=('觀察重點', 'IG Metall 協約委員會 12/21 決定下一步；據報 2030 年前不做經營性解僱的保障不受協約終止影響。'),
-  file='W51_圖卡3_福斯勞資協商破局.png'),
+  takeaway=('因應建議', '舊郵票繼續有效，€0.95 的舊票再補一張 20 分郵票即可；大型信件的新價各家報導不一，寄前以德國郵政官網為準。'),
+  file='W53_圖卡3_郵資標準信一點一五.png'),
  dict(
-  theme='#0D9488', badges=[('汽車產業', True), ('員工投票', False)], illu='overtimeclock',
-  title='賓士員工同意每週多工 2.5 小時、不加薪',
-  subtitle='IG Metall 會員 12/10 投票通過「未來方案」，換取德國廠區全數保留',
-  stats=[('37.5 小時', '每週工時（原 35 小時）'),
-         ('逾 70 億歐元', '承諾投資德國廠區')],
+  theme='#0D9488', badges=[('汽車產業', True), ('供應商', False)], illu='bearing',
+  title='汽車供應商年底連環破產',
+  subtitle='STP、Quarder 各約 350 人受影響；EY：汽車業一年少 36,100 個職位',
+  stats=[('36,100', '汽車業一年減少的職位'),
+         ('-17.2%', '2019 年以來就業縮減')],
   bullets=[
-   ('交換條件', '工時延長、薪資不變，換取保留所有德國生產據點；最長實施到 2031 年底。'),
-   ('特別給付', '2027 年起，協約約定的特別給付（Sonderzahlungen）也將削減。'),
-   ('投票', '整體多數同意，但杜塞道夫（Düsseldorf）的 Sprinter 廠多數反對，依整體結果仍須適用。'),
+   ('STP', '北萊茵-西發利亞邦（Nordrhein-Westfalen）Plettenberg 的鍛造廠申請破產；公司稱大客戶把訂單移往國外。'),
+   ('Quarder', '同邦 Espelkamp 的 Erwin Quarder 以自主管理（Eigenverwaltung）重整，車廠延後或取消新車專案。'),
+   ('Marquardt', '巴登-符騰堡邦（Baden-Württemberg）的電子零件廠宣布，總部約 1,600 個職位中數百個將在 2030 年前移出。'),
   ],
-  takeaway=('數據解讀', '工時多約 7%、薪水不變，時薪等於降約 6.7%；資方原本要求 40 小時，稱這是讓德國廠區獲得投資的「絕對最低限度」。'),
-  file='W51_圖卡4_賓士員工同意多工不加薪.png'),
+  takeaway=('觀察重點', '破產不等於關廠，員工最多可領三個月破產給付（Insolvenzgeld）；福斯勞資 1/7 第三輪協商。'),
+  file='W53_圖卡4_汽車供應商連環破產.png'),
  dict(
-  theme='#2563EB', badges=[('歐元', True), ('新設計', False)], illu='banknotebird',
-  title='歐元新鈔設計出爐：正面印鳥類',
-  subtitle='歐洲央行 12/14 選定「河流與鳥類」主題，2030 年代初發行',
-  stats=[('近 1,000 萬', '民眾參與線上意見調查'),
-         ('10 選 1', '從 7 月公布的決選設計中選出')],
+  theme='#7C3AED', badges=[('司法', True), ('庇護新制', False)], illu='airportjustice',
+  title='憲法法院：機場庇護程序不能只做草率審查',
+  subtitle='兩名索馬利亞女性在法蘭克福機場申請庇護，憲法訴願成功',
+  stats=[('2 件', '憲法訴願勝訴（12/21 裁定）'),
+         ('6/12', '歐盟共同庇護新制上路')],
   bullets=[
-   ('圖案', '正面是歐洲河流景觀與鳥類，例如 €10 是翠鳥、€20 是蜂虎；背面是歐盟機構建築。'),
-   ('設計者', 'Atelier Goppel-Toperngpong 的方案，在各國、各年齡層都獲得最正面的回饋。'),
-   ('舊鈔', '現行鈔票繼續有效、與新鈔並行流通，不需要兌換。'),
+   ('案情', '兩人 2026 年 6、7 月自中國搭機抵達法蘭克福機場、停留在過境區，聯邦移民與難民署（BAMF）以「顯無理由」駁回。'),
+   ('裁定', '法蘭克福行政法院駁回暫時權利保護聲請；憲法法院認定只做概括審查，侵害有效權利保護的基本權。'),
+   ('基準', '程序即使依歐盟法進行，德國《基本法》的基本權仍須遵守，歐盟法不能是唯一標準。'),
   ],
-  takeaway=('數據解讀', '接下來要研發新的防偽特徵、印刷測試再量產；這將是 2002 年歐元現鈔問世以來的第三代鈔票。'),
-  file='W51_圖卡5_歐元新鈔印鳥類.png'),
- dict(
-  theme='#7C3AED', badges=[('司法', True), ('判決', False)], illu='facemask',
-  title='疫情口罩官司：最高法院判政府階段勝訴',
-  subtitle='聯邦最高法院（BGH）12/15 發回 4 件指標案，約 23 億歐元貨款未付',
-  stats=[('23 億歐元', '衛生部尚未支付的口罩貨款'),
-         ('約 90 件', '同類訴訟，本案具指標性')],
-  bullets=[
-   ('判決', '撤銷科隆高等法院（OLG Köln）4 件判政府付款的判決，發回重審。'),
-   ('理由', '合約屬「相對定期行為」：逾約定交期，衛生部可直接解約、不必先給寬限期；貨品有瑕疵也不必付款。'),
-   ('背景', '2020 年政府以每片 FFP2 €4.50 開放供應商登記供貨，700 多家得標；約 57 億片中只發出 17 億片。'),
-  ],
-  takeaway=('政策觀察', '加計利息，業者請求總額據報約 38 億歐元；官司尚未終結，最終要動用多少納稅人的錢仍未定。'),
-  file='W51_圖卡6_口罩官司政府階段勝訴.png'),
+  takeaway=('政策觀察', '裁定沒有全面否定邊境程序，也不決定個案能否獲得庇護；但法院審理機場案件時，須實質檢視事實與法律。'),
+  file='W53_圖卡5_憲法法院機場庇護程序.png'),
 ]
 
 # 備用卡：不屬於本週正式圖卡，只用 --backup 產出（版主決定是否換入正式週報）
